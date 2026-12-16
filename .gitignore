@@ -1,0 +1,20 @@
+# Bí mật: KHÔNG bao giờ commit
+*.credential
+*.identity-secret
+*secret*
+*api-key*
+agent-config/
+.env
+# Dữ liệu sinh ra khi chạy
+logs/
+*.log
+*.sqlite*
+data/memory.json
+data/lamport-*.json
+data/replica*/
+*.tmp
+__pycache__/
+.venv*/
+# Model nặng
+models/
+*.gguf

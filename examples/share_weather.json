@@ -1,0 +1,1 @@
+{"capability": "share_knowledge", "input": {"key": "weather:sa_pa", "content": {"city": "Sa Pa", "temperature_c": 12, "condition": "foggy"}, "confidence": 0.9, "ttl": 1800, "version": 1}}

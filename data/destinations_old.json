@@ -1,0 +1,1510 @@
+{
+ "_meta": {
+  "version": 1,
+  "built": "2026-12-15",
+  "note": "Soan tay tu kien thuc pho bien; toa do doi chieu OpenStreetMap (geo_src=osm), phan con lai xap xi. Gia ve tham quan la muc tham khao 2026, can kiem tra truoc khi di."
+ },
+ "destinations": {
+  "ha_noi": {
+   "province": "ha_noi",
+   "subregion": "Đồng bằng sông Hồng",
+   "days": [
+    1,
+    3,
+    4
+   ],
+   "index": [
+    1.05,
+    1.0,
+    0.95
+   ],
+   "top": "luxury",
+   "names": [
+    "Hà Nội",
+    "Hanoi",
+    "Thủ đô~"
+   ],
+   "tags": [
+    "văn hóa",
+    "lịch sử",
+    "ẩm thực",
+    "phố cổ",
+    "gia đình",
+    "làng nghề"
+   ],
+   "tickets": {
+    "Hồ Hoàn Kiếm & phố cổ 36 phố phường": 0,
+    "Văn Miếu - Quốc Tử Giám": 70000,
+    "Lăng Bác & Chùa Một Cột": 0,
+    "Bảo tàng Dân tộc học": 40000,
+    "Nhà tù Hỏa Lò": 50000,
+    "Xem múa rối nước Thăng Long": 150000,
+    "Hồ Tây & chùa Trấn Quốc": 0
+   },
+   "more": [
+    {
+     "name": "Hoàng thành Thăng Long",
+     "indoor": false,
+     "zone": "ba_dinh",
+     "area": "Ba Đình",
+     "lat": 21.0363,
+     "lon": 105.8403,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "di sản",
+      "cổng thành",
+      "yên tĩnh"
+     ],
+     "ticket_vnd": 100000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Phố Tạ Hiện & chợ đêm phố cổ",
+     "indoor": false,
+     "zone": "hoan_kiem",
+     "area": "Hoàn Kiếm",
+     "lat": 21.0353,
+     "lon": 105.852,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "bia hơi",
+      "đông vui",
+      "ăn vặt"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Nhà hát Lớn & phố Tràng Tiền",
+     "indoor": false,
+     "zone": "hoan_kiem",
+     "area": "Hoàn Kiếm",
+     "lat": 21.0242,
+     "lon": 105.8578,
+     "slot": "afternoon",
+     "hours": 1.0,
+     "vibe": [
+      "kiến trúc Pháp",
+      "kem"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Làng gốm Bát Tràng",
+     "indoor": false,
+     "zone": "bat_trang",
+     "area": "Gia Lâm (cách trung tâm ~14km)",
+     "lat": 20.9731,
+     "lon": 105.9163,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "nặn gốm",
+      "làng nghề"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+     "indoor": true,
+     "zone": "tay_mo",
+     "area": "Đại lộ Thăng Long (cách trung tâm ~15km)",
+     "lat": 21.0111,
+     "lon": 105.7571,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "lịch sử",
+      "máy bay xe tăng"
+     ],
+     "ticket_vnd": 40000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chùa Hương",
+     "indoor": false,
+     "zone": "huong_son",
+     "area": "Mỹ Đức (cách trung tâm ~60km)",
+     "lat": 20.618,
+     "lon": 105.747,
+     "slot": "fullday",
+     "hours": 8.0,
+     "vibe": [
+      "đi đò suối Yến",
+      "hành hương"
+     ],
+     "ticket_vnd": 230000,
+     "geo_src": "approx"
+    }
+   ],
+   "more_foods": [
+    "bún đậu mắm tôm",
+    "kem Tràng Tiền",
+    "cốm làng Vòng"
+   ],
+   "day_trips": [
+    "Ninh Bình (Tràng An, Tam Cốc) - khoảng 2 giờ xe, đi về trong ngày"
+   ],
+   "center": [
+    21.0286,
+    105.8507
+   ]
+  },
+  "da_nang": {
+   "province": "da_nang",
+   "subregion": "Nam Trung Bộ",
+   "days": [
+    2,
+    3,
+    5
+   ],
+   "index": [
+    1.1,
+    1.05,
+    1.0
+   ],
+   "top": "luxury",
+   "names": [
+    "Đà Nẵng",
+    "Danang",
+    "Bà Nà",
+    "Mỹ Khê",
+    "Ngũ Hành Sơn"
+   ],
+   "tags": [
+    "biển",
+    "gia đình",
+    "ẩm thực",
+    "nghỉ dưỡng",
+    "cặp đôi",
+    "núi"
+   ],
+   "tickets": {
+    "Bà Nà Hills & Cầu Vàng": 1000000,
+    "Ngũ Hành Sơn": 40000,
+    "Bảo tàng Điêu khắc Chăm": 60000
+   },
+   "more": [
+    {
+     "name": "Đèo Hải Vân & Hải Vân Quan",
+     "indoor": false,
+     "zone": "hai_van",
+     "area": "Phía Bắc (cách trung tâm ~25km)",
+     "lat": 16.1877,
+     "lon": 108.1313,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "săn ảnh",
+      "đường đèo",
+      "biển"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chợ đêm Sơn Trà & cầu Tình Yêu",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Sơn Trà",
+     "lat": 16.061,
+     "lon": 108.232,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "ăn vặt",
+      "ngắm cầu"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Công viên Châu Á & vòng quay Sun Wheel",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Hải Châu",
+     "lat": 16.0378,
+     "lon": 108.2259,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "vòng quay",
+      "trẻ em"
+     ],
+     "ticket_vnd": 150000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Rạn Nam Ô",
+     "indoor": false,
+     "zone": "hai_van",
+     "area": "Liên Chiểu",
+     "lat": 16.115,
+     "lon": 108.13,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "rêu xanh",
+      "bình minh",
+      "làng chài"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Suối khoáng nóng núi Thần Tài",
+     "indoor": false,
+     "zone": "ba_na",
+     "area": "Hòa Vang (cách trung tâm ~30km)",
+     "lat": 15.968,
+     "lon": 108.02,
+     "slot": "fullday",
+     "hours": 6.0,
+     "vibe": [
+      "tắm khoáng",
+      "gia đình"
+     ],
+     "ticket_vnd": 500000,
+     "geo_src": "approx"
+    }
+   ],
+   "more_foods": [
+    "bánh xèo",
+    "bê thui Cầu Mống",
+    "kem bơ"
+   ],
+   "center": [
+    16.0633,
+    108.2249
+   ]
+  },
+  "hoi_an": {
+   "province": "da_nang",
+   "subregion": "Nam Trung Bộ",
+   "days": [
+    1,
+    2,
+    4
+   ],
+   "index": [
+    1.1,
+    1.05,
+    0.95
+   ],
+   "top": "luxury",
+   "names": [
+    "Hội An~",
+    "Quảng Nam",
+    "Mỹ Sơn",
+    "Cù Lao Chàm",
+    "Tam Kỳ"
+   ],
+   "tags": [
+    "phố cổ",
+    "văn hóa",
+    "biển",
+    "ẩm thực",
+    "cặp đôi",
+    "làng nghề",
+    "gia đình",
+    "lịch sử"
+   ],
+   "tickets": {
+    "Phố cổ & Chùa Cầu": 80000,
+    "Thả đèn hoa đăng sông Hoài": 50000,
+    "Rừng dừa Bảy Mẫu": 150000,
+    "Show Ký ức Hội An": 600000,
+    "Lớp học nấu ăn làng rau Trà Quế": 600000
+   },
+   "more": [
+    {
+     "name": "Thánh địa Mỹ Sơn",
+     "indoor": false,
+     "zone": "my_son",
+     "area": "Duy Xuyên (cách phố cổ ~40km)",
+     "lat": 15.7655,
+     "lon": 108.1235,
+     "slot": "morning",
+     "hours": 4.5,
+     "vibe": [
+      "tháp Chăm",
+      "di sản"
+     ],
+     "ticket_vnd": 150000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chợ đêm Nguyễn Hoàng",
+     "indoor": false,
+     "zone": "pho_co",
+     "area": "An Hội, cạnh phố cổ",
+     "lat": 15.876,
+     "lon": 108.326,
+     "slot": "evening",
+     "hours": 1.5,
+     "vibe": [
+      "đèn lồng",
+      "ăn vặt"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Làng gốm Thanh Hà",
+     "indoor": false,
+     "zone": "thanh_ha",
+     "area": "Thanh Hà (cách phố cổ ~3km)",
+     "lat": 15.877,
+     "lon": 108.3,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "nặn gốm",
+      "làng nghề"
+     ],
+     "ticket_vnd": 35000,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Làng mộc Kim Bồng",
+     "indoor": false,
+     "zone": "cam_kim",
+     "area": "Cẩm Kim (qua cầu từ phố cổ)",
+     "lat": 15.8645,
+     "lon": 108.3253,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "đạp xe",
+      "làng nghề"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Cù lao Chàm",
+     "indoor": false,
+     "zone": "cu_lao",
+     "area": "Đảo ngoài khơi Cửa Đại (ca nô ~20 phút)",
+     "lat": 15.9509,
+     "lon": 108.5227,
+     "slot": "fullday",
+     "hours": 7.0,
+     "vibe": [
+      "lặn san hô",
+      "đảo"
+     ],
+     "ticket_vnd": 600000,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "hoành thánh",
+    "chè bắp",
+    "bánh đập hến xào"
+   ],
+   "day_trips": [
+    "Đà Nẵng (Ngũ Hành Sơn, Sơn Trà) - khoảng 45 phút"
+   ],
+   "center": [
+    15.8763,
+    108.3262
+   ]
+  },
+  "hue": {
+   "province": "hue",
+   "subregion": "Bắc Trung Bộ",
+   "days": [
+    1,
+    2,
+    4
+   ],
+   "index": [
+    0.9,
+    0.9,
+    0.95
+   ],
+   "top": "luxury",
+   "names": [
+    "Huế",
+    "Cố đô Huế",
+    "Thừa Thiên Huế",
+    "Lăng Cô",
+    "Bạch Mã~"
+   ],
+   "tags": [
+    "lịch sử",
+    "văn hóa",
+    "ẩm thực",
+    "tâm linh",
+    "gia đình",
+    "phố cổ"
+   ],
+   "tickets": {
+    "Đại Nội - Hoàng thành Huế": 200000,
+    "Lăng Khải Định": 150000,
+    "Lăng Tự Đức": 150000,
+    "Bảo tàng Cổ vật Cung đình": 50000,
+    "Nghe ca Huế trên sông Hương": 150000
+   },
+   "more": [
+    {
+     "name": "Lăng Minh Mạng",
+     "indoor": false,
+     "zone": "lang_tam",
+     "area": "Phía Nam (cách trung tâm ~12km)",
+     "lat": 16.3878,
+     "lon": 107.5678,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "đối xứng",
+      "hồ và rừng thông"
+     ],
+     "ticket_vnd": 150000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Phố đi bộ Nguyễn Đình Chiểu & cầu Trường Tiền",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Bờ Nam sông Hương",
+     "lat": 16.4676,
+     "lon": 107.5903,
+     "slot": "evening",
+     "hours": 1.5,
+     "vibe": [
+      "đi dạo",
+      "ngắm cầu đổi màu"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Làng hương Thủy Xuân",
+     "indoor": false,
+     "zone": "lang_tam",
+     "area": "Phía Nam (cách trung tâm ~6km)",
+     "lat": 16.434,
+     "lon": 107.5627,
+     "slot": "morning",
+     "hours": 1.0,
+     "vibe": [
+      "chụp ảnh",
+      "làng nghề"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chợ Đông Ba",
+     "indoor": true,
+     "zone": "trung_tam",
+     "area": "Bờ Bắc sông Hương",
+     "lat": 16.4724,
+     "lon": 107.5886,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "ăn vặt",
+      "đặc sản"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Phá Tam Giang",
+     "indoor": false,
+     "zone": "pha",
+     "area": "Quảng Điền (cách trung tâm ~15km)",
+     "lat": 16.6015,
+     "lon": 107.5432,
+     "slot": "afternoon",
+     "hours": 3.0,
+     "vibe": [
+      "hoàng hôn",
+      "đầm phá"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Biển Thuận An",
+     "indoor": false,
+     "zone": "pha",
+     "area": "Thuận An (cách trung tâm ~13km)",
+     "lat": 16.5527,
+     "lon": 107.6444,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "tắm biển"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Vườn quốc gia Bạch Mã",
+     "indoor": false,
+     "zone": "bach_ma",
+     "area": "Phú Lộc (cách trung tâm ~45km)",
+     "lat": 16.197,
+     "lon": 107.86,
+     "slot": "fullday",
+     "hours": 7.0,
+     "vibe": [
+      "rừng",
+      "thác",
+      "ngắm đầm phá"
+     ],
+     "ticket_vnd": 60000,
+     "geo_src": "approx"
+    }
+   ],
+   "more_foods": [
+    "bánh khoái",
+    "nem lụi",
+    "mè xửng"
+   ],
+   "day_trips": [
+    "Biển Lăng Cô - khoảng 1,5 giờ"
+   ],
+   "center": [
+    16.4686,
+    107.5839
+   ]
+  },
+  "sa_pa": {
+   "province": "lao_cai",
+   "subregion": "Tây Bắc",
+   "days": [
+    2,
+    3,
+    4
+   ],
+   "index": [
+    1.05,
+    1.05,
+    1.1
+   ],
+   "top": "luxury",
+   "names": [
+    "Sa Pa",
+    "Sapa",
+    "Fansipan",
+    "Tả Van",
+    "Cát Cát~"
+   ],
+   "tags": [
+    "núi",
+    "săn mây",
+    "trekking",
+    "bản làng",
+    "ruộng bậc thang",
+    "khí hậu mát",
+    "cặp đôi",
+    "văn hóa"
+   ],
+   "tickets": {
+    "Đỉnh Fansipan (cáp treo)": 850000,
+    "Bản Cát Cát": 150000,
+    "Thung lũng Mường Hoa - Lao Chải - Tả Van": 80000,
+    "Đèo Ô Quy Hồ & Thác Bạc": 70000,
+    "Tắm lá thuốc người Dao đỏ": 200000
+   },
+   "more": [
+    {
+     "name": "Núi Hàm Rồng",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Ngay trung tâm thị trấn",
+     "lat": 22.3326,
+     "lon": 103.8624,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "vườn hoa",
+      "ngắm thị trấn"
+     ],
+     "ticket_vnd": 70000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Bản Tả Phìn",
+     "indoor": false,
+     "zone": "ta_phin",
+     "area": "Tả Phìn (cách trung tâm ~12km)",
+     "lat": 22.4,
+     "lon": 103.85,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "thổ cẩm",
+      "bản người Dao"
+     ],
+     "ticket_vnd": 20000,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Thác Tình Yêu",
+     "indoor": false,
+     "zone": "o_quy_ho",
+     "area": "Ô Quy Hồ (cách trung tâm ~14km)",
+     "lat": 22.3473,
+     "lon": 103.7724,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "đi rừng",
+      "suối"
+     ],
+     "ticket_vnd": 70000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Bảo tàng Sa Pa",
+     "indoor": true,
+     "zone": "trung_tam",
+     "area": "Trung tâm thị trấn",
+     "lat": 22.3355,
+     "lon": 103.8401,
+     "slot": "afternoon",
+     "hours": 1.0,
+     "vibe": [
+      "văn hóa",
+      "trang phục dân tộc"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "đồ nướng Sa Pa",
+    "thịt trâu gác bếp",
+    "gà đen"
+   ],
+   "center": [
+    22.3323,
+    103.8375
+   ]
+  },
+  "ha_long": {
+   "province": "quang_ninh",
+   "subregion": "Đông Bắc",
+   "days": [
+    1,
+    2,
+    3
+   ],
+   "index": [
+    1.15,
+    1.1,
+    1.05
+   ],
+   "top": "luxury",
+   "names": [
+    "Hạ Long",
+    "Vịnh Hạ Long",
+    "Quảng Ninh",
+    "Bái Tử Long",
+    "Tuần Châu"
+   ],
+   "tags": [
+    "biển",
+    "đảo",
+    "hang động",
+    "gia đình",
+    "nghỉ dưỡng",
+    "cặp đôi"
+   ],
+   "tickets": {
+    "Du thuyền vịnh Hạ Long": 800000,
+    "Bảo tàng Quảng Ninh": 40000,
+    "Sun World Hạ Long": 350000
+   },
+   "more": [
+    {
+     "name": "Bãi tắm Bãi Cháy",
+     "indoor": false,
+     "zone": "bai_chay",
+     "area": "Bãi Cháy",
+     "lat": 20.951,
+     "lon": 107.048,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "tắm biển",
+      "đi dạo"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Phố đi bộ & chợ đêm Bãi Cháy",
+     "indoor": false,
+     "zone": "bai_chay",
+     "area": "Bãi Cháy",
+     "lat": 20.955,
+     "lon": 107.05,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "mua quà",
+      "hải sản"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Chùa Long Tiên & chân núi Bài Thơ",
+     "indoor": false,
+     "zone": "hong_gai",
+     "area": "Hồng Gai",
+     "lat": 20.951,
+     "lon": 107.083,
+     "slot": "afternoon",
+     "hours": 1.0,
+     "vibe": [
+      "chùa cổ",
+      "phố cũ"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Chợ Hạ Long 1",
+     "indoor": true,
+     "zone": "hong_gai",
+     "area": "Hồng Gai",
+     "lat": 20.95,
+     "lon": 107.085,
+     "slot": "morning",
+     "hours": 1.5,
+     "vibe": [
+      "hải sản",
+      "chả mực"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Đảo Tuần Châu",
+     "indoor": false,
+     "zone": "tuan_chau",
+     "area": "Tuần Châu (cách Bãi Cháy ~10km)",
+     "lat": 20.9285,
+     "lon": 106.9702,
+     "slot": "afternoon",
+     "hours": 3.0,
+     "vibe": [
+      "bãi tắm",
+      "bến du thuyền"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "bún bề bề",
+    "ngán",
+    "sam biển"
+   ],
+   "center": [
+    20.8695,
+    107.06
+   ]
+  },
+  "da_lat": {
+   "province": "lam_dong",
+   "subregion": "Tây Nguyên",
+   "days": [
+    2,
+    3,
+    5
+   ],
+   "index": [
+    1.05,
+    1.0,
+    1.0
+   ],
+   "top": "luxury",
+   "names": [
+    "Đà Lạt",
+    "Dalat",
+    "Lâm Đồng",
+    "Lang Biang",
+    "Langbiang"
+   ],
+   "tags": [
+    "núi",
+    "hoa",
+    "khí hậu mát",
+    "săn mây",
+    "thác",
+    "hồ",
+    "cặp đôi",
+    "gia đình",
+    "cắm trại",
+    "nghỉ dưỡng"
+   ],
+   "tickets": {
+    "Thung lũng Tình Yêu": 250000,
+    "Thác Datanla (máng trượt)": 250000,
+    "Ga Đà Lạt": 50000,
+    "Crazy House (Biệt thự Hằng Nga)": 80000,
+    "Quán cà phê view đồi thông": 80000
+   },
+   "more": [
+    {
+     "name": "Đồi chè Cầu Đất",
+     "indoor": false,
+     "zone": "cau_dat",
+     "area": "Xuân Trường (cách trung tâm ~25km)",
+     "lat": 11.8778,
+     "lon": 108.5603,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "săn mây",
+      "bình minh"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Đỉnh Lang Biang",
+     "indoor": false,
+     "zone": "phia_bac",
+     "area": "Lạc Dương (cách trung tâm ~12km)",
+     "lat": 12.0326,
+     "lon": 108.4138,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "ngắm toàn cảnh",
+      "xe jeep"
+     ],
+     "ticket_vnd": 50000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Quảng trường Lâm Viên",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 11.9388,
+     "lon": 108.445,
+     "slot": "evening",
+     "hours": 1.0,
+     "vibe": [
+      "nụ hoa atiso",
+      "chụp ảnh"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chùa Linh Phước (chùa Ve Chai)",
+     "indoor": false,
+     "zone": "trai_mat",
+     "area": "Trại Mát (cách trung tâm ~8km)",
+     "lat": 11.9443,
+     "lon": 108.4994,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "khảm sành",
+      "kiến trúc lạ"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Dinh III Bảo Đại",
+     "indoor": true,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 11.93,
+     "lon": 108.4297,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "lịch sử",
+      "biệt thự cổ"
+     ],
+     "ticket_vnd": 60000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Vườn hoa thành phố",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Bờ Bắc hồ Xuân Hương",
+     "lat": 11.9518,
+     "lon": 108.4494,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "hoa",
+      "chụp ảnh"
+     ],
+     "ticket_vnd": 100000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Làng hoa Vạn Thành",
+     "indoor": false,
+     "zone": "phia_tay",
+     "area": "Phía Tây (cách trung tâm ~4km)",
+     "lat": 11.9473,
+     "lon": 108.4145,
+     "slot": "morning",
+     "hours": 1.5,
+     "vibe": [
+      "nhà vườn",
+      "hoa hồng"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "nem nướng",
+    "bánh mì xíu mại",
+    "dâu tây"
+   ],
+   "center": [
+    11.9422,
+    108.4365
+   ]
+  },
+  "nha_trang": {
+   "province": "khanh_hoa",
+   "subregion": "Nam Trung Bộ",
+   "days": [
+    2,
+    3,
+    5
+   ],
+   "index": [
+    1.1,
+    1.05,
+    1.0
+   ],
+   "top": "luxury",
+   "names": [
+    "Nha Trang",
+    "Khánh Hòa",
+    "Cam Ranh",
+    "Bình Ba",
+    "Điệp Sơn"
+   ],
+   "tags": [
+    "biển",
+    "đảo",
+    "gia đình",
+    "nghỉ dưỡng",
+    "cặp đôi",
+    "ẩm thực"
+   ],
+   "tickets": {
+    "Tour 4 đảo vịnh Nha Trang": 400000,
+    "Tháp Bà Ponagar": 30000,
+    "VinWonders Nha Trang": 850000,
+    "Tắm bùn khoáng I-Resort": 350000,
+    "Viện Hải dương học": 40000
+   },
+   "more": [
+    {
+     "name": "Bãi biển Trần Phú",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 12.239,
+     "lon": 109.197,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "tắm biển",
+      "đi dạo"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Tháp Trầm Hương & chợ đêm Nha Trang",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 12.2406,
+     "lon": 109.1969,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "mua quà",
+      "ăn vặt"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Hòn Chồng",
+     "indoor": false,
+     "zone": "phia_bac",
+     "area": "Phía Bắc (cách trung tâm ~4km)",
+     "lat": 12.2727,
+     "lon": 109.2064,
+     "slot": "morning",
+     "hours": 1.5,
+     "vibe": [
+      "ghềnh đá",
+      "ngắm vịnh"
+     ],
+     "ticket_vnd": 30000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Nhà thờ Núi",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 12.2467,
+     "lon": 109.1881,
+     "slot": "afternoon",
+     "hours": 1.0,
+     "vibe": [
+      "kiến trúc Pháp"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chùa Long Sơn",
+     "indoor": false,
+     "zone": "trung_tam",
+     "area": "Trung tâm",
+     "lat": 12.2513,
+     "lon": 109.1806,
+     "slot": "morning",
+     "hours": 1.0,
+     "vibe": [
+      "tượng Phật trắng"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Bãi Dài",
+     "indoor": false,
+     "zone": "bai_dai",
+     "area": "Cam Lâm (cách trung tâm ~25km)",
+     "lat": 12.05,
+     "lon": 109.2083,
+     "slot": "morning",
+     "hours": 3.0,
+     "vibe": [
+      "biển vắng",
+      "lướt ván"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Dốc Lết",
+     "indoor": false,
+     "zone": "doc_let",
+     "area": "Ninh Hòa (cách trung tâm ~50km)",
+     "lat": 12.5494,
+     "lon": 109.2293,
+     "slot": "fullday",
+     "hours": 6.0,
+     "vibe": [
+      "cát trắng",
+      "biển nông"
+     ],
+     "ticket_vnd": 50000,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "bún sứa",
+    "bò nướng Lạc Cảnh",
+    "yến sào"
+   ],
+   "day_trips": [
+    "Đảo Bình Ba / Bình Hưng",
+    "Vịnh Ninh Vân"
+   ],
+   "center": [
+    12.206,
+    109.2145
+   ]
+  },
+  "phu_quoc": {
+   "province": "an_giang",
+   "subregion": "Miền Tây",
+   "days": [
+    3,
+    4,
+    6
+   ],
+   "index": [
+    1.35,
+    1.25,
+    1.1
+   ],
+   "top": "luxury",
+   "names": [
+    "Phú Quốc",
+    "Kiên Giang",
+    "Đảo Ngọc~"
+   ],
+   "tags": [
+    "biển",
+    "đảo",
+    "nghỉ dưỡng",
+    "cặp đôi",
+    "gia đình",
+    "ẩm thực"
+   ],
+   "port": {
+    "lat": 10.01,
+    "lon": 105.08,
+    "low": 330,
+    "high": 400,
+    "desc": "tàu cao tốc Rạch Giá hoặc Hà Tiên"
+   },
+   "tickets": {
+    "Cáp treo Hòn Thơm": 750000,
+    "Grand World & show Tinh hoa Việt Nam": 300000,
+    "Vinpearl Safari": 650000
+   },
+   "more": [
+    {
+     "name": "Tour ca nô 4 đảo An Thới",
+     "indoor": false,
+     "zone": "nam_dao",
+     "area": "Quần đảo An Thới",
+     "lat": 9.98,
+     "lon": 104.01,
+     "slot": "fullday",
+     "hours": 6.0,
+     "vibe": [
+      "lặn san hô",
+      "đảo hoang"
+     ],
+     "ticket_vnd": 700000,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Thị trấn Hoàng Hôn & cầu Hôn",
+     "indoor": false,
+     "zone": "nam_dao",
+     "area": "Nam đảo (An Thới)",
+     "lat": 10.0283,
+     "lon": 104.0042,
+     "slot": "evening",
+     "hours": 2.5,
+     "vibe": [
+      "hoàng hôn",
+      "chụp ảnh"
+     ],
+     "ticket_vnd": 100000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Làng chài Hàm Ninh",
+     "indoor": false,
+     "zone": "dong_dao",
+     "area": "Hàm Ninh (đông đảo)",
+     "lat": 10.183,
+     "lon": 104.049,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "ghẹ",
+      "nhà sàn"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Vườn tiêu & nhà thùng nước mắm",
+     "indoor": true,
+     "zone": "duong_dong",
+     "area": "Quanh Dương Đông",
+     "lat": 10.2113,
+     "lon": 103.9835,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "đặc sản",
+      "làng nghề"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Thiền viện Trúc Lâm Hộ Quốc",
+     "indoor": false,
+     "zone": "nam_dao",
+     "area": "Dương Tơ",
+     "lat": 10.1092,
+     "lon": 104.0275,
+     "slot": "morning",
+     "hours": 1.0,
+     "vibe": [
+      "chùa nhìn ra biển"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Mũi Gành Dầu",
+     "indoor": false,
+     "zone": "bac_dao",
+     "area": "Bắc đảo (Gành Dầu)",
+     "lat": 10.367,
+     "lon": 103.845,
+     "slot": "afternoon",
+     "hours": 2.0,
+     "vibe": [
+      "biển vắng",
+      "hải sản"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Suối Tranh",
+     "indoor": false,
+     "zone": "dong_dao",
+     "area": "Dương Tơ",
+     "lat": 10.1838,
+     "lon": 104.0153,
+     "slot": "morning",
+     "hours": 2.0,
+     "vibe": [
+      "suối mùa mưa",
+      "dã ngoại"
+     ],
+     "ticket_vnd": 30000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "VinWonders Phú Quốc",
+     "indoor": false,
+     "zone": "bac_dao",
+     "area": "Bắc đảo (Gành Dầu)",
+     "lat": 10.3384,
+     "lon": 103.8547,
+     "slot": "fullday",
+     "hours": 7.0,
+     "vibe": [
+      "công viên",
+      "trẻ em"
+     ],
+     "ticket_vnd": 950000,
+     "geo_src": "osm"
+    }
+   ],
+   "more_foods": [
+    "ghẹ Hàm Ninh",
+    "nấm tràm",
+    "rượu sim"
+   ],
+   "day_trips": [
+    "Tour câu mực đêm"
+   ],
+   "center": [
+    10.0417,
+    104.0203
+   ]
+  },
+  "ho_chi_minh": {
+   "province": "ho_chi_minh",
+   "subregion": "Đông Nam Bộ",
+   "days": [
+    1,
+    3,
+    4
+   ],
+   "index": [
+    1.1,
+    1.1,
+    1.0
+   ],
+   "top": "luxury",
+   "names": [
+    "TP. Hồ Chí Minh",
+    "Hồ Chí Minh",
+    "Sài Gòn",
+    "TPHCM",
+    "TP HCM",
+    "TP.HCM",
+    "HCM",
+    "Củ Chi",
+    "Cần Giờ",
+    "Bình Dương"
+   ],
+   "tags": [
+    "ẩm thực",
+    "lịch sử",
+    "văn hóa",
+    "gia đình",
+    "mua sắm"
+   ],
+   "tickets": {
+    "Dinh Độc Lập": 65000,
+    "Bảo tàng Chứng tích Chiến tranh": 40000,
+    "Địa đạo Củ Chi": 70000,
+    "Du thuyền sông Sài Gòn buổi tối": 450000
+   },
+   "more": [
+    {
+     "name": "Chợ Lớn & chùa Bà Thiên Hậu",
+     "indoor": false,
+     "zone": "cho_lon",
+     "area": "Quận 5 (khu người Hoa)",
+     "lat": 10.7518,
+     "lon": 106.659,
+     "slot": "morning",
+     "hours": 2.5,
+     "vibe": [
+      "hội quán",
+      "ẩm thực Hoa"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Phố Tây Bùi Viện",
+     "indoor": false,
+     "zone": "quan_1",
+     "area": "Quận 1",
+     "lat": 10.767,
+     "lon": 106.693,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "nhộn nhịp",
+      "bia"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Landmark 81 SkyView",
+     "indoor": true,
+     "zone": "binh_thanh",
+     "area": "Bình Thạnh",
+     "lat": 10.795,
+     "lon": 106.722,
+     "slot": "afternoon",
+     "hours": 2.0,
+     "vibe": [
+      "ngắm toàn thành phố"
+     ],
+     "ticket_vnd": 420000,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Phố ẩm thực Vĩnh Khánh",
+     "indoor": false,
+     "zone": "quan_4",
+     "area": "Quận 4",
+     "lat": 10.761,
+     "lon": 106.702,
+     "slot": "evening",
+     "hours": 2.0,
+     "vibe": [
+      "ốc",
+      "ăn đêm"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "approx"
+    },
+    {
+     "name": "Thảo Cầm Viên",
+     "indoor": false,
+     "zone": "quan_1",
+     "area": "Quận 1",
+     "lat": 10.7896,
+     "lon": 106.7046,
+     "slot": "morning",
+     "hours": 2.5,
+     "vibe": [
+      "trẻ em",
+      "vườn thú cổ"
+     ],
+     "ticket_vnd": 60000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Bảo tàng Mỹ thuật TP.HCM",
+     "indoor": true,
+     "zone": "quan_1",
+     "area": "Quận 1",
+     "lat": 10.7692,
+     "lon": 106.6997,
+     "slot": "afternoon",
+     "hours": 1.5,
+     "vibe": [
+      "biệt thự cổ",
+      "hội họa"
+     ],
+     "ticket_vnd": 30000,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Chùa Ngọc Hoàng",
+     "indoor": false,
+     "zone": "quan_1",
+     "area": "Đa Kao",
+     "lat": 10.7915,
+     "lon": 106.6977,
+     "slot": "morning",
+     "hours": 1.0,
+     "vibe": [
+      "cầu duyên",
+      "chùa cổ"
+     ],
+     "ticket_vnd": 0,
+     "geo_src": "osm"
+    },
+    {
+     "name": "Rừng ngập mặn Cần Giờ",
+     "indoor": false,
+     "zone": "can_gio",
+     "area": "Cần Giờ (cách trung tâm ~50km)",
+     "lat": 10.41,
+     "lon": 106.89,
+     "slot": "fullday",
+     "hours": 7.0,
+     "vibe": [
+      "đảo khỉ",
+      "xuồng"
+     ],
+     "ticket_vnd": 100000,
+     "geo_src": "approx"
+    }
+   ],
+   "more_foods": [
+    "bột chiên",
+    "phá lấu",
+    "cà phê vợt"
+   ],
+   "day_trips": [
+    "Miền Tây sông nước (Mỹ Tho - Bến Tre) - khoảng 2 giờ"
+   ],
+   "center": [
+    10.7761,
+    106.6992
+   ]
+  }
+ }
+}

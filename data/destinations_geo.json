@@ -1,0 +1,1044 @@
+{
+  "_meta": {
+    "version": 2,
+    "note": "Du lieu khong gian + vibe bo sung cho destinations.json. Toa do xap xi (do chinh xac ~1km), zone dung de gom diem gan nhau trong cung mot buoi. Lich le hoi la thong tin pho bien, co the thay doi theo nam - can kiem tra truoc chuyen di. Chua kiem chung tung diem voi nguon chinh thuc.",
+    "slots": "morning | afternoon | evening | fullday",
+    "zones": "cac diem cung zone di chuyen <= ~20 phut; khac zone co the mat 30-90 phut"
+  },
+  "destinations": {
+    "ha_noi": {
+      "vibe": "Thủ đô nghìn năm, phố cổ nhộn nhịp, ẩm thực đường phố phong phú, nhịp sống chậm quanh các hồ.",
+      "crowd_months": [
+        1,
+        2,
+        9
+      ],
+      "events": {
+        "1": "Không khí Tết Nguyên Đán (tùy năm rơi vào tháng 1 hoặc 2)",
+        "2": "Tết Nguyên Đán, lễ hội chùa Hương bắt đầu",
+        "9": "Quốc khánh 2/9, phố phường treo cờ, đông khách",
+        "10": "Mùa thu Hà Nội, hoa sữa",
+        "11": "Mùa hoa cúc họa mi",
+        "12": "Không khí Noel quanh phố Nhà Thờ"
+      },
+      "getting_around": "Phố cổ đi bộ được; các khu khác đi taxi/xe công nghệ 15-30 phút.",
+      "attractions": {
+        "Hồ Hoàn Kiếm & phố cổ 36 phố phường": {
+          "zone": "hoan_kiem",
+          "area": "Hoàn Kiếm",
+          "lat": 21.0287,
+          "lon": 105.8524,
+          "slot": "evening",
+          "hours": 3,
+          "vibe": [
+            "nhộn nhịp",
+            "ẩm thực đường phố",
+            "đi bộ"
+          ]
+        },
+        "Văn Miếu - Quốc Tử Giám": {
+          "zone": "ba_dinh",
+          "area": "Đống Đa",
+          "lat": 21.0293,
+          "lon": 105.8355,
+          "slot": "morning",
+          "hours": 1.5,
+          "vibe": [
+            "cổ kính",
+            "yên tĩnh",
+            "văn hóa"
+          ]
+        },
+        "Lăng Bác & Chùa Một Cột": {
+          "zone": "ba_dinh",
+          "area": "Ba Đình",
+          "lat": 21.0368,
+          "lon": 105.8346,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "trang nghiêm",
+            "lịch sử"
+          ]
+        },
+        "Bảo tàng Dân tộc học": {
+          "zone": "cau_giay",
+          "area": "Cầu Giấy",
+          "lat": 21.0405,
+          "lon": 105.7986,
+          "slot": "afternoon",
+          "hours": 2.5,
+          "vibe": [
+            "văn hóa",
+            "hợp gia đình",
+            "trong nhà"
+          ]
+        },
+        "Nhà tù Hỏa Lò": {
+          "zone": "hoan_kiem",
+          "area": "Hoàn Kiếm",
+          "lat": 21.0254,
+          "lon": 105.8463,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "lịch sử",
+            "trong nhà"
+          ]
+        },
+        "Xem múa rối nước Thăng Long": {
+          "zone": "hoan_kiem",
+          "area": "Hoàn Kiếm",
+          "lat": 21.0318,
+          "lon": 105.8535,
+          "slot": "evening",
+          "hours": 1,
+          "vibe": [
+            "truyền thống",
+            "hợp trẻ em",
+            "trong nhà"
+          ]
+        },
+        "Hồ Tây & chùa Trấn Quốc": {
+          "zone": "tay_ho",
+          "area": "Tây Hồ",
+          "lat": 21.0479,
+          "lon": 105.8368,
+          "slot": "afternoon",
+          "hours": 2,
+          "vibe": [
+            "thư giãn",
+            "hoàng hôn",
+            "cà phê"
+          ]
+        }
+      },
+      "day_trips": [
+        "Ninh Bình (Tràng An, Tam Cốc) - khoảng 2 giờ xe, đi về trong ngày",
+        "Chùa Hương (mùa lễ hội tháng 1-3 âm lịch)"
+      ]
+    },
+    "da_nang": {
+      "vibe": "Thành phố biển hiện đại, sạch sẽ, nhiều cầu, dễ kết hợp Hội An và Huế.",
+      "crowd_months": [
+        6,
+        7
+      ],
+      "events": {
+        "6": "Lễ hội pháo hoa quốc tế Đà Nẵng (thường tháng 6-7, tùy năm)",
+        "7": "Cao điểm hè, biển đông khách"
+      },
+      "getting_around": "Trung tâm và biển cách nhau 10-15 phút; Bà Nà cách trung tâm khoảng 35km (khoảng 1 giờ).",
+      "attractions": {
+        "Biển Mỹ Khê": {
+          "zone": "bien",
+          "area": "Sơn Trà - ven biển",
+          "lat": 16.06,
+          "lon": 108.247,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "biển",
+            "bình minh",
+            "thư giãn"
+          ]
+        },
+        "Bà Nà Hills & Cầu Vàng": {
+          "zone": "ba_na",
+          "area": "Hòa Vang (cách trung tâm ~35km)",
+          "lat": 15.995,
+          "lon": 107.996,
+          "slot": "fullday",
+          "hours": 6,
+          "vibe": [
+            "check-in",
+            "mát mẻ",
+            "đông khách"
+          ]
+        },
+        "Ngũ Hành Sơn": {
+          "zone": "ngu_hanh_son",
+          "area": "Ngũ Hành Sơn",
+          "lat": 16.004,
+          "lon": 108.263,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "hang động",
+            "tâm linh",
+            "leo bộ"
+          ]
+        },
+        "Bán đảo Sơn Trà & chùa Linh Ứng": {
+          "zone": "bien",
+          "area": "Sơn Trà",
+          "lat": 16.1,
+          "lon": 108.277,
+          "slot": "afternoon",
+          "hours": 2.5,
+          "vibe": [
+            "thiên nhiên",
+            "view biển",
+            "tâm linh"
+          ]
+        },
+        "Bảo tàng Điêu khắc Chăm": {
+          "zone": "trung_tam",
+          "area": "Hải Châu",
+          "lat": 16.0606,
+          "lon": 108.2236,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "văn hóa Chăm",
+            "trong nhà"
+          ]
+        },
+        "Cầu Rồng phun lửa (tối T7, CN)": {
+          "zone": "trung_tam",
+          "area": "Hải Châu",
+          "lat": 16.0612,
+          "lon": 108.2272,
+          "slot": "evening",
+          "hours": 1,
+          "vibe": [
+            "về đêm",
+            "đông vui"
+          ]
+        },
+        "Chợ Hàn & chợ Cồn": {
+          "zone": "trung_tam",
+          "area": "Hải Châu",
+          "lat": 16.068,
+          "lon": 108.224,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "ẩm thực địa phương",
+            "mua sắm"
+          ]
+        }
+      },
+      "day_trips": [
+        "Phố cổ Hội An - khoảng 45 phút",
+        "Cố đô Huế qua đèo Hải Vân - khoảng 2,5 giờ"
+      ]
+    },
+    "hoi_an": {
+      "vibe": "Phố cổ đèn lồng yên bình, đẹp nhất về chiều tối; nhịp sống chậm, nhiều lớp học trải nghiệm.",
+      "crowd_months": [
+        6,
+        7,
+        8
+      ],
+      "events": {
+        "10": "Mùa mưa lũ, phố cổ có thể ngập",
+        "11": "Mùa mưa lũ, phố cổ có thể ngập"
+      },
+      "monthly_event": "Đêm rằm hằng tháng phố cổ tắt đèn điện, thắp đèn lồng",
+      "getting_around": "Phố cổ đi bộ hoặc xe đạp; biển An Bàng, rừng dừa, Trà Quế cách 3-5km đạp xe được.",
+      "attractions": {
+        "Phố cổ & Chùa Cầu": {
+          "zone": "pho_co",
+          "area": "Phố cổ",
+          "lat": 15.877,
+          "lon": 108.326,
+          "slot": "afternoon",
+          "hours": 3,
+          "vibe": [
+            "cổ kính",
+            "đèn lồng",
+            "đi bộ"
+          ]
+        },
+        "Thả đèn hoa đăng sông Hoài": {
+          "zone": "pho_co",
+          "area": "Phố cổ",
+          "lat": 15.8765,
+          "lon": 108.329,
+          "slot": "evening",
+          "hours": 1,
+          "vibe": [
+            "lãng mạn",
+            "về đêm"
+          ]
+        },
+        "Rừng dừa Bảy Mẫu": {
+          "zone": "cam_thanh",
+          "area": "Cẩm Thanh (cách phố cổ ~5km)",
+          "lat": 15.868,
+          "lon": 108.356,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "sông nước",
+            "thuyền thúng",
+            "vui nhộn"
+          ]
+        },
+        "Biển An Bàng": {
+          "zone": "bien",
+          "area": "An Bàng (cách phố cổ ~4km)",
+          "lat": 15.914,
+          "lon": 108.34,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "biển",
+            "yên tĩnh",
+            "thư giãn"
+          ]
+        },
+        "Hội quán Phúc Kiến & nhà cổ Tấn Ký": {
+          "zone": "pho_co",
+          "area": "Phố cổ",
+          "lat": 15.8778,
+          "lon": 108.3297,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "kiến trúc cổ",
+            "trong nhà"
+          ]
+        },
+        "Show Ký ức Hội An": {
+          "zone": "pho_co",
+          "area": "Ven sông, gần phố cổ",
+          "lat": 15.874,
+          "lon": 108.32,
+          "slot": "evening",
+          "hours": 1.5,
+          "vibe": [
+            "nghệ thuật",
+            "hoành tráng"
+          ]
+        },
+        "Lớp học nấu ăn làng rau Trà Quế": {
+          "zone": "bien",
+          "area": "Trà Quế (cách phố cổ ~3km)",
+          "lat": 15.901,
+          "lon": 108.332,
+          "slot": "morning",
+          "hours": 3,
+          "vibe": [
+            "trải nghiệm",
+            "đồng quê",
+            "ẩm thực"
+          ]
+        }
+      },
+      "day_trips": [
+        "Thánh địa Mỹ Sơn - khoảng 1 giờ",
+        "Cù Lao Chàm - tàu cao tốc khoảng 30 phút từ Cửa Đại"
+      ]
+    },
+    "hue": {
+      "vibe": "Cố đô trầm mặc, lăng tẩm cung đình, ẩm thực tinh tế, nhịp sống chậm bên sông Hương.",
+      "crowd_months": [
+        4,
+        6
+      ],
+      "events": {
+        "4": "Thời điểm thường tổ chức các hoạt động Festival Huế (lịch thay đổi theo năm)",
+        "10": "Mùa mưa lớn, có thể ngập",
+        "11": "Mùa mưa lớn, có thể ngập"
+      },
+      "getting_around": "Đại Nội ở trung tâm; các lăng nằm phía Nam cách 7-10km, nên gom chung một buổi.",
+      "attractions": {
+        "Đại Nội - Hoàng thành Huế": {
+          "zone": "trung_tam",
+          "area": "Bờ Bắc sông Hương",
+          "lat": 16.4698,
+          "lon": 107.5786,
+          "slot": "morning",
+          "hours": 3,
+          "vibe": [
+            "cung đình",
+            "lịch sử",
+            "rộng, nên đi sớm"
+          ]
+        },
+        "Lăng Khải Định": {
+          "zone": "lang_tam",
+          "area": "Phía Nam (cách trung tâm ~10km)",
+          "lat": 16.399,
+          "lon": 107.59,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "kiến trúc Đông-Tây",
+            "nhiều bậc thang"
+          ]
+        },
+        "Lăng Tự Đức": {
+          "zone": "lang_tam",
+          "area": "Phía Nam (cách trung tâm ~7km)",
+          "lat": 16.433,
+          "lon": 107.564,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "thơ mộng",
+            "yên tĩnh"
+          ]
+        },
+        "Chùa Thiên Mụ": {
+          "zone": "song_huong",
+          "area": "Bờ Bắc, thượng nguồn sông Hương",
+          "lat": 16.4535,
+          "lon": 107.545,
+          "slot": "morning",
+          "hours": 1,
+          "vibe": [
+            "tâm linh",
+            "view sông"
+          ]
+        },
+        "Bảo tàng Cổ vật Cung đình": {
+          "zone": "trung_tam",
+          "area": "Bờ Bắc sông Hương",
+          "lat": 16.468,
+          "lon": 107.583,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "cổ vật",
+            "trong nhà"
+          ]
+        },
+        "Nghe ca Huế trên sông Hương": {
+          "zone": "trung_tam",
+          "area": "Bến thuyền trung tâm",
+          "lat": 16.468,
+          "lon": 107.59,
+          "slot": "evening",
+          "hours": 1.5,
+          "vibe": [
+            "truyền thống",
+            "lãng mạn",
+            "về đêm"
+          ]
+        }
+      },
+      "day_trips": [
+        "Đầm phá Tam Giang",
+        "Biển Lăng Cô - khoảng 1,5 giờ"
+      ]
+    },
+    "sa_pa": {
+      "vibe": "Thị trấn mù sương trên núi, ruộng bậc thang, bản làng dân tộc; hợp trekking và người thích lạnh.",
+      "crowd_months": [
+        9,
+        10,
+        1
+      ],
+      "events": {
+        "1": "Trời rất lạnh, có thể có băng giá trên đỉnh cao",
+        "2": "Mùa hoa đào, hoa mận nở",
+        "3": "Mùa hoa đào, hoa mận nở",
+        "9": "Lúa chín vàng ruộng bậc thang",
+        "10": "Cuối mùa lúa chín",
+        "12": "Trời lạnh, có thể có băng giá trên đỉnh cao"
+      },
+      "getting_around": "Trung tâm thị trấn đi bộ; các bản và đèo cách 2-15km, nên thuê xe máy hoặc taxi.",
+      "attractions": {
+        "Đỉnh Fansipan (cáp treo)": {
+          "zone": "fansipan",
+          "area": "Ga cáp treo Mường Hoa (cách thị trấn ~3km)",
+          "lat": 22.303,
+          "lon": 103.775,
+          "slot": "morning",
+          "hours": 4,
+          "vibe": [
+            "nóc nhà Đông Dương",
+            "săn mây",
+            "lạnh"
+          ]
+        },
+        "Bản Cát Cát": {
+          "zone": "trung_tam",
+          "area": "Cát Cát (cách trung tâm ~2km)",
+          "lat": 22.329,
+          "lon": 103.832,
+          "slot": "afternoon",
+          "hours": 2,
+          "vibe": [
+            "bản làng",
+            "check-in",
+            "đi bộ dốc"
+          ]
+        },
+        "Thung lũng Mường Hoa - Lao Chải - Tả Van": {
+          "zone": "muong_hoa",
+          "area": "Mường Hoa (cách trung tâm ~8-10km)",
+          "lat": 22.308,
+          "lon": 103.88,
+          "slot": "morning",
+          "hours": 4,
+          "vibe": [
+            "trekking",
+            "ruộng bậc thang",
+            "hoang sơ"
+          ]
+        },
+        "Đèo Ô Quy Hồ & Thác Bạc": {
+          "zone": "o_quy_ho",
+          "area": "Ô Quy Hồ (cách trung tâm ~12-15km)",
+          "lat": 22.353,
+          "lon": 103.775,
+          "slot": "afternoon",
+          "hours": 3,
+          "vibe": [
+            "hùng vĩ",
+            "hoàng hôn",
+            "đèo núi"
+          ]
+        },
+        "Nhà thờ đá & chợ đêm Sa Pa": {
+          "zone": "trung_tam",
+          "area": "Trung tâm thị trấn",
+          "lat": 22.3356,
+          "lon": 103.843,
+          "slot": "evening",
+          "hours": 1.5,
+          "vibe": [
+            "về đêm",
+            "đồ nướng",
+            "nhộn nhịp"
+          ]
+        },
+        "Tắm lá thuốc người Dao đỏ": {
+          "zone": "muong_hoa",
+          "area": "Khu bản Tả Van / Tả Phìn",
+          "lat": 22.31,
+          "lon": 103.87,
+          "slot": "evening",
+          "hours": 1,
+          "vibe": [
+            "thư giãn",
+            "văn hóa bản địa"
+          ]
+        }
+      },
+      "day_trips": [
+        "Chợ phiên Bắc Hà (Chủ nhật) - khoảng 2,5 giờ"
+      ]
+    },
+    "ha_long": {
+      "vibe": "Di sản vịnh với hàng nghìn đảo đá vôi; trải nghiệm chính là du thuyền, hang động và chèo kayak.",
+      "crowd_months": [
+        5,
+        6,
+        7
+      ],
+      "events": {
+        "4": "Dịp lễ 30/4 thường có hoạt động lễ hội, rất đông",
+        "8": "Mùa bão, tàu có thể bị hủy",
+        "9": "Mùa bão, tàu có thể bị hủy"
+      },
+      "getting_around": "Hang Sửng Sốt, Ti Tốp, hang Luồn đi chung trong tour du thuyền từ cảng Tuần Châu; Bãi Cháy và Hồng Gai trên bờ.",
+      "attractions": {
+        "Du thuyền vịnh Hạ Long": {
+          "zone": "vinh",
+          "area": "Xuất phát cảng Tuần Châu",
+          "lat": 20.93,
+          "lon": 106.99,
+          "slot": "fullday",
+          "hours": 6,
+          "vibe": [
+            "di sản",
+            "thư thái",
+            "điểm nhấn chuyến đi"
+          ]
+        },
+        "Hang Sửng Sốt": {
+          "zone": "vinh",
+          "area": "Trên vịnh",
+          "lat": 20.843,
+          "lon": 107.088,
+          "slot": "morning",
+          "hours": 1,
+          "vibe": [
+            "hang động",
+            "kỳ vĩ"
+          ],
+          "part_of": "Du thuyền vịnh Hạ Long"
+        },
+        "Đảo Ti Tốp": {
+          "zone": "vinh",
+          "area": "Trên vịnh",
+          "lat": 20.86,
+          "lon": 107.07,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "leo núi ngắm vịnh",
+            "tắm biển"
+          ],
+          "part_of": "Du thuyền vịnh Hạ Long"
+        },
+        "Chèo kayak hang Luồn": {
+          "zone": "vinh",
+          "area": "Trên vịnh",
+          "lat": 20.845,
+          "lon": 107.092,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "phiêu lưu",
+            "gần thiên nhiên"
+          ],
+          "part_of": "Du thuyền vịnh Hạ Long"
+        },
+        "Bảo tàng Quảng Ninh": {
+          "zone": "hong_gai",
+          "area": "TP Hạ Long - Hồng Gai",
+          "lat": 20.952,
+          "lon": 107.085,
+          "slot": "morning",
+          "hours": 1.5,
+          "vibe": [
+            "kiến trúc độc đáo",
+            "trong nhà"
+          ]
+        },
+        "Sun World Hạ Long": {
+          "zone": "bai_chay",
+          "area": "Bãi Cháy",
+          "lat": 20.956,
+          "lon": 107.045,
+          "slot": "afternoon",
+          "hours": 4,
+          "vibe": [
+            "vui chơi",
+            "hợp gia đình",
+            "vòng quay về đêm"
+          ]
+        }
+      },
+      "day_trips": [
+        "Đảo Cát Bà / vịnh Lan Hạ",
+        "Yên Tử - khoảng 1 giờ"
+      ]
+    },
+    "da_lat": {
+      "vibe": "Thành phố ngàn hoa se lạnh quanh năm, đồi thông, cà phê săn mây; lãng mạn và chill.",
+      "crowd_months": [
+        12,
+        1,
+        6,
+        7
+      ],
+      "events": {
+        "1": "Mai anh đào bắt đầu nở (tháng 1-2)",
+        "2": "Mai anh đào nở, cao điểm Tết",
+        "11": "Mùa hoa dã quỳ, cỏ hồng",
+        "12": "Festival Hoa Đà Lạt thường diễn ra tháng 12 (tùy năm)"
+      },
+      "getting_around": "Trung tâm quanh hồ Xuân Hương đi bộ được; các điểm phía Nam (Trúc Lâm, Datanla) gần nhau, cách trung tâm ~6km.",
+      "attractions": {
+        "Hồ Xuân Hương & chợ Đà Lạt": {
+          "zone": "trung_tam",
+          "area": "Trung tâm",
+          "lat": 11.942,
+          "lon": 108.44,
+          "slot": "evening",
+          "hours": 2,
+          "vibe": [
+            "chợ đêm",
+            "đồ nướng",
+            "se lạnh"
+          ]
+        },
+        "Thung lũng Tình Yêu": {
+          "zone": "phia_bac",
+          "area": "Phía Bắc (cách trung tâm ~5km)",
+          "lat": 11.978,
+          "lon": 108.45,
+          "slot": "morning",
+          "hours": 2,
+          "vibe": [
+            "check-in",
+            "hoa",
+            "hợp cặp đôi"
+          ]
+        },
+        "Thiền viện Trúc Lâm & hồ Tuyền Lâm": {
+          "zone": "phia_nam",
+          "area": "Phía Nam (cách trung tâm ~6km)",
+          "lat": 11.903,
+          "lon": 108.437,
+          "slot": "morning",
+          "hours": 2.5,
+          "vibe": [
+            "thanh tịnh",
+            "view hồ",
+            "cáp treo"
+          ]
+        },
+        "Thác Datanla (máng trượt)": {
+          "zone": "phia_nam",
+          "area": "Đèo Prenn (cách trung tâm ~6km)",
+          "lat": 11.901,
+          "lon": 108.449,
+          "slot": "afternoon",
+          "hours": 2,
+          "vibe": [
+            "mạo hiểm",
+            "vui nhộn"
+          ]
+        },
+        "Ga Đà Lạt": {
+          "zone": "trung_tam",
+          "area": "Phía Đông, gần trung tâm",
+          "lat": 11.942,
+          "lon": 108.455,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "cổ điển",
+            "check-in"
+          ]
+        },
+        "Crazy House (Biệt thự Hằng Nga)": {
+          "zone": "trung_tam",
+          "area": "Trung tâm",
+          "lat": 11.935,
+          "lon": 108.431,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "kiến trúc lạ",
+            "trong nhà"
+          ]
+        },
+        "Quán cà phê view đồi thông": {
+          "zone": "trung_tam",
+          "area": "Ven trung tâm",
+          "lat": 11.95,
+          "lon": 108.42,
+          "slot": "morning",
+          "hours": 1.5,
+          "vibe": [
+            "chill",
+            "săn mây",
+            "yên tĩnh"
+          ]
+        }
+      },
+      "day_trips": [
+        "Làng Cù Lần",
+        "Thác Pongour - khoảng 1 giờ"
+      ]
+    },
+    "nha_trang": {
+      "vibe": "Thành phố biển sôi động, nhiều đảo, lặn biển và khu vui chơi; về đêm nhộn nhịp.",
+      "crowd_months": [
+        6,
+        7,
+        8
+      ],
+      "events": {
+        "6": "Festival Biển Nha Trang (thường vào năm lẻ, tùy năm)",
+        "10": "Bắt đầu mùa mưa",
+        "11": "Mùa mưa, biển động"
+      },
+      "getting_around": "Trung tâm dọc đường Trần Phú; cảng Cầu Đá ở phía Nam (~6km), tắm bùn và Ponagar ở phía Bắc.",
+      "attractions": {
+        "Tour 4 đảo vịnh Nha Trang": {
+          "zone": "cau_da",
+          "area": "Xuất phát cảng Cầu Đá",
+          "lat": 12.205,
+          "lon": 109.215,
+          "slot": "fullday",
+          "hours": 6,
+          "vibe": [
+            "lặn ngắm san hô",
+            "sôi động"
+          ]
+        },
+        "Tháp Bà Ponagar": {
+          "zone": "phia_bac",
+          "area": "Phía Bắc (Vĩnh Phước)",
+          "lat": 12.265,
+          "lon": 109.195,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "văn hóa Chăm",
+            "tâm linh"
+          ]
+        },
+        "VinWonders Nha Trang": {
+          "zone": "hon_tre",
+          "area": "Đảo Hòn Tre",
+          "lat": 12.22,
+          "lon": 109.24,
+          "slot": "fullday",
+          "hours": 6,
+          "vibe": [
+            "vui chơi",
+            "hợp gia đình",
+            "đông khách"
+          ]
+        },
+        "Tắm bùn khoáng I-Resort": {
+          "zone": "phia_bac",
+          "area": "Vĩnh Ngọc (phía Bắc, cách trung tâm ~7km)",
+          "lat": 12.29,
+          "lon": 109.17,
+          "slot": "afternoon",
+          "hours": 2.5,
+          "vibe": [
+            "thư giãn",
+            "chăm sóc sức khỏe"
+          ]
+        },
+        "Viện Hải dương học": {
+          "zone": "cau_da",
+          "area": "Cầu Đá (phía Nam)",
+          "lat": 12.207,
+          "lon": 109.214,
+          "slot": "morning",
+          "hours": 1.5,
+          "vibe": [
+            "sinh vật biển",
+            "hợp trẻ em",
+            "trong nhà"
+          ]
+        },
+        "Chợ Đầm": {
+          "zone": "trung_tam",
+          "area": "Trung tâm",
+          "lat": 12.254,
+          "lon": 109.192,
+          "slot": "evening",
+          "hours": 1.5,
+          "vibe": [
+            "hải sản khô",
+            "mua sắm"
+          ]
+        }
+      },
+      "day_trips": [
+        "Đảo Bình Ba / Bình Hưng",
+        "Vịnh Ninh Vân, Dốc Lết"
+      ]
+    },
+    "phu_quoc": {
+      "vibe": "Đảo ngọc nắng vàng, biển xanh, nhiều resort và khu vui chơi; hoàng hôn rất đẹp.",
+      "crowd_months": [
+        12,
+        1,
+        2,
+        4
+      ],
+      "events": {
+        "12": "Đầu mùa khô, biển đẹp, cao điểm khách",
+        "6": "Mùa mưa, biển phía Tây động",
+        "8": "Mùa mưa, biển phía Tây động"
+      },
+      "getting_around": "Đảo dài ~50km: cụm Bắc (Safari, Grand World), cụm Dương Đông ở giữa, cụm Nam (Bãi Sao, Hòn Thơm, nhà tù) cách cụm Bắc ~40km - nên mỗi ngày đi một cụm.",
+      "attractions": {
+        "Bãi Sao": {
+          "zone": "nam_dao",
+          "area": "Nam đảo (An Thới)",
+          "lat": 10.057,
+          "lon": 104.036,
+          "slot": "morning",
+          "hours": 3,
+          "vibe": [
+            "cát trắng",
+            "biển êm",
+            "thư giãn"
+          ]
+        },
+        "Cáp treo Hòn Thơm": {
+          "zone": "nam_dao",
+          "area": "Nam đảo (An Thới)",
+          "lat": 10.027,
+          "lon": 104.008,
+          "slot": "afternoon",
+          "hours": 4,
+          "vibe": [
+            "cáp treo vượt biển",
+            "công viên nước"
+          ]
+        },
+        "Grand World & show Tinh hoa Việt Nam": {
+          "zone": "bac_dao",
+          "area": "Bắc đảo (Gành Dầu)",
+          "lat": 10.333,
+          "lon": 103.858,
+          "slot": "evening",
+          "hours": 3,
+          "vibe": [
+            "check-in",
+            "show về đêm",
+            "đông vui"
+          ]
+        },
+        "Ngắm hoàng hôn Dinh Cậu": {
+          "zone": "duong_dong",
+          "area": "Dương Đông (trung tâm)",
+          "lat": 10.217,
+          "lon": 103.956,
+          "slot": "evening",
+          "hours": 1,
+          "vibe": [
+            "hoàng hôn",
+            "tâm linh",
+            "lãng mạn"
+          ]
+        },
+        "Vinpearl Safari": {
+          "zone": "bac_dao",
+          "area": "Bắc đảo (Gành Dầu)",
+          "lat": 10.338,
+          "lon": 103.89,
+          "slot": "morning",
+          "hours": 4,
+          "vibe": [
+            "động vật",
+            "hợp trẻ em"
+          ]
+        },
+        "Nhà tù Phú Quốc": {
+          "zone": "nam_dao",
+          "area": "Nam đảo (An Thới)",
+          "lat": 10.041,
+          "lon": 104.017,
+          "slot": "afternoon",
+          "hours": 1,
+          "vibe": [
+            "lịch sử",
+            "trong nhà"
+          ]
+        },
+        "Chợ đêm Phú Quốc": {
+          "zone": "duong_dong",
+          "area": "Dương Đông (trung tâm)",
+          "lat": 10.216,
+          "lon": 103.96,
+          "slot": "evening",
+          "hours": 1.5,
+          "vibe": [
+            "hải sản",
+            "về đêm",
+            "nhộn nhịp"
+          ]
+        }
+      },
+      "day_trips": [
+        "Tour câu mực đêm",
+        "Lặn ngắm san hô quần đảo An Thới"
+      ]
+    },
+    "ho_chi_minh": {
+      "vibe": "Đô thị năng động nhất cả nước, ẩm thực đa dạng, cuộc sống về đêm sôi động.",
+      "crowd_months": [
+        1,
+        2
+      ],
+      "events": {
+        "1": "Đường hoa Nguyễn Huệ dịp Tết (tháng 1 hoặc 2 tùy năm)",
+        "2": "Không khí Tết",
+        "4": "Dịp lễ 30/4, nhiều hoạt động kỷ niệm"
+      },
+      "getting_around": "Các điểm chính tập trung Quận 1, đi bộ được; Địa đạo Củ Chi cách 60-70km, cần nửa ngày.",
+      "attractions": {
+        "Dinh Độc Lập": {
+          "zone": "quan_1",
+          "area": "Quận 1",
+          "lat": 10.777,
+          "lon": 106.695,
+          "slot": "morning",
+          "hours": 1.5,
+          "vibe": [
+            "lịch sử",
+            "kiến trúc"
+          ]
+        },
+        "Nhà thờ Đức Bà & Bưu điện Thành phố": {
+          "zone": "quan_1",
+          "area": "Quận 1",
+          "lat": 10.7798,
+          "lon": 106.699,
+          "slot": "morning",
+          "hours": 1,
+          "vibe": [
+            "kiến trúc Pháp",
+            "check-in"
+          ]
+        },
+        "Bảo tàng Chứng tích Chiến tranh": {
+          "zone": "quan_1",
+          "area": "Quận 3 (giáp Quận 1)",
+          "lat": 10.7795,
+          "lon": 106.6921,
+          "slot": "afternoon",
+          "hours": 2,
+          "vibe": [
+            "lịch sử",
+            "sâu lắng",
+            "trong nhà"
+          ]
+        },
+        "Chợ Bến Thành": {
+          "zone": "quan_1",
+          "area": "Quận 1",
+          "lat": 10.7725,
+          "lon": 106.698,
+          "slot": "afternoon",
+          "hours": 1.5,
+          "vibe": [
+            "mua sắm",
+            "ẩm thực"
+          ]
+        },
+        "Phố đi bộ Nguyễn Huệ & Bitexco": {
+          "zone": "quan_1",
+          "area": "Quận 1",
+          "lat": 10.774,
+          "lon": 106.704,
+          "slot": "evening",
+          "hours": 2,
+          "vibe": [
+            "về đêm",
+            "sôi động",
+            "view thành phố"
+          ]
+        },
+        "Địa đạo Củ Chi": {
+          "zone": "cu_chi",
+          "area": "Củ Chi (cách trung tâm ~60-70km)",
+          "lat": 11.143,
+          "lon": 106.463,
+          "slot": "morning",
+          "hours": 5,
+          "vibe": [
+            "lịch sử",
+            "trải nghiệm",
+            "đi xa"
+          ]
+        },
+        "Du thuyền sông Sài Gòn buổi tối": {
+          "zone": "quan_1",
+          "area": "Bến Bạch Đằng, Quận 1",
+          "lat": 10.774,
+          "lon": 106.707,
+          "slot": "evening",
+          "hours": 2,
+          "vibe": [
+            "lãng mạn",
+            "về đêm"
+          ]
+        }
+      },
+      "day_trips": [
+        "Miền Tây sông nước (Mỹ Tho - Bến Tre) - khoảng 2 giờ",
+        "Cần Giờ - khoảng 2 giờ"
+      ]
+    }
+  }
+}

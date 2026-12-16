@@ -1,0 +1,402 @@
+{
+ "_meta": {
+  "source": "Nghi quyet 202/2025/QH15, hieu luc 1/7/2025"
+ },
+ "provinces": [
+  {
+   "id": "ha_noi",
+   "name": "Hà Nội",
+   "merged_from": [],
+   "main": "ha_noi",
+   "destinations": [
+    "ha_noi",
+    "ba_vi"
+   ]
+  },
+  {
+   "id": "hue",
+   "name": "Huế",
+   "merged_from": [
+    "Thừa Thiên Huế"
+   ],
+   "main": "hue",
+   "destinations": [
+    "hue"
+   ]
+  },
+  {
+   "id": "hai_phong",
+   "name": "Hải Phòng",
+   "merged_from": [
+    "Hải Dương"
+   ],
+   "main": "hai_phong",
+   "destinations": [
+    "hai_phong",
+    "cat_ba",
+    "con_son"
+   ]
+  },
+  {
+   "id": "da_nang",
+   "name": "Đà Nẵng",
+   "merged_from": [
+    "Quảng Nam"
+   ],
+   "main": "da_nang",
+   "destinations": [
+    "da_nang",
+    "hoi_an"
+   ]
+  },
+  {
+   "id": "ho_chi_minh",
+   "name": "TP. Hồ Chí Minh",
+   "merged_from": [
+    "Bình Dương",
+    "Bà Rịa - Vũng Tàu"
+   ],
+   "main": "ho_chi_minh",
+   "destinations": [
+    "ho_chi_minh",
+    "vung_tau",
+    "ho_tram",
+    "con_dao"
+   ]
+  },
+  {
+   "id": "can_tho",
+   "name": "Cần Thơ",
+   "merged_from": [
+    "Sóc Trăng",
+    "Hậu Giang"
+   ],
+   "main": "can_tho",
+   "destinations": [
+    "can_tho",
+    "soc_trang"
+   ]
+  },
+  {
+   "id": "lai_chau",
+   "name": "Lai Châu",
+   "merged_from": [],
+   "main": "lai_chau",
+   "destinations": [
+    "lai_chau"
+   ]
+  },
+  {
+   "id": "dien_bien",
+   "name": "Điện Biên",
+   "merged_from": [],
+   "main": "dien_bien",
+   "destinations": [
+    "dien_bien"
+   ]
+  },
+  {
+   "id": "son_la",
+   "name": "Sơn La",
+   "merged_from": [],
+   "main": "moc_chau",
+   "destinations": [
+    "moc_chau",
+    "ta_xua"
+   ]
+  },
+  {
+   "id": "lang_son",
+   "name": "Lạng Sơn",
+   "merged_from": [],
+   "main": "lang_son",
+   "destinations": [
+    "lang_son"
+   ]
+  },
+  {
+   "id": "quang_ninh",
+   "name": "Quảng Ninh",
+   "merged_from": [],
+   "main": "ha_long",
+   "destinations": [
+    "ha_long",
+    "yen_tu",
+    "co_to",
+    "binh_lieu"
+   ]
+  },
+  {
+   "id": "thanh_hoa",
+   "name": "Thanh Hóa",
+   "merged_from": [],
+   "main": "sam_son",
+   "destinations": [
+    "sam_son",
+    "pu_luong"
+   ]
+  },
+  {
+   "id": "nghe_an",
+   "name": "Nghệ An",
+   "merged_from": [],
+   "main": "vinh_cua_lo",
+   "destinations": [
+    "vinh_cua_lo"
+   ]
+  },
+  {
+   "id": "ha_tinh",
+   "name": "Hà Tĩnh",
+   "merged_from": [],
+   "main": "ha_tinh",
+   "destinations": [
+    "ha_tinh"
+   ]
+  },
+  {
+   "id": "cao_bang",
+   "name": "Cao Bằng",
+   "merged_from": [],
+   "main": "cao_bang",
+   "destinations": [
+    "cao_bang"
+   ]
+  },
+  {
+   "id": "tuyen_quang",
+   "name": "Tuyên Quang",
+   "merged_from": [
+    "Hà Giang"
+   ],
+   "main": "tuyen_quang",
+   "destinations": [
+    "tuyen_quang",
+    "ha_giang"
+   ]
+  },
+  {
+   "id": "lao_cai",
+   "name": "Lào Cai",
+   "merged_from": [
+    "Yên Bái"
+   ],
+   "main": "sa_pa",
+   "destinations": [
+    "sa_pa",
+    "mu_cang_chai",
+    "bac_ha"
+   ]
+  },
+  {
+   "id": "thai_nguyen",
+   "name": "Thái Nguyên",
+   "merged_from": [
+    "Bắc Kạn"
+   ],
+   "main": "thai_nguyen",
+   "destinations": [
+    "thai_nguyen",
+    "ba_be"
+   ]
+  },
+  {
+   "id": "phu_tho",
+   "name": "Phú Thọ",
+   "merged_from": [
+    "Vĩnh Phúc",
+    "Hòa Bình"
+   ],
+   "main": "phu_tho",
+   "destinations": [
+    "phu_tho",
+    "tam_dao",
+    "mai_chau"
+   ]
+  },
+  {
+   "id": "bac_ninh",
+   "name": "Bắc Ninh",
+   "merged_from": [
+    "Bắc Giang"
+   ],
+   "main": "bac_ninh",
+   "destinations": [
+    "bac_ninh"
+   ]
+  },
+  {
+   "id": "hung_yen",
+   "name": "Hưng Yên",
+   "merged_from": [
+    "Thái Bình"
+   ],
+   "main": "hung_yen",
+   "destinations": [
+    "hung_yen"
+   ]
+  },
+  {
+   "id": "ninh_binh",
+   "name": "Ninh Bình",
+   "merged_from": [
+    "Hà Nam",
+    "Nam Định"
+   ],
+   "main": "ninh_binh",
+   "destinations": [
+    "ninh_binh",
+    "nam_dinh"
+   ]
+  },
+  {
+   "id": "quang_tri",
+   "name": "Quảng Trị",
+   "merged_from": [
+    "Quảng Bình"
+   ],
+   "main": "quang_tri",
+   "destinations": [
+    "quang_tri",
+    "phong_nha"
+   ]
+  },
+  {
+   "id": "quang_ngai",
+   "name": "Quảng Ngãi",
+   "merged_from": [
+    "Kon Tum"
+   ],
+   "main": "ly_son",
+   "destinations": [
+    "ly_son",
+    "mang_den"
+   ]
+  },
+  {
+   "id": "gia_lai",
+   "name": "Gia Lai",
+   "merged_from": [
+    "Bình Định"
+   ],
+   "main": "pleiku",
+   "destinations": [
+    "pleiku",
+    "quy_nhon"
+   ]
+  },
+  {
+   "id": "khanh_hoa",
+   "name": "Khánh Hòa",
+   "merged_from": [
+    "Ninh Thuận"
+   ],
+   "main": "nha_trang",
+   "destinations": [
+    "nha_trang",
+    "ninh_chu"
+   ]
+  },
+  {
+   "id": "lam_dong",
+   "name": "Lâm Đồng",
+   "merged_from": [
+    "Đắk Nông",
+    "Bình Thuận"
+   ],
+   "main": "da_lat",
+   "destinations": [
+    "da_lat",
+    "mui_ne",
+    "phu_quy",
+    "ta_dung"
+   ]
+  },
+  {
+   "id": "dak_lak",
+   "name": "Đắk Lắk",
+   "merged_from": [
+    "Phú Yên"
+   ],
+   "main": "buon_ma_thuot",
+   "destinations": [
+    "buon_ma_thuot",
+    "tuy_hoa"
+   ]
+  },
+  {
+   "id": "dong_nai",
+   "name": "Đồng Nai",
+   "merged_from": [
+    "Bình Phước"
+   ],
+   "main": "dong_nai",
+   "destinations": [
+    "dong_nai"
+   ]
+  },
+  {
+   "id": "tay_ninh",
+   "name": "Tây Ninh",
+   "merged_from": [
+    "Long An"
+   ],
+   "main": "tay_ninh",
+   "destinations": [
+    "tay_ninh"
+   ]
+  },
+  {
+   "id": "vinh_long",
+   "name": "Vĩnh Long",
+   "merged_from": [
+    "Bến Tre",
+    "Trà Vinh"
+   ],
+   "main": "vinh_long",
+   "destinations": [
+    "vinh_long",
+    "ben_tre",
+    "tra_vinh"
+   ]
+  },
+  {
+   "id": "dong_thap",
+   "name": "Đồng Tháp",
+   "merged_from": [
+    "Tiền Giang"
+   ],
+   "main": "sa_dec",
+   "destinations": [
+    "sa_dec",
+    "my_tho"
+   ]
+  },
+  {
+   "id": "ca_mau",
+   "name": "Cà Mau",
+   "merged_from": [
+    "Bạc Liêu"
+   ],
+   "main": "ca_mau",
+   "destinations": [
+    "ca_mau",
+    "bac_lieu"
+   ]
+  },
+  {
+   "id": "an_giang",
+   "name": "An Giang",
+   "merged_from": [
+    "Kiên Giang"
+   ],
+   "main": "chau_doc",
+   "destinations": [
+    "chau_doc",
+    "phu_quoc",
+    "ha_tien",
+    "nam_du"
+   ]
+  }
+ ]
+}

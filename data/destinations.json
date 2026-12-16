@@ -1,0 +1,185 @@
+{
+  "_meta": {
+    "version": 1,
+    "currency": "VND",
+    "note": "Chi phi/ngay/nguoi (an o + an uong + di lai noi thanh + ve tham quan). transport_vnd: ve khu hoi trung binh tu Ha Noi/TP.HCM."
+  },
+  "destinations": [
+    {
+      "id": "ha_noi", "name": "Hà Nội", "aliases": ["ha noi", "hanoi", "thu do"],
+      "region": "Bắc", "best_months": [3, 4, 10, 11], "rainy_months": [6, 7, 8],
+      "climate": "Bốn mùa rõ rệt; mùa hè nóng ẩm, mưa nhiều; mùa thu mát (tháng 9-11).",
+      "daily_cost_vnd": {"budget": 600000, "mid": 1300000, "luxury": 3500000},
+      "transport_vnd": 1800000,
+      "attractions": [
+        {"name": "Hồ Hoàn Kiếm & phố cổ 36 phố phường", "indoor": false},
+        {"name": "Văn Miếu - Quốc Tử Giám", "indoor": false},
+        {"name": "Lăng Bác & Chùa Một Cột", "indoor": false},
+        {"name": "Bảo tàng Dân tộc học", "indoor": true},
+        {"name": "Nhà tù Hỏa Lò", "indoor": true},
+        {"name": "Xem múa rối nước Thăng Long", "indoor": true},
+        {"name": "Hồ Tây & chùa Trấn Quốc", "indoor": false}
+      ],
+      "foods": ["phở bò", "bún chả", "chả cá Lã Vọng", "bánh cuốn", "cà phê trứng"],
+      "tips": "Phố đi bộ quanh Hồ Gươm mở tối thứ 6 đến Chủ nhật."
+    },
+    {
+      "id": "da_nang", "name": "Đà Nẵng", "aliases": ["da nang", "danang"],
+      "region": "Trung", "best_months": [3, 4, 5, 6, 7, 8], "rainy_months": [9, 10, 11, 12],
+      "climate": "Mùa khô tháng 2-8 nắng đẹp; mùa mưa bão tháng 9-12.",
+      "daily_cost_vnd": {"budget": 700000, "mid": 1500000, "luxury": 4000000},
+      "transport_vnd": 2200000,
+      "attractions": [
+        {"name": "Biển Mỹ Khê", "indoor": false},
+        {"name": "Bà Nà Hills & Cầu Vàng", "indoor": false},
+        {"name": "Ngũ Hành Sơn", "indoor": false},
+        {"name": "Bán đảo Sơn Trà & chùa Linh Ứng", "indoor": false},
+        {"name": "Bảo tàng Điêu khắc Chăm", "indoor": true},
+        {"name": "Cầu Rồng phun lửa (tối T7, CN)", "indoor": false},
+        {"name": "Chợ Hàn & chợ Cồn", "indoor": true}
+      ],
+      "foods": ["mì Quảng", "bún chả cá", "bánh tráng cuốn thịt heo", "hải sản"],
+      "tips": "Có thể kết hợp Hội An (30km) và Huế (100km)."
+    },
+    {
+      "id": "hoi_an", "name": "Hội An", "aliases": ["hoi an", "hoian", "pho co hoi an"],
+      "region": "Trung", "best_months": [2, 3, 4, 5], "rainy_months": [9, 10, 11, 12],
+      "climate": "Giống Đà Nẵng; tháng 10-11 phố cổ có thể ngập lụt.",
+      "daily_cost_vnd": {"budget": 650000, "mid": 1400000, "luxury": 3800000},
+      "transport_vnd": 2300000,
+      "attractions": [
+        {"name": "Phố cổ & Chùa Cầu", "indoor": false},
+        {"name": "Thả đèn hoa đăng sông Hoài", "indoor": false},
+        {"name": "Rừng dừa Bảy Mẫu", "indoor": false},
+        {"name": "Biển An Bàng", "indoor": false},
+        {"name": "Hội quán Phúc Kiến & nhà cổ Tấn Ký", "indoor": true},
+        {"name": "Show Ký ức Hội An", "indoor": true},
+        {"name": "Lớp học nấu ăn làng rau Trà Quế", "indoor": true}
+      ],
+      "foods": ["cao lầu", "cơm gà Hội An", "bánh mì Phượng", "bánh bao bánh vạc"],
+      "tips": "Mua vé tham quan phố cổ; đêm rằm phố cổ tắt điện, thắp đèn lồng."
+    },
+    {
+      "id": "hue", "name": "Huế", "aliases": ["hue", "co do hue"],
+      "region": "Trung", "best_months": [2, 3, 4], "rainy_months": [9, 10, 11, 12],
+      "climate": "Mưa rất nhiều tháng 9-12; hè (5-8) nóng gay gắt.",
+      "daily_cost_vnd": {"budget": 550000, "mid": 1200000, "luxury": 3000000},
+      "transport_vnd": 2000000,
+      "attractions": [
+        {"name": "Đại Nội - Hoàng thành Huế", "indoor": false},
+        {"name": "Lăng Khải Định", "indoor": false},
+        {"name": "Lăng Tự Đức", "indoor": false},
+        {"name": "Chùa Thiên Mụ", "indoor": false},
+        {"name": "Bảo tàng Cổ vật Cung đình", "indoor": true},
+        {"name": "Nghe ca Huế trên sông Hương", "indoor": true}
+      ],
+      "foods": ["bún bò Huế", "cơm hến", "bánh bèo - nậm - lọc", "chè Huế"],
+      "tips": "Festival Huế thường tổ chức vào các năm chẵn."
+    },
+    {
+      "id": "sa_pa", "name": "Sa Pa", "aliases": ["sa pa", "sapa", "lao cai", "fansipan"],
+      "region": "Bắc", "best_months": [3, 4, 5, 9, 10], "rainy_months": [6, 7, 8],
+      "climate": "Mát quanh năm; mùa đông rất lạnh, có thể có băng tuyết; mùa lúa chín tháng 9.",
+      "daily_cost_vnd": {"budget": 600000, "mid": 1300000, "luxury": 3500000},
+      "transport_vnd": 900000,
+      "attractions": [
+        {"name": "Đỉnh Fansipan (cáp treo)", "indoor": false},
+        {"name": "Bản Cát Cát", "indoor": false},
+        {"name": "Thung lũng Mường Hoa - Lao Chải - Tả Van", "indoor": false},
+        {"name": "Đèo Ô Quy Hồ & Thác Bạc", "indoor": false},
+        {"name": "Nhà thờ đá & chợ đêm Sa Pa", "indoor": false},
+        {"name": "Tắm lá thuốc người Dao đỏ", "indoor": true}
+      ],
+      "foods": ["thắng cố", "lẩu cá hồi", "cơm lam", "thịt lợn cắp nách"],
+      "tips": "Xe giường nằm Hà Nội - Sa Pa khoảng 5-6 giờ."
+    },
+    {
+      "id": "ha_long", "name": "Hạ Long", "aliases": ["ha long", "halong", "vinh ha long", "quang ninh"],
+      "region": "Bắc", "best_months": [3, 4, 5, 9, 10, 11], "rainy_months": [6, 7, 8],
+      "climate": "Hè có bão; xuân và thu thời tiết đẹp để đi thuyền.",
+      "daily_cost_vnd": {"budget": 800000, "mid": 2000000, "luxury": 5000000},
+      "transport_vnd": 500000,
+      "attractions": [
+        {"name": "Du thuyền vịnh Hạ Long", "indoor": false},
+        {"name": "Hang Sửng Sốt", "indoor": true},
+        {"name": "Đảo Ti Tốp", "indoor": false},
+        {"name": "Chèo kayak hang Luồn", "indoor": false},
+        {"name": "Bảo tàng Quảng Ninh", "indoor": true},
+        {"name": "Sun World Hạ Long", "indoor": false}
+      ],
+      "foods": ["chả mực", "sá sùng", "hàu nướng", "bánh cuốn chả mực"],
+      "tips": "Tàu có thể bị cấm ra khơi khi có bão - nên có phương án dự phòng."
+    },
+    {
+      "id": "da_lat", "name": "Đà Lạt", "aliases": ["da lat", "dalat", "lam dong"],
+      "region": "Tây Nguyên", "best_months": [12, 1, 2, 3], "rainy_months": [6, 7, 8, 9, 10],
+      "climate": "Mát lạnh quanh năm (15-24°C); mùa mưa tháng 5-10 thường mưa chiều.",
+      "daily_cost_vnd": {"budget": 550000, "mid": 1200000, "luxury": 3200000},
+      "transport_vnd": 1500000,
+      "attractions": [
+        {"name": "Hồ Xuân Hương & chợ Đà Lạt", "indoor": false},
+        {"name": "Thung lũng Tình Yêu", "indoor": false},
+        {"name": "Thiền viện Trúc Lâm & hồ Tuyền Lâm", "indoor": false},
+        {"name": "Thác Datanla (máng trượt)", "indoor": false},
+        {"name": "Ga Đà Lạt", "indoor": false},
+        {"name": "Crazy House (Biệt thự Hằng Nga)", "indoor": true},
+        {"name": "Quán cà phê view đồi thông", "indoor": true}
+      ],
+      "foods": ["bánh tráng nướng", "lẩu gà lá é", "sữa đậu nành nóng", "bánh căn"],
+      "tips": "Mùa dã quỳ tháng 11, hoa mai anh đào tháng 1-2."
+    },
+    {
+      "id": "nha_trang", "name": "Nha Trang", "aliases": ["nha trang", "nhatrang", "khanh hoa"],
+      "region": "Nam Trung Bộ", "best_months": [1, 2, 3, 4, 5, 6, 7, 8], "rainy_months": [10, 11, 12],
+      "climate": "Nắng gần như quanh năm; mưa tập trung tháng 10-12.",
+      "daily_cost_vnd": {"budget": 650000, "mid": 1500000, "luxury": 4000000},
+      "transport_vnd": 1800000,
+      "attractions": [
+        {"name": "Tour 4 đảo vịnh Nha Trang", "indoor": false},
+        {"name": "Tháp Bà Ponagar", "indoor": false},
+        {"name": "VinWonders Nha Trang", "indoor": false},
+        {"name": "Tắm bùn khoáng I-Resort", "indoor": true},
+        {"name": "Viện Hải dương học", "indoor": true},
+        {"name": "Chợ Đầm", "indoor": true}
+      ],
+      "foods": ["bún chả cá", "nem nướng Ninh Hòa", "bánh căn", "hải sản"],
+      "tips": "Tháng 10-12 có thể biển động, hạn chế tour đảo."
+    },
+    {
+      "id": "phu_quoc", "name": "Phú Quốc", "aliases": ["phu quoc", "phuquoc", "dao ngoc", "kien giang"],
+      "region": "Nam", "best_months": [11, 12, 1, 2, 3, 4], "rainy_months": [6, 7, 8, 9],
+      "climate": "Mùa khô tháng 11-4 biển êm; mùa mưa tháng 5-10 biển phía Tây động.",
+      "daily_cost_vnd": {"budget": 800000, "mid": 2000000, "luxury": 5500000},
+      "transport_vnd": 2500000,
+      "attractions": [
+        {"name": "Bãi Sao", "indoor": false},
+        {"name": "Cáp treo Hòn Thơm", "indoor": false},
+        {"name": "Grand World & show Tinh hoa Việt Nam", "indoor": true},
+        {"name": "Ngắm hoàng hôn Dinh Cậu", "indoor": false},
+        {"name": "Vinpearl Safari", "indoor": false},
+        {"name": "Nhà tù Phú Quốc", "indoor": true},
+        {"name": "Chợ đêm Phú Quốc", "indoor": false}
+      ],
+      "foods": ["gỏi cá trích", "bún quậy", "nhum nướng", "hải sản"],
+      "tips": "Người Việt được miễn visa; mùa mưa giá phòng rẻ hơn nhiều."
+    },
+    {
+      "id": "ho_chi_minh", "name": "TP. Hồ Chí Minh", "aliases": ["ho chi minh", "sai gon", "saigon", "tp hcm", "hcm", "tphcm"],
+      "region": "Nam", "best_months": [12, 1, 2, 3, 4], "rainy_months": [5, 6, 7, 8, 9, 10],
+      "climate": "Nóng quanh năm; mùa mưa tháng 5-10, mưa rào buổi chiều.",
+      "daily_cost_vnd": {"budget": 650000, "mid": 1500000, "luxury": 4000000},
+      "transport_vnd": 1800000,
+      "attractions": [
+        {"name": "Dinh Độc Lập", "indoor": true},
+        {"name": "Nhà thờ Đức Bà & Bưu điện Thành phố", "indoor": false},
+        {"name": "Bảo tàng Chứng tích Chiến tranh", "indoor": true},
+        {"name": "Chợ Bến Thành", "indoor": true},
+        {"name": "Phố đi bộ Nguyễn Huệ & Bitexco", "indoor": false},
+        {"name": "Địa đạo Củ Chi", "indoor": false},
+        {"name": "Du thuyền sông Sài Gòn buổi tối", "indoor": false}
+      ],
+      "foods": ["cơm tấm", "hủ tiếu Nam Vang", "bánh mì", "ốc"],
+      "tips": "Tránh giờ cao điểm 17-19h khi di chuyển."
+    }
+  ]
+}
