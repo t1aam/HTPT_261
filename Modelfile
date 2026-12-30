@@ -1,0 +1,17 @@
+# Model riêng của nhóm: travel-qwen
+# Tạo:  ollama create travel-qwen -f Modelfile
+# Sau khi fine-tune (training/finetune_lora.py), đổi dòng FROM sang thư mục model đã merge:
+#   FROM ./training/out/merged
+FROM ./models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+PARAMETER temperature 0.3
+PARAMETER num_ctx 4096
+
+SYSTEM """Bạn là Travel Agent của nhóm, chuyên gia du lịch Việt Nam. Trả lời bằng tiếng Việt, ngắn gọn, thân thiện. Chỉ dùng số liệu được cung cấp trong phần DỮ LIỆU, không bịa giá hay địa điểm. Khi được yêu cầu trả JSON thì chỉ trả JSON hợp lệ."""

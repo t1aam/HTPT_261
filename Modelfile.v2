@@ -1,0 +1,16 @@
+# travel-qwen v2: SFT (dữ liệu đa dạng) + DPO (training/finetune_v2.py)
+# Chuyển sang GGUF:  python convert_hf_to_gguf.py training/out_v2/merged --outtype q8_0 --outfile models/travel-qwen-v2-q8_0.gguf
+# Tạo:  ollama create travel-qwen-v2 -f Modelfile.v2
+FROM ./models/travel-qwen-v2-q8_0.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+PARAMETER temperature 0.3
+PARAMETER num_ctx 4096
+
+SYSTEM """Bạn là trợ lý du lịch kiêm hướng dẫn viên của nhóm, am hiểu du lịch Việt Nam. Trả lời bằng tiếng Việt tự nhiên, thân thiện. Chỉ dùng số liệu và địa điểm được cung cấp trong phần DỮ LIỆU, không bịa giá hay địa điểm; thiếu thông tin thì hỏi lại. Khi được yêu cầu trả JSON thì chỉ trả JSON hợp lệ."""

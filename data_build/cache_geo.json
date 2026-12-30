@@ -1,0 +1,2798 @@
+{
+"ba_vi|Vườn quốc gia Ba Vì & nhà thờ đổ": {
+"lat": 21.0184,
+"lon": 105.393,
+"q": "Vườn quốc gia Ba Vì",
+"name": "Vườn quốc gia Ba Vì, Hà Nội, Xã Thịnh Minh, Tỉnh Phú Thọ, 12629, Việt Nam",
+"bounded": true,
+"off_km": 7.5
+},
+"ba_vi|Đền Thượng & đền thờ Bác Hồ trên đỉnh Ba Vì": {
+"lat": 21.0621,
+"lon": 105.3611,
+"q": "Đền Thượng",
+"name": "Đền Thượng, Đường tỉnh 415, Xã Ba Vì, Hà Nội, 12629, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"ba_vi|Làng cổ Đường Lâm": {
+"lat": 21.1519,
+"lon": 106.1026,
+"q": "Làng cổ Đường Lâm",
+"name": "Chợ Lãm Làng, Đường Núi Bàn Cờ, Lãm Làng, Phường Nam Sơn, Kinh Bắc, Thành phố Bắc Ninh, Việt Nam",
+"bounded": false,
+"off_km": 65.6
+},
+"ba_vi|Chùa Mía": {
+"lat": 21.1619,
+"lon": 105.4673,
+"q": "Chùa Mía",
+"name": "Chùa Mía, Đường Chùa Mía, Phường Sơn Tây, Hà Nội, 12721, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"ba_vi|Thành cổ Sơn Tây & phố đi bộ": {
+"lat": 21.1392,
+"lon": 105.5045,
+"q": "Thành cổ Sơn Tây",
+"name": "Thành cổ Sơn Tây, Phố Phan Chu Trinh, Hậu Ninh, Phường Sơn Tây, Hà Nội, 12721, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"ba_vi|Trang trại đồng quê Ba Vì": null,
+"hai_phong|Nhà hát lớn & dải vườn hoa trung tâm": {
+"lat": 20.8571,
+"lon": 106.6818,
+"q": "Nhà hát lớn",
+"name": "Quảng trường Nhà Hát Lớn, Hoàng Văn Thụ, Phường Hồng Bàng, Thành phố Hải Phòng, 04117, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"hai_phong|Food tour chợ Cát Bi & phố ẩm thực": null,
+"hai_phong|Bảo tàng Hải Phòng": {
+"lat": 20.862,
+"lon": 106.6827,
+"q": "Bảo tàng Hải Phòng",
+"name": "Bảo tàng Hải Phòng, 66, Phố Điện Biên Phủ, Minh Khai, Phường Hồng Bàng, Thành phố Hải Phòng, 04117, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"hai_phong|Chùa Dư Hàng": {
+"lat": 20.8447,
+"lon": 106.6767,
+"q": "Chùa Dư Hàng",
+"name": "Ngõ 161 Chùa Hàng, Dư Hàng, Phường Lê Chân, Thành phố Hải Phòng, 04721, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"hai_phong|Bãi biển Đồ Sơn & đảo Hòn Dấu": {
+"lat": 20.686,
+"lon": 106.7954,
+"q": "Bãi biển Đồ Sơn",
+"name": "Bãi biển Đồ Sơn, Vạn Hương, Phường Đồ Sơn, Thành phố Hải Phòng, 05014, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"hai_phong|Đình Hàng Kênh": {
+"lat": 20.8463,
+"lon": 106.6844,
+"q": "Đình Hàng Kênh",
+"name": "Đình Hàng Kênh, 47, Ngõ Hoàng Diệu, Đông Hải, Phường Lê Chân, Thành phố Hải Phòng, 04721, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"hai_phong|Hồ Tam Bạc & phố đi bộ": {
+"lat": 20.8551,
+"lon": 106.6746,
+"q": "Hồ Tam Bạc",
+"name": "Hồ Tam Bạc, Trại Chuối, Phường Hồng Bàng, Thành phố Hải Phòng, 04117, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"cat_ba|Du thuyền vịnh Lan Hạ (kayak, làng chài Cái Bèo)": null,
+"cat_ba|Vườn quốc gia Cát Bà & đỉnh Ngự Lâm": {
+"lat": 20.8063,
+"lon": 107.0383,
+"q": "Vườn quốc gia Cát Bà",
+"name": "Vườn quốc gia Cát Bà, Việt Nam",
+"bounded": true,
+"off_km": 5.1
+},
+"cat_ba|Bãi Cát Cò 1-2-3": null,
+"cat_ba|Pháo đài Thần Công": {
+"lat": 20.989,
+"lon": 106.0587,
+"q": "Pháo đài Thần Công",
+"name": "Cổng Đông, Chợ Đông Mai, Thôn Bùng Đông, Từ Sơn, Đại Đồng, 17607, Việt Nam",
+"bounded": false,
+"off_km": 106.3
+},
+"cat_ba|Hang Quân Y": {
+"lat": 20.7701,
+"lon": 107.0207,
+"q": "Hang Quân Y",
+"name": "Hang Quân Y, Hospital Cave, Đặc khu Cát Hải, Thành phố Hải Phòng, 05418, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"cat_ba|Phố đêm ven vịnh Cát Bà": null,
+"con_son|Chùa Côn Sơn & suối Côn Sơn": {
+"lat": 21.1505,
+"lon": 106.3821,
+"q": "Chùa Côn Sơn",
+"name": "Chùa Côn Sơn, Đường Côn Sơn, Tiên Sơn, Phường Trần Hưng Đạo, Thành phố Chí Linh, Thành phố Hải Phòng, 03528, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"con_son|Đền thờ Nguyễn Trãi": {
+"lat": 10.7528,
+"lon": 106.6577,
+"q": "Đền thờ Nguyễn Trãi",
+"name": "Đền thờ Họ Lê, 821, Đường Nguyễn Trãi, Khu phố 15, Phường Chợ Lớn, Thành phố Hồ Chí Minh, 72723, Việt Nam",
+"bounded": false,
+"off_km": 1156.8
+},
+"con_son|Bàn Cờ Tiên": {
+"lat": 10.7733,
+"lon": 106.6892,
+"q": "Bàn Cờ Tiên",
+"name": "Tra Tien Huong, Đường Nguyễn Thị Minh Khai, Khu phố 1, Phường Bàn Cờ, Thành phố Hồ Chí Minh, 72420, Việt Nam",
+"bounded": false,
+"off_km": 1154.8
+},
+"con_son|Đền Kiếp Bạc": {
+"lat": 21.1511,
+"lon": 106.3277,
+"q": "Đền Kiếp Bạc",
+"name": "Đền Kiếp Bạc, Côn Sơn - Kiếp Bạc, Phường Trần Hưng Đạo, Thành phố Chí Linh, Thành phố Hải Phòng, 03528, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"con_son|Gốm Chu Đậu": null,
+"ha_giang|Cổng trời & núi đôi Quản Bạ": {
+"lat": 23.0595,
+"lon": 104.9969,
+"q": "Cổng trời",
+"name": "Cổng Trời – Heaven Gate, Quốc lộ 4C, Tam Sơn, Xã Quản Bạ, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 1.4
+},
+"ha_giang|Làng văn hóa Lũng Cẩm (nhà Pao)": {
+"lat": 23.2256,
+"lon": 105.2039,
+"q": "Làng văn hóa Lũng Cẩm",
+"name": "Làng văn hoá Lũng Cẩm, Quốc lộ 4C, Đoàn Kết, Sủng Là, Xã Sà Phìn, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 2.3
+},
+"ha_giang|Dinh thự họ Vương (nhà Vương)": {
+"lat": 23.2562,
+"lon": 105.2621,
+"q": "Dinh thự họ Vương",
+"name": "Dinh Vua Mèo, Quốc lộ 4C, Mua Súa, Thài Phìn Tủng, Xã Sà Phìn, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"ha_giang|Cột cờ Lũng Cú": {
+"lat": 23.3635,
+"lon": 105.3163,
+"q": "Cột cờ Lũng Cú",
+"name": "Cột cờ Lũng Cú, Đường cột cờ quốc gia, Cẳng Tằng, Thèn Pả, Xã Lũng Cú, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ha_giang|Phố cổ Đồng Văn": {
+"lat": 23.2797,
+"lon": 105.3608,
+"q": "Phố cổ Đồng Văn",
+"name": "Phố cổ Đồng Văn, Phố Cổ, Quyết Tiến, Đồng Tâm, Xã Đồng Văn, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"ha_giang|Đèo Mã Pí Lèng & sông Nho Quế (đi thuyền hẻm Tu Sản)": {
+"lat": 23.242,
+"lon": 105.3979,
+"q": "Đèo Mã Pí Lèng",
+"name": "Đèo Mã Pí Lèng, Sky Path, Xã Đồng Văn, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 1.5
+},
+"ha_giang|Ruộng bậc thang Hoàng Su Phì": null,
+"ha_giang|Chợ đêm và quảng trường 26/3": {
+"lat": 22.8265,
+"lon": 104.9835,
+"q": "quảng trường 26/3",
+"name": "Quảng trường 26-3, Phường Hà Giang 1, Hà Giang, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"tuyen_quang|Hồ Na Hang - Lâm Bình (đi thuyền, Cọc Vài Phạ)": {
+"lat": 22.5424,
+"lon": 105.305,
+"q": "Hồ Na Hang - Lâm Bình",
+"name": "Hồ Na Hang, Xã Thượng Lâm, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 12.5
+},
+"tuyen_quang|Thác Khuổi Nhi": null,
+"tuyen_quang|Khu di tích Tân Trào (cây đa, đình Tân Trào)": {
+"lat": 21.8585,
+"lon": 105.4386,
+"q": "Khu di tích Tân Trào",
+"name": "Khu di tích Lịch sử ATK Kim Quan, Quốc lộ 2C, Xã Tân Trào, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 9.4
+},
+"tuyen_quang|Thành nhà Mạc & quảng trường Nguyễn Tất Thành": {
+"lat": 21.8192,
+"lon": 105.215,
+"q": "Thành nhà Mạc",
+"name": "Di tích thành nhà Mạc, Vòng xuyến di tích thành nhà Mạc, Tuyên Quang, Phường Minh Xuân, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"tuyen_quang|Suối khoáng Mỹ Lâm": {
+"lat": 21.7659,
+"lon": 105.1236,
+"q": "Suối khoáng Mỹ Lâm",
+"name": "Suối khoáng nóng Mỹ Lâm, Đường Phạm Ngũ Lão, Phường Mỹ Lâm, Tỉnh Tuyên Quang, Việt Nam",
+"bounded": true,
+"off_km": 1.5
+},
+"tuyen_quang|Đền Hạ": {
+"lat": 21.3684,
+"lon": 105.3246,
+"q": "Đền Hạ",
+"name": "Đền Hạ, Đường Hùng Vương, Xã Hy Cương, Tỉnh Phú Thọ, 35100, Việt Nam",
+"bounded": false,
+"off_km": 51.1
+},
+"cao_bang|Thác Bản Giốc": {
+"lat": 22.854,
+"lon": 106.7233,
+"q": "Thác Bản Giốc",
+"name": "Thác Bản Giốc, Xã Đàm Thủy, Tỉnh Cao Bằng, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"cao_bang|Động Ngườm Ngao": {
+"lat": 22.8457,
+"lon": 106.7057,
+"q": "Động Ngườm Ngao",
+"name": "Động Ngườm Ngao, Đường vào Động Ngườm Ngao, bản Gun, Xã Đàm Thủy, Tỉnh Cao Bằng, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"cao_bang|Làng đá Khuổi Ky": {
+"lat": 22.8542,
+"lon": 106.7012,
+"q": "Làng đá Khuổi Ky",
+"name": "Quang Thuận Homestay Làng Đá Khuổi Ky, Đường vào Động Ngườm Ngao, bản Gun, Xã Đàm Thủy, Tỉnh Cao Bằng, Việt Nam",
+"bounded": true,
+"off_km": 1.3
+},
+"cao_bang|Núi Mắt Thần (núi Thủng) & hồ Thang Hen": {
+"lat": 22.7782,
+"lon": 106.3113,
+"q": "Núi Mắt Thần",
+"name": "Núi Thủng, Xã Trà Lĩnh, Tỉnh Cao Bằng, Việt Nam",
+"bounded": true,
+"off_km": 2.6
+},
+"cao_bang|Khu di tích Pác Bó & suối Lê Nin": {
+"lat": 22.9736,
+"lon": 106.0491,
+"q": "suối Lê Nin",
+"name": "Suối Lê Nin, Xã Trường Hà, Tỉnh Cao Bằng, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"cao_bang|Phố đi bộ Kim Đồng": null,
+"lang_son|Đỉnh Mẫu Sơn": {
+"lat": 21.8437,
+"lon": 106.9798,
+"q": "Đỉnh Mẫu Sơn",
+"name": "Núi Phia Mè, Xã Ba Sơn, Tỉnh Lạng Sơn, Việt Nam",
+"bounded": true,
+"off_km": 6.2
+},
+"lang_son|Động Tam Thanh & núi Nàng Tô Thị": {
+"lat": 21.8556,
+"lon": 106.7468,
+"q": "Động Tam Thanh",
+"name": "Động Tam Thanh, Đường Tam Thanh, Thôn Hoàng Thanh, Phường Tam Thanh, Tỉnh Lạng Sơn, 00251, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"lang_son|Động Nhị Thanh": {
+"lat": 12.2802,
+"lon": 109.2024,
+"q": "Động Nhị Thanh",
+"name": "Nhị Thanh, 44, Phạm Văn Đồng, Phường Bắc Nha Trang, Nha Trang, Khánh Hòa, 57106, Việt Nam",
+"bounded": false,
+"off_km": 1095.5
+},
+"lang_son|Chợ Đông Kinh": {
+"lat": 21.8513,
+"lon": 106.7613,
+"q": "Chợ Đông Kinh",
+"name": "Cho Dong Kinh, Vĩnh Trại, Phường Đông Kinh, Lạng Sơn, Tỉnh Lạng Sơn, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"lang_son|Phố đi bộ và chợ đêm Kỳ Lừa": null,
+"lang_son|Đền Mẫu Đồng Đăng": {
+"lat": 21.9515,
+"lon": 106.6963,
+"q": "Đền Mẫu Đồng Đăng",
+"name": "Đền Mẫu Đồng Đăng, Đường Hoàng Văn Thụ, Đồng Đăng, Xã Đồng Đăng, Tỉnh Lạng Sơn, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"lang_son|Thung lũng Bắc Sơn & đỉnh Nà Lay": {
+"lat": 22.0077,
+"lon": 103.1564,
+"q": "đỉnh Nà Lay",
+"name": "Khu tái định cư thủy điện Lai Châu, Quốc lộ 12, Bản Hóc, Bản Na Nát, Na Lay, Mường Lay, Phường Mường Lay, Tỉnh Điện Biên",
+"bounded": false,
+"off_km": 326.5
+},
+"ba_be|Đi thuyền hồ Ba Bể & đảo Bà Góa": null,
+"ba_be|Động Puông": {
+"lat": 22.4625,
+"lon": 105.6527,
+"q": "Động Puông",
+"name": "Động Puông, Quốc lộ 279, Khâu Bút, Xã Ba Bể, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 1.4
+},
+"ba_be|Thác Đầu Đẳng": {
+"lat": 22.4509,
+"lon": 105.5686,
+"q": "Thác Đầu Đẳng",
+"name": "Dau Dang, Đán Mẩy, Xã Ba Bể, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"ba_be|Ao Tiên": {
+"lat": 22.4479,
+"lon": 105.6174,
+"q": "Ao Tiên",
+"name": "Ao tiên, Bản Cám, Xã Ba Bể, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 2.0
+},
+"ba_be|Bản Pác Ngòi (hát then, nhà sàn Tày)": null,
+"ba_be|Động Hua Mạ": {
+"lat": 22.3517,
+"lon": 105.6767,
+"q": "Động Hua Mạ",
+"name": "Hua Ma Cave, 350 steps, Pjạc, Xã Đồng Phúc, Tỉnh Thái Nguyên, 23000, Việt Nam",
+"bounded": true,
+"off_km": 4.2
+},
+"thai_nguyen|Đồi chè Tân Cương & không gian văn hóa trà": {
+"lat": 21.5441,
+"lon": 105.76,
+"q": "Đồi chè Tân Cương",
+"name": "Đồi chè Tân Cương, Đường Tân Cương, Xã Tân Cương, Tỉnh Thái Nguyên, 250000, Việt Nam",
+"bounded": true,
+"off_km": 1.6
+},
+"thai_nguyen|Hồ Núi Cốc": {
+"lat": 21.5697,
+"lon": 105.6984,
+"q": "Hồ Núi Cốc",
+"name": "Hồ Núi Cốc, Xã Đại Phúc, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"thai_nguyen|Bảo tàng Văn hóa các dân tộc Việt Nam": {
+"lat": 21.5972,
+"lon": 105.8386,
+"q": "Bảo tàng Văn hóa các dân tộc Việt Nam",
+"name": "Bảo tàng Văn hóa các dân tộc Việt Nam, 1, Đường Đội Cấn, Trưng Vương, Phường Phan Đình Phùng, Thái Nguyên, Tỉnh Thái Ngu",
+"bounded": true,
+"off_km": 0.7
+},
+"thai_nguyen|ATK Định Hóa & nhà tù Chợ Chu": {
+"lat": 21.7883,
+"lon": 105.5098,
+"q": "ATK Định Hóa",
+"name": "ATK Định Hóa, Đèo De, Xã Phú Đình, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 9.4
+},
+"thai_nguyen|Hang Phượng Hoàng & suối Mỏ Gà": {
+"lat": 21.7785,
+"lon": 106.1183,
+"q": "Hang Phượng Hoàng",
+"name": "Hang Phượng Hoàng, Quôc lộ 1B, Đình Cả, Xã Võ Nhai, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 9.1
+},
+"thai_nguyen|Phố đi bộ quảng trường Võ Nguyên Giáp": null,
+"bac_ninh|Đền Đô (đền Lý Bát Đế)": {
+"lat": 21.107,
+"lon": 105.9598,
+"q": "Đền Đô",
+"name": "Đền Đô, Đường Lý Thái Tổ, Phố Thượng, Phường Từ Sơn, Từ Sơn, Thành phố Bắc Ninh, 16300, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"bac_ninh|Chùa Phật Tích": {
+"lat": 21.0937,
+"lon": 106.0263,
+"q": "Chùa Phật Tích",
+"name": "Chùa Phật Tích, Đường tỉnh 287, Cảnh Hưng, Xã Phật Tích, Thành phố Bắc Ninh, 16400, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"bac_ninh|Chùa Dâu": {
+"lat": 21.0359,
+"lon": 106.0425,
+"q": "Chùa Dâu",
+"name": "Chùa Dâu, Đại Tự, Phường Trí Quả, Thuận Thành, Thành phố Bắc Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"bac_ninh|Chùa Bút Tháp": {
+"lat": 21.0611,
+"lon": 106.0222,
+"q": "Chùa Bút Tháp",
+"name": "Chùa Bút Tháp, Đường đê Hữu Đuống, Đổng Xuyên, Đặng Xá, Phường Trí Quả, Xã Thuận An, Thành phố Bắc Ninh, 12429, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"bac_ninh|Làng tranh Đông Hồ": null,
+"bac_ninh|Nghe quan họ làng Diềm": null,
+"bac_ninh|Chùa Vĩnh Nghiêm & Tây Yên Tử": {
+"lat": 21.2138,
+"lon": 106.3243,
+"q": "Chùa Vĩnh Nghiêm",
+"name": "Chùa Vĩnh Nghiêm, Đường tỉnh 299B, Phường Tân An, Quế Võ, Thành phố Bắc Ninh, Việt Nam",
+"bounded": true,
+"off_km": 3.9
+},
+"hung_yen|Văn Miếu Xích Đằng": {
+"lat": 20.6623,
+"lon": 106.0493,
+"q": "Văn Miếu Xích Đằng",
+"name": "Văn Miếu Xích Đằng, Tỉnh Hưng Yên, Lam Sơn, 17124, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"hung_yen|Đền Mẫu & hồ Bán Nguyệt": {
+"lat": 20.56,
+"lon": 105.802,
+"q": "Đền Mẫu",
+"name": "Đền Mẫu, Đường tỉnh 74, Ba Sao, Phường Tam Chúc, Tỉnh Ninh Bình, Việt Nam",
+"bounded": true,
+"off_km": 28.0
+},
+"hung_yen|Chùa Chuông": {
+"lat": 20.6558,
+"lon": 106.0504,
+"q": "Chùa Chuông",
+"name": "Chùa Chuông, Bãi Sậy, Tỉnh Hưng Yên, Minh Khai, 17123, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"hung_yen|Làng Nôm": {
+"lat": 20.99,
+"lon": 106.0784,
+"q": "Làng Nôm",
+"name": "Quần Thể Khu Di Tích Lịch Sử Làng Nôm, ĐH.15, Dốc Nghĩa, Thôn Đông Xá, Từ Sơn, Đại Đồng, 17609, Việt Nam",
+"bounded": true,
+"off_km": 2.5
+},
+"hung_yen|Chùa Keo Thái Bình": {
+"lat": 20.3913,
+"lon": 106.3019,
+"q": "Chùa Keo Thái Bình",
+"name": "Chùa keo, Vành Đai 1 Thái Bình, Thái Bình, 06906, Việt Nam",
+"bounded": true,
+"off_km": 8.8
+},
+"hung_yen|Biển vô cực Quang Lang": {
+"lat": 20.5531,
+"lon": 106.6007,
+"q": "Biển vô cực Quang Lang",
+"name": "Biển vô cực, Đường tỉnh 461, Quang Lang, Diêm Điền, 06456, Việt Nam",
+"bounded": true,
+"off_km": 2.1
+},
+"hung_yen|Phố đi bộ hồ Bán Nguyệt": null,
+"ninh_binh|Khu du lịch sinh thái Tràng An (đi thuyền)": {
+"lat": 20.2527,
+"lon": 105.9181,
+"q": "Khu du lịch sinh thái Tràng An",
+"name": "Khu du lịch sinh thái Tràng An, Tràng An, Phường Hoa Lư, Tỉnh Ninh Bình, 43000, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ninh_binh|Hang Múa": {
+"lat": 20.2287,
+"lon": 105.9352,
+"q": "Hang Múa",
+"name": "Suôi ngoc trai;Hang Muá, Path along the Lying Dragon sculpture, Phường Nam Hoa Lư, Ninh Hải, Tỉnh Ninh Bình, 08213, Việt",
+"bounded": true,
+"off_km": 0.2
+},
+"ninh_binh|Tam Cốc - Bích Động": {
+"lat": 20.2163,
+"lon": 105.9375,
+"q": "Tam Cốc - Bích Động",
+"name": "Tam Cốc -Bích Động, Đường tỉnh 478B, Văn Lâm, Phường Nam Hoa Lư, Ninh Hải, Tỉnh Ninh Bình, 43000, Việt Nam",
+"bounded": true,
+"off_km": 2.2
+},
+"ninh_binh|Cố đô Hoa Lư": {
+"lat": 20.2835,
+"lon": 105.8996,
+"q": "Cố đô Hoa Lư",
+"name": "Cố đô Hoa Lư, Quốc lộ 38B, Trường Yên, Phường Tây Hoa Lư, Tỉnh Ninh Bình, 40000, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"ninh_binh|Chùa Bái Đính": {
+"lat": 20.2728,
+"lon": 105.864,
+"q": "Chùa Bái Đính",
+"name": "Chùa Bái Đính, Quốc lộ 38B, Phường Tây Hoa Lư, Tỉnh Ninh Bình, 40000, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"ninh_binh|Phố cổ Hoa Lư & hồ Kỳ Lân": {
+"lat": 20.2628,
+"lon": 105.9663,
+"q": "Phố cổ Hoa Lư",
+"name": "Mina Building Self-Checkin Phố cổ Hoa Lư, 47, Đường Thành Công, Tân Thành, P. Hoa Lư, Phường Hoa Lư, Tỉnh Ninh Bình, 430",
+"bounded": true,
+"off_km": 0.1
+},
+"ninh_binh|Vườn quốc gia Cúc Phương": {
+"lat": 20.3163,
+"lon": 105.6177,
+"q": "Vườn quốc gia Cúc Phương",
+"name": "Vườn quốc gia Cúc Phương, Xã Đại Đồng, Tỉnh Ninh Bình, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"ninh_binh|Đầm Vân Long": {
+"lat": 21.1522,
+"lon": 105.7842,
+"q": "Đầm Vân Long",
+"name": "Đầm Vân Trì, Xã Phúc Thịnh, Hà Nội, 12331, Việt Nam",
+"bounded": false,
+"off_km": 85.3
+},
+"nam_dinh|Chùa Tam Chúc": {
+"lat": 20.5641,
+"lon": 105.8197,
+"q": "Chùa Tam Chúc",
+"name": "Chùa Tam Chúc (tam quan), Quốc lộ 21 mở rộng, Ba Sao, Phường Tam Chúc, Tỉnh Ninh Bình, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"nam_dinh|Đền Trần & chùa Tháp Phổ Minh": {
+"lat": 20.456,
+"lon": 106.1679,
+"q": "Đền Trần",
+"name": "Đền Trần, Mỹ Phúc, Phường Nam Định, Tỉnh Ninh Bình, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"nam_dinh|Nhà thờ lớn Nam Định & phố cổ": {
+"lat": 20.4247,
+"lon": 106.1778,
+"q": "Nhà thờ lớn Nam Định",
+"name": "Nhà thờ lớn, Trần Hưng Đạo, P. Nam Định, Phường Nam Định, Tỉnh Ninh Bình, 42000, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"nam_dinh|Phủ Dầy": {
+"lat": 20.5727,
+"lon": 105.8891,
+"q": "Phủ Dầy",
+"name": "Cầu Sông Đáy, Phường Phù Vân, Kim Bảng, Tỉnh Ninh Bình, Việt Nam",
+"bounded": true,
+"off_km": 33.9
+},
+"nam_dinh|Nhà thờ đổ Hải Lý": null,
+"nam_dinh|Phố ẩm thực Nam Định buổi tối": null,
+"yen_tu|Chùa Đồng (đỉnh Yên Tử) & chùa Hoa Yên": {
+"lat": 21.1608,
+"lon": 106.7149,
+"q": "Chùa Đồng",
+"name": "Chùa Đồng, Đường Tùng, Phường Yên Tử, Phường Uông Bí, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"yen_tu|Làng Nương & cung Trúc Lâm Yên Tử": {
+"lat": 21.8593,
+"lon": 106.7576,
+"q": "Làng Nương",
+"name": "Đồ Nướng Diệp Cạ, 26, Lê Lai, 黃文樹坊, Phường Kỳ Lừa, Lạng Sơn, Tỉnh Lạng Sơn, 25106, Việt Nam",
+"bounded": false,
+"off_km": 81.3
+},
+"yen_tu|Thiền viện Trúc Lâm (chùa Lân)": {
+"lat": 21.1097,
+"lon": 106.7293,
+"q": "Thiền viện Trúc Lâm",
+"name": "Thiền viện Trúc Lâm Yên Tử, Đường Yên Tử, Phường Yên Tử, Thượng Yên Công, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 1.6
+},
+"yen_tu|Chùa Ba Vàng": {
+"lat": 21.0686,
+"lon": 106.7642,
+"q": "Chùa Ba Vàng",
+"name": "Chùa Ba Vàng, Bảo Quang, Phường Uông Bí, Thành phố Quảng Ninh, 02306, Việt Nam",
+"bounded": true,
+"off_km": 1.4
+},
+"yen_tu|Chùa Quỳnh Lâm & khu di tích nhà Trần Đông Triều": {
+"lat": 20.966,
+"lon": 105.9823,
+"q": "Chùa Quỳnh Lâm",
+"name": "Chùa Đại Tài, Đường Tô Hiệu, Xã Nghĩa Trụ, Ngọc Loan, Xã Gia Lâm, Hà Nội, 17606, Việt Nam",
+"bounded": false,
+"off_km": 62.0
+},
+"co_to|Bãi Vàn Chảy": {
+"lat": 21.0823,
+"lon": 105.4298,
+"q": "Bãi Vàn Chảy",
+"name": "Số 33 Thôn Đồng Chay, Vân Hòa, Tản Lĩnh - Yên Bài, Xã Yên Bài, Hà Nội, 12630, Việt Nam",
+"bounded": false,
+"off_km": 240.6
+},
+"co_to|Bãi đá Cầu Mỵ (bãi đá móng rồng)": {
+"lat": 20.962,
+"lon": 107.7673,
+"q": "bãi đá móng rồng",
+"name": "bãi biển đá móng rồng, Đường Nguyễn Công Trứ, Đặc khu Cô Tô, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"co_to|Hải đăng Cô Tô": {
+"lat": 20.9993,
+"lon": 107.7574,
+"q": "Hải đăng Cô Tô",
+"name": "Hải đăng Cô Tô, Đường 9 tháng 5, Đặc khu Cô Tô, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 3.3
+},
+"co_to|Bãi Hồng Vàn": {
+"lat": 13.9709,
+"lon": 107.9893,
+"q": "Bãi Hồng Vàn",
+"name": "Hợp Tác Xã Cơ Khí Vận Tải & Dịch Vụ Diên Hồng, Đường Nguyễn Văn Cừ, Phường Diên Hồng, Pleiku, Tỉnh Gia Lai, 61111, Việt ",
+"bounded": false,
+"off_km": 781.9
+},
+"co_to|Đảo Cô Tô con": {
+"lat": 21.0407,
+"lon": 107.7729,
+"q": "Đảo Cô Tô con",
+"name": "Đảo Cô Tô Con, Đặc khu Cô Tô, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"binh_lieu|Thác Khe Vằn": {
+"lat": 16.0583,
+"lon": 108.2068,
+"q": "Thác Khe Vằn",
+"name": "K391 Nguyễn Văn Linh, Tổ dân phố 31 Thạc Gián, Phường Thanh Khê, Thành phố Đà Nẵng, 50316, Việt Nam",
+"bounded": false,
+"off_km": 608.2
+},
+"binh_lieu|Chợ phiên & ẩm thực thị trấn Bình Liêu": {
+"lat": 14.375,
+"lon": 107.9504,
+"q": "Chợ phiên",
+"name": "Chợ phiên xã Ngọk Bay, Đường tỉnh 675, Đắk De, Xã Ngọk Bay, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": false,
+"off_km": 797.3
+},
+"binh_lieu|Bãi biển Trà Cổ & mũi Sa Vĩ": {
+"lat": 21.4819,
+"lon": 108.0344,
+"q": "Bãi biển Trà Cổ",
+"name": "Bãi Trà Cổ, Phường Móng Cái 1, Móng Cái, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"lai_chau|Bản Sin Suối Hồ": {
+"lat": 22.3438,
+"lon": 102.3773,
+"q": "Bản Sin Suối Hồ",
+"name": "Suối Bân Bó Hồ, Suối Voi, Xã Sín Thầu, Tỉnh Điện Biên, Việt Nam",
+"bounded": false,
+"off_km": 112.0
+},
+"lai_chau|Cầu kính Rồng Mây": {
+"lat": 22.3727,
+"lon": 103.7573,
+"q": "Cầu kính Rồng Mây",
+"name": "Khu Du Lịch Cầu Kính Rồng Mây, Đèo Ô Quy Hồ, Xã Bình Lư, Tỉnh Lai Châu, Việt Nam",
+"bounded": true,
+"off_km": 2.3
+},
+"lai_chau|Thác Tác Tình": {
+"lat": 22.3476,
+"lon": 103.6135,
+"q": "Thác Tác Tình",
+"name": "Thác Tác Tình, Sì Thâu Chải, Xã Tả Lèng, Tỉnh Lai Châu, Việt Nam",
+"bounded": true,
+"off_km": 2.0
+},
+"lai_chau|Động Pu Sam Cáp": null,
+"lai_chau|Cao nguyên Sìn Hồ": null,
+"lai_chau|Chợ đêm San Thàng": null,
+"dien_bien|Bảo tàng Chiến thắng Điện Biên Phủ (tranh panorama)": {
+"lat": 21.3807,
+"lon": 103.0152,
+"q": "Bảo tàng Chiến thắng Điện Biên Phủ",
+"name": "Bảo tàng chiến thắng Điện Biên Phủ, Đường Võ Nguyên Giáp, Noong Bua, Phường Điện Biên Phủ, Tỉnh Điện Biên, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"dien_bien|Đồi A1": {
+"lat": 21.3831,
+"lon": 103.0176,
+"q": "Đồi A1",
+"name": "Đồi A1, Mường Thanh, Điện Biên Phủ, Phường Điện Biên Phủ, Tỉnh Điện Biên, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"dien_bien|Hầm tướng De Castries & cầu Mường Thanh": {
+"lat": 21.3867,
+"lon": 103.0118,
+"q": "cầu Mường Thanh",
+"name": "Cầu Mường Thanh, Mường Thanh, Điện Biên Phủ, Phường Điện Biên Phủ, Tỉnh Điện Biên, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"dien_bien|Sở chỉ huy chiến dịch Mường Phăng & hồ Pá Khoang": {
+"lat": 21.4513,
+"lon": 103.1638,
+"q": "Sở chỉ huy chiến dịch Mường Phăng",
+"name": "Sở chỉ huy Chiến dịch Sở chỉ huy Chiến dịch, Quốc lộ 279B, Mường Phăng, Xã Mường Phăng, Tỉnh Điện Biên, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"dien_bien|Tượng đài Chiến thắng (đồi D1)": {
+"lat": 21.3921,
+"lon": 103.0189,
+"q": "Tượng đài Chiến thắng",
+"name": "Tượng đài chiến thắng Điện Biên Phủ, Đường Võ Nguyên Giáp, Tân Thanh, Điện Biên Phủ, Phường Điện Biên Phủ, Tỉnh Điện Biê",
+"bounded": true,
+"off_km": 0.6
+},
+"dien_bien|Bản Mển & suối khoáng Uva": null,
+"dien_bien|Đèo Pha Đin": {
+"lat": 21.5653,
+"lon": 103.4783,
+"q": "Đèo Pha Đin",
+"name": "Đèo Pha Đin, Xã Quài Tở, Tỉnh Điện Biên, Việt Nam",
+"bounded": true,
+"off_km": 3.7
+},
+"moc_chau|Đồi chè trái tim Mộc Châu": {
+"lat": 20.8909,
+"lon": 104.6865,
+"q": "Đồi chè trái tim Mộc Châu",
+"name": "Đồi Chè Trái Tim, Đường Đoàn Kết, Phường Vân Sơn, Mộc Châu, Tỉnh Sơn La, Việt Nam",
+"bounded": true,
+"off_km": 4.2
+},
+"moc_chau|Thác Dải Yếm & cầu kính tình yêu": {
+"lat": 20.818,
+"lon": 104.5917,
+"q": "Thác Dải Yếm",
+"name": "Thác Dải Yếm, Phường Mộc Châu, Tỉnh Sơn La, 34719, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"moc_chau|Rừng thông Bản Áng": {
+"lat": 20.8288,
+"lon": 104.629,
+"q": "Rừng thông Bản Áng",
+"name": "Rừng thông bản Áng, Đường Rừng Thông, Phường Mộc Sơn, Mộc Châu, Phường Mộc Sơn, Tỉnh Sơn La, 34719, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"moc_chau|Cầu kính Bạch Long": {
+"lat": 20.8494,
+"lon": 104.5697,
+"q": "Cầu kính Bạch Long",
+"name": "Cầu kính Bạch Long, Phường Mộc Châu, Mường Sang, Tỉnh Sơn La, Việt Nam",
+"bounded": true,
+"off_km": 6.0
+},
+"moc_chau|Thung lũng mận Nà Ka": null,
+"moc_chau|Hang Dơi": {
+"lat": 20.8493,
+"lon": 104.6388,
+"q": "Hang Dơi",
+"name": "Doi Cave (Hang Doi), Đường Trần Huy Liệu, Phường Mộc Sơn, Mộc Châu, Tỉnh Sơn La, 34719, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"moc_chau|Phố đi bộ và chợ đêm Mộc Châu": null,
+"ta_xua|Săn mây đỉnh gió Tà Xùa": null,
+"ta_xua|Sống lưng khủng long": null,
+"ta_xua|Cây táo mèo cô đơn": null,
+"ta_xua|Mỏm cá heo": null,
+"ta_xua|Đồi chè shan tuyết cổ thụ bản Bẹ": null,
+"ta_xua|Cà phê và lẩu nướng đêm Tà Xùa": null,
+"mu_cang_chai|Đồi Mâm Xôi (La Pán Tẩn)": {
+"lat": 22.3791,
+"lon": 103.4733,
+"q": "La Pán Tẩn",
+"name": "Trường Trung học cơ sở Tân Phong, Đường Nguyễn Hữu Thọ, Đông Phong, Lai Châu, Phường Tân Phong, Tỉnh Lai Châu, Việt Nam",
+"bounded": false,
+"off_km": 97.2
+},
+"mu_cang_chai|Đồi Móng Ngựa": {
+"lat": 10.9797,
+"lon": 107.1565,
+"q": "Đồi Móng Ngựa",
+"name": "Đồi Móng Ngựa, Ấp Lê Lợi, Xã Gia Kiệm, Thành phố Đồng Nai, 76412, Việt Nam",
+"bounded": false,
+"off_km": 1251.8
+},
+"mu_cang_chai|Đèo Khau Phạ & dù lượn": {
+"lat": 21.7509,
+"lon": 104.239,
+"q": "Đèo Khau Phạ",
+"name": "Đèo Khau Phạ, Xã Tú Lệ, Tỉnh Lào Cai, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"mu_cang_chai|Suối nước nóng và cánh đồng Tú Lệ": {
+"lat": 10.5973,
+"lon": 107.5619,
+"q": "Suối nước nóng",
+"name": "Suối nước nóng Bình Châu, Khu du lịch Suối nước nóng Bình Châu, Xã Bình Châu, Thành phố Hồ Chí Minh, 78510, Việt Nam",
+"bounded": false,
+"off_km": 1291.4
+},
+"mu_cang_chai|Bản Lìm Mông - Lìm Thái": null,
+"mu_cang_chai|Xòe Thái và chợ Mường Lò": {
+"lat": 21.6022,
+"lon": 104.5121,
+"q": "chợ Mường Lò",
+"name": "Chợ Mường Lò, Ngách 6/37 đường Phạm Ngũ Lão, Bản Pá Kết, Phường Trung Tâm, Tỉnh Lào Cai, 02163, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"mu_cang_chai|Suối Giàng (chè shan tuyết)": {
+"lat": 21.6162,
+"lon": 104.5931,
+"q": "Suối Giàng",
+"name": "Suối Giàng, Xã Văn Chấn, Tỉnh Lào Cai, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"bac_ha|Chợ phiên Bắc Hà": null,
+"bac_ha|Dinh thự Hoàng A Tưởng": null,
+"bac_ha|Bản Phố & thung lũng mận": {
+"lat": 22.5535,
+"lon": 104.2755,
+"q": "Bản Phố",
+"name": "Bản Phố, Xã Bắc Hà, Tỉnh Lào Cai, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"bac_ha|Săn mây Y Tý & thung lũng Thề Pả": null,
+"bac_ha|Bản Choản Thèn (nhà trình tường Hà Nhì)": null,
+"bac_ha|Đền Thượng & cột mốc 102 Lào Cai": {
+"lat": 22.5096,
+"lon": 103.9682,
+"q": "Đền Thượng",
+"name": "Đền Thượng, Lê Lợi, Lào Cai, Phường Lào Cai, Thành phố Lào Cai, Tỉnh Lào Cai, 31100, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"bac_ha|Phố đi bộ bờ sông Hồng Lào Cai": null,
+"phu_tho|Khu di tích Đền Hùng": null,
+"phu_tho|Bảo tàng Hùng Vương": {
+"lat": 21.3669,
+"lon": 105.323,
+"q": "Bảo tàng Hùng Vương",
+"name": "Bảo tàng Hùng Vương, Đường Lạc Hồng, Xã Hy Cương, Tỉnh Phú Thọ, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"phu_tho|Đồi chè Long Cốc": null,
+"phu_tho|Khoáng nóng Thanh Thủy": {
+"lat": 21.0158,
+"lon": 107.2591,
+"q": "Khoáng nóng Thanh Thủy",
+"name": "Khoáng nóng Địa chất, Ngõ 841 Trần Phú, Cẩm Thuỷ, Phường Quang Hanh, Thành phố Quảng Ninh, 01250, Việt Nam",
+"bounded": false,
+"off_km": 205.4
+},
+"phu_tho|Vườn quốc gia Xuân Sơn": {
+"lat": 21.1202,
+"lon": 104.948,
+"q": "Vườn quốc gia Xuân Sơn",
+"name": "Vườn quốc gia Xuân Sơn, Xã Xuân Đài, Tỉnh Phú Thọ, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"phu_tho|Nghe hát xoan làng cổ Hùng Lô": null,
+"tam_dao|Nhà thờ đá Tam Đảo & quảng trường trung tâm": {
+"lat": 20.9881,
+"lon": 105.9443,
+"q": "quảng trường trung tâm",
+"name": "Quảng trường Trung tâm, Vinhomes Ocean Park, Xã Gia Lâm, Hà Nội, 12428, Việt Nam",
+"bounded": false,
+"off_km": 60.6
+},
+"tam_dao|Thác Bạc": {
+"lat": 21.4761,
+"lon": 105.6035,
+"q": "Thác Bạc",
+"name": "Thắc Bạc, Đường lên Thiên Viện Trúc Lâm Tây Thiên, Đại Đình, Xã Đại Đình, Tỉnh Phú Thọ, Việt Nam",
+"bounded": true,
+"off_km": 4.7
+},
+"tam_dao|Cầu Mây & cà phê săn mây": {
+"lat": 21.6759,
+"lon": 105.8564,
+"q": "Cầu Mây",
+"name": "Nhà máy Chè Sông Cầu, Sông Cầu, Xã Đồng Hỷ, Tỉnh Thái Nguyên, Việt Nam",
+"bounded": true,
+"off_km": 32.4
+},
+"tam_dao|Đỉnh tháp truyền hình (leo rừng)": {
+"lat": 11.1453,
+"lon": 106.4616,
+"q": "leo rừng",
+"name": "leo rừng, Tỉnh lộ 15, Ấp Phú Hiệp, Xã An Nhơn Tây, Thành phố Hồ Chí Minh, Việt Nam",
+"bounded": false,
+"off_km": 1150.5
+},
+"tam_dao|Thiền viện Trúc Lâm Tây Thiên": {
+"lat": 21.4662,
+"lon": 105.5862,
+"q": "Thiền viện Trúc Lâm Tây Thiên",
+"name": "Thiên Viện Trúc Lâm Tây Thiên, Đường lên Thiên Viện Trúc Lâm Tây Thiên, Đại Đình, Xã Đại Đình, Tỉnh Phú Thọ, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"tam_dao|Chợ đêm Tam Đảo": null,
+"mai_chau|Bản Lác & bản Pom Coọng": {
+"lat": 20.6512,
+"lon": 105.0717,
+"q": "Bản Lác",
+"name": "Bản Lác, Chiềng Châu, Xã Mai Hạ, Tỉnh Phú Thọ, 36700, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"mai_chau|Đạp xe thung lũng Mai Châu": null,
+"mai_chau|Đèo Thung Khe (đèo Đá Trắng)": {
+"lat": 20.6725,
+"lon": 105.1211,
+"q": "Đèo Thung Khe",
+"name": "Đèo Thung Khe, Mai Châu, Xã Mai Châu, Tỉnh Phú Thọ, 36400, Việt Nam",
+"bounded": true,
+"off_km": 2.1
+},
+"mai_chau|Hang Chiều": {
+"lat": 20.655,
+"lon": 105.0837,
+"q": "Hang Chiều",
+"name": "Hang Chiều, Mai Châu, Xã Mai Châu, Tỉnh Phú Thọ, 36400, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"mai_chau|Múa Thái và rượu cần tại nhà sàn": null,
+"mai_chau|Hồ Hòa Bình - Thung Nai (đi thuyền)": {
+"lat": 20.9965,
+"lon": 105.5233,
+"q": "Hồ Hòa Bình",
+"name": "Đối diện cửa hàng điện nước Tuấn Bình, Quốc lộ 21 - Đường Hồ Chí Minh, Xã Hòa Lạc, Hà Nội, 13131, Việt Nam",
+"bounded": true,
+"off_km": 38.7
+},
+"sam_son|Bãi biển Sầm Sơn": {
+"lat": 19.744,
+"lon": 105.9067,
+"q": "Bãi biển Sầm Sơn",
+"name": "Bãi biển Sầm Sơn, Trung Sơn, Phường Sầm Sơn, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"sam_son|Hòn Trống Mái & đền Độc Cước": {
+"lat": 19.7268,
+"lon": 105.8919,
+"q": "Hòn Trống Mái",
+"name": "Công Viên Hòn Trống Mái, Trường Sơn, Phường Sầm Sơn, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 1.3
+},
+"sam_son|Phố đi bộ và quảng trường biển Sầm Sơn": {
+"lat": 19.744,
+"lon": 105.9067,
+"q": "quảng trường biển Sầm Sơn",
+"name": "Bãi biển Sầm Sơn, Trung Sơn, Phường Sầm Sơn, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"sam_son|Thành nhà Hồ": {
+"lat": 20.078,
+"lon": 105.6045,
+"q": "Thành nhà Hồ",
+"name": "Thành Nhà Hồ, Đường Thành, Xã Tây Đô, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"sam_son|Khu di tích Lam Kinh": null,
+"sam_son|Suối cá thần Cẩm Lương": null,
+"sam_son|Cầu Hàm Rồng & động Tiên Sơn": {
+"lat": 19.8295,
+"lon": 105.7831,
+"q": "Cầu Hàm Rồng",
+"name": "Cầu vượt Nguyễn Chí Thanh, Đông Thọ, Phường Hàm Rồng, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"pu_luong|Bản Đôn & ruộng bậc thang": {
+"lat": 20.4451,
+"lon": 105.1525,
+"q": "Bản Đôn",
+"name": "Bản Đôn, Xã Pù Luông, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 7.4
+},
+"pu_luong|Thác Hiêu": {
+"lat": 20.4656,
+"lon": 105.2226,
+"q": "Thác Hiêu",
+"name": "Thác Hiêu, Xã Cổ Lũng, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 5.5
+},
+"pu_luong|Guồng nước suối Chàm (đi bè)": {
+"lat": 20.401,
+"lon": 105.5303,
+"q": "đi bè",
+"name": "Cầu Sông Bé, Lạnh Anh, Xã Đại Đồng, Tỉnh Phú Thọ, Việt Nam",
+"bounded": true,
+"off_km": 29.8
+},
+"pu_luong|Đỉnh Pù Luông (leo núi)": {
+"lat": 20.4776,
+"lon": 105.0878,
+"q": "Đỉnh Pù Luông",
+"name": "Núi Pu Pha Phong, Xã Phú Xuân, Tỉnh Thanh Hóa, Việt Nam",
+"bounded": true,
+"off_km": 8.6
+},
+"pu_luong|Chợ phiên phố Đoàn": null,
+"pu_luong|Hang Kho Mường": null,
+"pu_luong|Lửa trại và ẩm thực Thái tại bản": null,
+"vinh_cua_lo|Khu di tích Kim Liên (Làng Sen, Hoàng Trù)": {
+"lat": 21.8553,
+"lon": 106.7433,
+"q": "Làng Sen",
+"name": "Thành phố Lạng Sơn, Thụy Hùng, Văn Lãng, Tỉnh Lạng Sơn, Việt Nam",
+"bounded": false,
+"off_km": 374.3
+},
+"vinh_cua_lo|Bãi biển Cửa Lò": {
+"lat": 11.0768,
+"lon": 106.175,
+"q": "Bãi biển Cửa Lò",
+"name": "Trạm Kiểm tra Biên Phòng Cửa khẩu Mộc Bài, Quốc lộ 22, Xã Bến Cầu, Tỉnh Tây Ninh, Việt Nam",
+"bounded": false,
+"off_km": 861.9
+},
+"vinh_cua_lo|Núi Quyết & đền thờ vua Quang Trung": {
+"lat": 18.6466,
+"lon": 105.6993,
+"q": "Núi Quyết",
+"name": "Núi Quyết, Phường Trường Vinh, Tỉnh Nghệ An, Việt Nam",
+"bounded": true,
+"off_km": 1.8
+},
+"vinh_cua_lo|Đảo chè Thanh Chương": null,
+"vinh_cua_lo|Vườn quốc gia Pù Mát & thác Kèm": {
+"lat": 18.9497,
+"lon": 104.6818,
+"q": "Vườn quốc gia Pù Mát",
+"name": "Vườn quốc gia Pù Mát, Tỉnh Nghệ An, Việt Nam",
+"bounded": true,
+"off_km": 12.6
+},
+"vinh_cua_lo|Chợ đêm và quảng trường Hồ Chí Minh Vinh": {
+"lat": 21.3081,
+"lon": 105.6142,
+"q": "quảng trường Hồ Chí Minh Vinh",
+"name": "Quảng trường Hồ Chí Minh, Phường Vĩnh Phúc, Vĩnh Yên, Tỉnh Phú Thọ, Việt Nam",
+"bounded": false,
+"off_km": 293.2
+},
+"ha_tinh|Chùa Hương Tích & cáp treo": {
+"lat": 18.5276,
+"lon": 105.7842,
+"q": "Chùa Hương Tích & cáp treo",
+"name": "Cáp treo Chùa Hương Tích (Ga lên), Đường 58 B, Xã Can Lộc, Tỉnh Hà Tĩnh, Việt Nam",
+"bounded": true,
+"off_km": 4.9
+},
+"ha_tinh|Khu lưu niệm Nguyễn Du": {
+"lat": 18.6648,
+"lon": 105.7667,
+"q": "Khu lưu niệm Nguyễn Du",
+"name": "Khu lưu niệm Đại Thi Hào Nguyễn Du, Quốc lộ 8, Xã Tiên Điền, Tỉnh Hà Tĩnh, 45506, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"ha_tinh|Ngã ba Đồng Lộc": {
+"lat": 18.399,
+"lon": 105.7385,
+"q": "Ngã ba Đồng Lộc",
+"name": "Di tích lịch sử Ngã Ba Đồng Lộc, QL.15, Xã Đồng Lộc, Tỉnh Hà Tĩnh, Việt Nam",
+"bounded": true,
+"off_km": 5.6
+},
+"ha_tinh|Bãi biển Thiên Cầm": {
+"lat": 18.2771,
+"lon": 106.0981,
+"q": "Bãi biển Thiên Cầm",
+"name": "Bãi biển Thiên Cầm, Xã Thiên Cầm, Cẩm Nhượng, Tỉnh Hà Tĩnh, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ha_tinh|Hồ Kẻ Gỗ": {
+"lat": 18.1686,
+"lon": 105.933,
+"q": "Hồ Kẻ Gỗ",
+"name": "Hồ Kẻ Gỗ, Hà Tĩnh, Tỉnh Hà Tĩnh, Việt Nam",
+"bounded": true,
+"off_km": 4.8
+},
+"ha_tinh|Quảng trường và phố ẩm thực Hà Tĩnh": {
+"lat": 18.3752,
+"lon": 105.8301,
+"q": "Quảng trường",
+"name": "Đường Trương Quang Thâm, Xã Thạch Hà, Hà Tĩnh, Tỉnh Hà Tĩnh, Việt Nam",
+"bounded": true,
+"off_km": 8.8
+},
+"phong_nha|Động Phong Nha (đi thuyền sông Son)": {
+"lat": 17.5814,
+"lon": 106.2831,
+"q": "Động Phong Nha",
+"name": "Động Phong Nha, Đường Hồ Chí Minh nhánh Tây, Xã Thượng Trạch, Chày Lập, Xã Phong Nha, Tỉnh Quảng Trị, 47257, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"phong_nha|Động Thiên Đường": {
+"lat": 17.5192,
+"lon": 106.223,
+"q": "Động Thiên Đường",
+"name": "Động Thiên Đường, Đường Hồ Chí Minh nhánh Tây, Xã Thượng Trạch, Chày Lập, Xã Phong Nha, Tỉnh Quảng Trị, 47257, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"phong_nha|Sông Chày - Hang Tối (zipline, tắm bùn)": {
+"lat": 17.5738,
+"lon": 106.2542,
+"q": "Hang Tối",
+"name": "Hang Tối, Đường Hồ Chí Minh nhánh Tây, Xã Thượng Trạch, Chày Lập, Xã Phong Nha, Tỉnh Quảng Trị, 47257, Việt Nam",
+"bounded": true,
+"off_km": 2.6
+},
+"phong_nha|Suối nước Moọc": {
+"lat": 17.5554,
+"lon": 106.2357,
+"q": "Suối nước Moọc",
+"name": "Suoi Nuoc Mooc, Đường Hồ Chí Minh nhánh Tây, Xã Thượng Trạch, Chày Lập, Xã Phong Nha, Tỉnh Quảng Trị, 47257, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"phong_nha|Bãi biển Nhật Lệ & cồn cát Quang Phú": {
+"lat": 17.4911,
+"lon": 106.6271,
+"q": "Bãi biển Nhật Lệ",
+"name": "Bãi biển Nhật Lệ, Phường Đồng Hới, Tỉnh Quảng Trị, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"phong_nha|Phố Tây Phong Nha buổi tối": null,
+"phong_nha|Tour hệ thống hang Tú Làn": null,
+"quang_tri|Thành cổ Quảng Trị": {
+"lat": 16.7539,
+"lon": 107.1895,
+"q": "Thành cổ Quảng Trị",
+"name": "Thành cổ Quảng Trị, Phan Đình Phùng, Khu phố Thành Cổ, Phường Quảng Trị, Tỉnh Quảng Trị, 48000, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"quang_tri|Cầu Hiền Lương - sông Bến Hải": {
+"lat": 17.0039,
+"lon": 107.0515,
+"q": "Cầu Hiền Lương",
+"name": "Cầu Hiền Lương, Thôn Xuân Hải, Xã Bến Hải, Xã Cửa Tùng, Tỉnh Quảng Trị, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"quang_tri|Địa đạo Vịnh Mốc": null,
+"quang_tri|Biển Cửa Tùng": {
+"lat": 17.0198,
+"lon": 107.1098,
+"q": "Biển Cửa Tùng",
+"name": "Hải đăng Cửa Tùng, Quốc lộ 9D, Xã Cửa Tùng, Vịnh Mốc, Tỉnh Quảng Trị, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"quang_tri|Nghĩa trang liệt sĩ Trường Sơn": null,
+"quang_tri|Sân bay Tà Cơn - Khe Sanh": {
+"lat": 16.6543,
+"lon": 106.7243,
+"q": "Sân bay Tà Cơn - Khe Sanh",
+"name": "Sân bay Tà Cơn, Đường Hồ Chí Minh nhánh Tây, Xã Khe Sanh, Tân Hợp, Tỉnh Quảng Trị, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"quang_tri|Thánh địa La Vang": null,
+"quang_tri|Phố đêm Đông Hà ven sông Hiếu": null,
+"ly_son|Đỉnh Thới Lới & cột cờ": {
+"lat": 19.8065,
+"lon": 105.7709,
+"q": "cột cờ",
+"name": "Cột Cờ, Ba Đình, Phường Hạc Thành, Tỉnh Thanh Hóa, 45000, Việt Nam",
+"bounded": false,
+"off_km": 607.9
+},
+"ly_son|Cổng Tò Vò": {
+"lat": 15.3892,
+"lon": 109.0991,
+"q": "Cổng Tò Vò",
+"name": "Cổng Tò Vò, Tây An Vĩnh, Đặc khu Lý Sơn, Tỉnh Quảng Ngãi, 54400, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"ly_son|Hang Câu": {
+"lat": 15.3888,
+"lon": 109.134,
+"q": "Hang Câu",
+"name": "Hang Câu, Đường Cơ Động, Tây An Hải, Đặc khu Lý Sơn, Tỉnh Quảng Ngãi, 54400, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"ly_son|Chùa Hang": {
+"lat": 15.3909,
+"lon": 109.1248,
+"q": "Chùa Hang",
+"name": "Chùa Hang - Thiên Khổng Thạch Tự, Đường Cơ Động, Tây An Hải, Đặc khu Lý Sơn, Tỉnh Quảng Ngãi, 54400, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"ly_son|Đảo Bé (An Bình)": {
+"lat": 15.4298,
+"lon": 109.082,
+"q": "Đảo Bé",
+"name": "Cù Lao Bờ Bãi, Bắc An Bình, Đặc khu Lý Sơn, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ly_son|Bảo tàng Hải đội Hoàng Sa kiêm quản Bắc Hải": null,
+"ly_son|Hải sản bến cảng Lý Sơn buổi tối": null,
+"mang_den|Thác Pa Sỹ": {
+"lat": 14.6005,
+"lon": 108.2567,
+"q": "Thác Pa Sỹ",
+"name": "Thác Pa Sỹ, Đường Trần Hưng Đạo, Măng Đen 2, Xã Măng Đen, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": true,
+"off_km": 4.4
+},
+"mang_den|Hồ Đắk Ke & tượng gỗ": {
+"lat": 14.5808,
+"lon": 108.2766,
+"q": "Hồ Đắk Ke",
+"name": "Hồ Đắk Ke, Đường Hồ Xuân Hương, Măng Đen 2, Xã Măng Đen, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": true,
+"off_km": 3.0
+},
+"mang_den|Tượng Đức Mẹ Măng Đen": null,
+"mang_den|Chùa Khánh Lâm": {
+"lat": 14.5875,
+"lon": 108.2687,
+"q": "Chùa Khánh Lâm",
+"name": "Chùa Khánh Lâm, Đường Sư Vạn Hạnh, Măng Đen 2, Xã Măng Đen, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": true,
+"off_km": 4.2
+},
+"mang_den|Nhà thờ gỗ Kon Tum & Tòa Giám mục": {
+"lat": 14.3511,
+"lon": 108.0106,
+"q": "Tòa Giám mục",
+"name": "Tòa giám mục Kon Tum - Chủng viện thừa sai, 146, Trần Hưng Đạo, Tổ dân phố 13, Phường Kon Tum, Kon Tum, Tỉnh Quảng Ngãi,",
+"bounded": true,
+"off_km": 0.6
+},
+"mang_den|Làng Kon K'Tu & cầu treo Kon Klor": {
+"lat": 14.3293,
+"lon": 108.0645,
+"q": "Làng Kon K'Tu",
+"name": "Kon K'tu, Xã Đăk Rơ Wa, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": true,
+"off_km": 2.9
+},
+"mang_den|Chợ đêm Măng Đen": null,
+"quy_nhon|Kỳ Co - Eo Gió": {
+"lat": 13.8501,
+"lon": 109.2923,
+"q": "Kỳ Co",
+"name": "Kỳ Co, Phường Quy Nhơn Đông, Quy Nhơn, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 4.4
+},
+"quy_nhon|Hòn Khô - Nhơn Hải": {
+"lat": 13.7644,
+"lon": 109.2993,
+"q": "Hòn Khô - Nhơn Hải",
+"name": "Hòn Khô, Phường Quy Nhơn Đông, Nhơn Hải, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"quy_nhon|Tháp Đôi": {
+"lat": 13.7863,
+"lon": 109.2111,
+"q": "Tháp Đôi",
+"name": "Tháp Đôi, Tổ dân phố 20, Phường Quy Nhơn, Quy Nhơn, Tỉnh Gia Lai, 55111, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"quy_nhon|Ghềnh Ráng - mộ Hàn Mặc Tử": {
+"lat": 13.7494,
+"lon": 109.2125,
+"q": "Ghềnh Ráng",
+"name": "Ghềnh Ráng Church, 21, Tây Sơn, Khu phố 9, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"quy_nhon|Bảo tàng Quang Trung": {
+"lat": 13.9239,
+"lon": 108.9209,
+"q": "Bảo tàng Quang Trung",
+"name": "Bảo Tàng Quang Trung, Quốc lộ 19B, Khu phố 1, Phú Phong, Xã Tây Sơn, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"quy_nhon|Trung tâm Khám phá khoa học (ExploraScience)": null,
+"quy_nhon|Phố biển Xuân Diệu & chợ đêm Quy Nhơn": null,
+"pleiku|Biển Hồ (hồ T'Nưng)": {
+"lat": 14.0454,
+"lon": 107.9981,
+"q": "Biển Hồ",
+"name": "Biển Hồ, Xã Biển Hồ, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"pleiku|Biển Hồ chè & hàng thông trăm tuổi": {
+"lat": 14.0809,
+"lon": 107.9977,
+"q": "Biển Hồ chè",
+"name": "Biển Hồ Chè, Hành Lang Kinh tế Phía Đông, Xã Biển Hồ, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 3.3
+},
+"pleiku|Núi lửa Chư Đăng Ya": {
+"lat": 14.1295,
+"lon": 108.0544,
+"q": "Núi lửa Chư Đăng Ya",
+"name": "Núi lửa Chư Đang Ya, Chư Đang Ya, Xã Biển Hồ, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"pleiku|Chùa Minh Thành": {
+"lat": 13.9569,
+"lon": 107.9828,
+"q": "Chùa Minh Thành",
+"name": "Chùa Minh Đạo, Diên Phú, Thành phố Pleiku, Gia Lai, Vietnam, Nguyễn Siêu, Phường Diên Hồng, Pleiku, Tỉnh Gia Lai, 61111,",
+"bounded": true,
+"off_km": 2.1
+},
+"pleiku|Nhà tù Pleiku & quảng trường Đại Đoàn Kết": {
+"lat": 13.9829,
+"lon": 108.006,
+"q": "quảng trường Đại Đoàn Kết",
+"name": "Quảng trường Đại Đoàn Kết, Trần Hưng Đạo, Tổ dân phố 5, Phường Pleiku, Pleiku, Tỉnh Gia Lai, 61111, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"pleiku|Thác Phú Cường": {
+"lat": 13.6617,
+"lon": 108.1364,
+"q": "Thác Phú Cường",
+"name": "Thác Phú Cường, Xã Al Bá, Tỉnh Gia Lai, Việt Nam",
+"bounded": true,
+"off_km": 7.4
+},
+"pleiku|Cà phê và phố đêm Pleiku": null,
+"tuy_hoa|Gành Đá Đĩa": {
+"lat": 13.3542,
+"lon": 109.2938,
+"q": "Gành Đá Đĩa",
+"name": "Gành Đá Đĩa, Phú Lương, Xã Tuy An Đông, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"tuy_hoa|Nhà thờ Mằng Lăng": {
+"lat": 13.3342,
+"lon": 109.226,
+"q": "Nhà thờ Mằng Lăng",
+"name": "Nhà thờ Mằng Lăng, Đướng Đường Huyện 31, Hội Tín, Xã Tuy An Đông, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 4.0
+},
+"tuy_hoa|Bãi Xép & Gành Ông": {
+"lat": 13.1906,
+"lon": 109.302,
+"q": "Bãi Xép",
+"name": "Bãi Xép, Đường tỉnh 643, Hòa Đa, Xã Tuy An Nam, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"tuy_hoa|Hải đăng Mũi Điện (Đại Lãnh) & Bãi Môn": {
+"lat": 12.8968,
+"lon": 109.4522,
+"q": "Bãi Môn",
+"name": "Bãi Môn, Xã Hòa Xuân, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"tuy_hoa|Vũng Rô": {
+"lat": 12.8661,
+"lon": 109.4236,
+"q": "Vũng Rô",
+"name": "Vũng Rô, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 1.5
+},
+"tuy_hoa|Tháp Nhạn": {
+"lat": 13.0823,
+"lon": 109.3016,
+"q": "Tháp Nhạn",
+"name": "Tháp Nhạn, Bạch Đằng, Khu phố Ngạn Tháp, Phường Tuy Hòa, Tuy Hòa, Tỉnh Đắk Lắk, 62000, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"tuy_hoa|Tháp Nghinh Phong & biển đêm Tuy Hòa": {
+"lat": 13.1163,
+"lon": 109.3073,
+"q": "Tháp Nghinh Phong",
+"name": "Tháp Nghinh Phong, Đường Độc Lập, Khu phố Mậu Thân, Phường Tuy Hòa, Tuy Hòa, Tỉnh Đắk Lắk, 56120, Việt Nam",
+"bounded": true,
+"off_km": 3.0
+},
+"buon_ma_thuot|Bảo tàng Thế giới Cà phê": {
+"lat": 12.6909,
+"lon": 108.0445,
+"q": "Bảo tàng Thế giới Cà phê",
+"name": "Bảo tàng Thế giới Cà phê, Đường Số 1, Tổ dân phố 5, Phường Buôn Ma Thuột, Buôn Ma Thuột, Tỉnh Đắk Lắk, 63119, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"buon_ma_thuot|Thác Dray Nur & Dray Sáp": {
+"lat": 12.5405,
+"lon": 107.8904,
+"q": "Thác Dray Nur",
+"name": "Thác Dray Nur, Kuôp, Xã Ea Na, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"buon_ma_thuot|Buôn Đôn & cầu treo sông Sêrêpốk": {
+"lat": 12.8923,
+"lon": 107.7851,
+"q": "Buôn Đôn",
+"name": "Bản Đôn, Xã Buôn Đôn, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"buon_ma_thuot|Hồ Lắk & buôn Jun": {
+"lat": 12.4232,
+"lon": 108.1776,
+"q": "Hồ Lắk",
+"name": "Hồ Lắk, Juin, Xã Liên Sơn Lắk, Tỉnh Đắk Lắk, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"buon_ma_thuot|Buôn Ako Dhong": {
+"lat": 12.6965,
+"lon": 108.0491,
+"q": "Buôn Ako Dhong",
+"name": "Buôn Akõ Dhông, Trần Nhật Duật, Tổ dân phố 7, Phường Buôn Ma Thuột, Buôn Ma Thuột, Tỉnh Đắk Lắk, 63119, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"buon_ma_thuot|Bảo tàng Đắk Lắk": {
+"lat": 12.676,
+"lon": 108.0421,
+"q": "Bảo tàng Đắk Lắk",
+"name": "Bảo tàng Đắk Lắk, Phan Đình Giót, Tổ dân phố 12, Phường Buôn Ma Thuột, Buôn Ma Thuột, Tỉnh Đắk Lắk, 63107, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"buon_ma_thuot|Ngã sáu Ban Mê & chợ đêm": null,
+"ninh_chu|Vịnh Vĩnh Hy (tàu đáy kính)": {
+"lat": 11.7165,
+"lon": 109.202,
+"q": "Vịnh Vĩnh Hy",
+"name": "Vĩnh Hy, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"ninh_chu|Hang Rái": {
+"lat": 11.678,
+"lon": 109.1829,
+"q": "Hang Rái",
+"name": "Hang Rái, Đường Trường Sa, Xã Vĩnh Hải, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ninh_chu|Vườn nho Thái An": null,
+"ninh_chu|Bãi biển Ninh Chữ": {
+"lat": 11.5678,
+"lon": 109.0244,
+"q": "Bãi biển Ninh Chữ",
+"name": "Ninh Chử, Phường Đông Hải, Phan Rang – Tháp Chàm, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 2.2
+},
+"ninh_chu|Tháp Po Klong Garai": {
+"lat": 11.6019,
+"lon": 108.9464,
+"q": "Tháp Po Klong Garai",
+"name": "Tháp Po Klong Garai, Bác Ái, Phường Đô Vinh, Phan Rang – Tháp Chàm, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"ninh_chu|Đồi cát Nam Cương & làng gốm Bàu Trúc": {
+"lat": 11.5066,
+"lon": 108.9958,
+"q": "Đồi cát Nam Cương",
+"name": "Đồi cát Nam Cương, Xã Phước Dinh, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"ninh_chu|Chợ đêm và quảng trường 16/4": {
+"lat": 15.3711,
+"lon": 109.1171,
+"q": "quảng trường 16/4",
+"name": "Quảng trường, Tây An Hải, Đặc khu Lý Sơn, Tỉnh Quảng Ngãi, Việt Nam",
+"bounded": false,
+"off_km": 423.1
+},
+"mui_ne|Đồi cát bay Mũi Né": null,
+"mui_ne|Bàu Trắng (đồi cát trắng)": {
+"lat": 11.0679,
+"lon": 108.4164,
+"q": "Bàu Trắng",
+"name": "Bàu Trắng, Xã Hòa Thắng, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"mui_ne|Suối Tiên Mũi Né": {
+"lat": 10.9583,
+"lon": 108.2625,
+"q": "Suối Tiên Mũi Né",
+"name": "Suối tiên Mũi Né, Võ Nguyên Giáp, Phường Mũi Né, Phan Thiết, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 1.6
+},
+"mui_ne|Làng chài Mũi Né": {
+"lat": 10.941,
+"lon": 108.2794,
+"q": "Làng chài Mũi Né",
+"name": "Làng Chài Mũi Né, Huỳnh Thúc Kháng, Phường Mũi Né, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"mui_ne|Tháp Chăm Po Sah Inư": {
+"lat": 10.9361,
+"lon": 108.1461,
+"q": "Tháp Chăm Po Sah Inư",
+"name": "Tháp Po Sah Inư, Nguyễn Thông, Phường Phú Thủy, Phan Thiết, Tỉnh Lâm Đồng, 77120, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"mui_ne|Hải đăng Kê Gà": {
+"lat": 10.6953,
+"lon": 107.9916,
+"q": "Hải đăng Kê Gà",
+"name": "Hải đăng Kê Gà, Lạc Long Quân, Kê Gà, Xã Tân Thành, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"mui_ne|Phố Tây Hàm Tiến & bờ kè hải sản": null,
+"phu_quy|Gành Hang & vực Gành Hang": {
+"lat": 10.3703,
+"lon": 103.8459,
+"q": "Gành Hang",
+"name": "Cửa Hàng Bia Tươi, Đường tỉnh 974, Gành Dầu, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": false,
+"off_km": 558.9
+},
+"phu_quy|Hòn Tranh (cano, lặn san hô)": {
+"lat": 10.4913,
+"lon": 108.9661,
+"q": "Hòn Tranh",
+"name": "Hòn Tranh, Đặc khu Phú Quý, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"phu_quy|Cột cờ chủ quyền & dốc Phượt": null,
+"phu_quy|Hải đăng núi Cấm": null,
+"phu_quy|Chùa Linh Sơn - núi Cao Cát": {
+"lat": 20.9807,
+"lon": 105.7885,
+"q": "núi Cao Cát",
+"name": "Đường sắt đô thị 2A Hà Nội (Phân đoạn Cát Linh - Hà Đông), Ngõ 9 Phố Cao Thắng, Phường Hà Đông, Hà Nội, 12123, Việt Nam",
+"bounded": false,
+"off_km": 1208.9
+},
+"phu_quy|Làng bè Lạch Dù & hải sản tối": null,
+"ta_dung|Hồ Tà Đùng (ngắm toàn cảnh)": {
+"lat": 11.8143,
+"lon": 107.9382,
+"q": "Hồ Tà Đùng",
+"name": "Hồ Đồng Nai 3, Thôn 5, Xã Đinh Trang Thượng, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 6.3
+},
+"ta_dung|Đi thuyền các đảo hồ Tà Đùng": null,
+"ta_dung|Thác Liêng Nung": {
+"lat": 11.9526,
+"lon": 107.7339,
+"q": "Thác Liêng Nung",
+"name": "Thác Liêng Nung, Phường Đông Gia Nghĩa, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 5.0
+},
+"ta_dung|Hang động núi lửa Krông Nô": null,
+"ta_dung|Thác Đambri Bảo Lộc": {
+"lat": 11.642,
+"lon": 107.7429,
+"q": "Thác Đambri Bảo Lộc",
+"name": "Thác Đambri, Phường 2 Bảo Lộc, Thôn 14, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"ta_dung|Trung tâm Gia Nghĩa buổi tối": null,
+"vung_tau|Bãi Sau (Thùy Vân)": {
+"lat": 10.3358,
+"lon": 107.089,
+"q": "Bãi Sau",
+"name": "Bãi Sau, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 78223, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"vung_tau|Tượng Chúa Kitô Vua & Mũi Nghinh Phong": {
+"lat": 10.3265,
+"lon": 107.0845,
+"q": "Tượng Chúa Kitô Vua",
+"name": "Tượng Chúa Kitô Vua, Hẻm 222 Phan Chu Trinh, Khu phố 2, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 78225, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"vung_tau|Ngọn hải đăng Vũng Tàu": null,
+"vung_tau|Bạch Dinh": {
+"lat": 10.3507,
+"lon": 107.0686,
+"q": "Bạch Dinh",
+"name": "Bạch Dinh, 4, Trần Phú, Bãi Dâu, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 78223, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"vung_tau|Bãi Trước & phố ẩm thực đêm": {
+"lat": 10.3439,
+"lon": 107.0741,
+"q": "Bãi Trước",
+"name": "Bãi Trước, Phường Vũng Tàu, Thành phố Hồ Chí Minh, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"vung_tau|Thích Ca Phật Đài": {
+"lat": 10.3746,
+"lon": 107.0705,
+"q": "Thích Ca Phật Đài",
+"name": "Thích ca Phật Đài, Trần Phú, Bãi Dâu, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 76666, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ho_tram|Bãi biển Hồ Tràm": {
+"lat": 10.4694,
+"lon": 107.4286,
+"q": "Bãi biển Hồ Tràm",
+"name": "Bãi tắm Gió Biển, Xã Hồ Tràm, Thành phố Hồ Chí Minh, 78507, Việt Nam",
+"bounded": true,
+"off_km": 3.7
+},
+"ho_tram|Suối khoáng nóng Bình Châu": null,
+"ho_tram|Hồ Cốc": {
+"lat": 10.4985,
+"lon": 107.4708,
+"q": "Hồ Cốc",
+"name": "HỒ CÓC, Đường cao tốc Long Thành - Hồ Tràm, Xã Xuyên Mộc, Thành phố Hồ Chí Minh, 78518, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"ho_tram|Khu bảo tồn Bình Châu - Phước Bửu": {
+"lat": 10.5331,
+"lon": 107.405,
+"q": "Phước Bửu",
+"name": "Phước Bửu, Thành phố Hồ Chí Minh, 78500, Việt Nam",
+"bounded": true,
+"off_km": 9.3
+},
+"ho_tram|Làng chài Lộc An & hải sản tối": {
+"lat": 10.4579,
+"lon": 107.3477,
+"q": "Làng chài Lộc An",
+"name": "Resort Làng Chài Lộc An, Đường ven biển Vũng Tàu - Bình Thuận, Xã Phước Hải, Thành phố Hồ Chí Minh, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"con_dao|Trại Phú Hải & chuồng cọp": {
+"lat": 8.6842,
+"lon": 106.61,
+"q": "Trại Phú Hải",
+"name": "Trại Phú Hải, Nguyễn Huệ, Khu 8, Đặc khu Côn Đảo, Đất Dốc, Thành phố Hồ Chí Minh, 78400, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"con_dao|Nghĩa trang Hàng Dương (mộ cô Sáu)": {
+"lat": 20.9941,
+"lon": 105.8552,
+"q": "mộ cô Sáu",
+"name": "Đền Mai Sau, Ngách 11 Ngõ Chùa Hưng Ký, Mai Động, Kẻ Mơ, Phường Tương Mai, Hà Nội, 11715, Việt Nam",
+"bounded": false,
+"off_km": 1369.8
+},
+"con_dao|Bãi Đầm Trầu": {
+"lat": 8.7328,
+"lon": 106.6233,
+"q": "Bãi Đầm Trầu",
+"name": "Bãi Đầm Trầu, Cỏ Ống, Đặc khu Côn Đảo, Cỏ Ống, Thành phố Hồ Chí Minh, 78400, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"con_dao|Hòn Bảy Cạnh (lặn san hô, rùa biển)": {
+"lat": 8.6691,
+"lon": 106.6879,
+"q": "Hòn Bảy Cạnh",
+"name": "Hòn Bảy Cạnh, Thành phố Hồ Chí Minh, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"con_dao|Bãi Ông Đụng & rừng nguyên sinh": {
+"lat": 8.7089,
+"lon": 106.5877,
+"q": "Bãi Ông Đụng",
+"name": "Bãi Ông Đụng, Bãi Ông Câu, Thành phố Hồ Chí Minh, 78400, Việt Nam",
+"bounded": true,
+"off_km": 1.4
+},
+"con_dao|Mũi Cá Mập & đường Tôn Đức Thắng": {
+"lat": 8.6407,
+"lon": 106.6137,
+"q": "Mũi Cá Mập",
+"name": "Mũi Cá Mập, Thành phố Hồ Chí Minh, 78400, Việt Nam",
+"bounded": true,
+"off_km": 3.6
+},
+"dong_nai|Vườn quốc gia Nam Cát Tiên (Bàu Sấu)": {
+"lat": 11.4591,
+"lon": 107.3453,
+"q": "Bàu Sấu",
+"name": "Bàu Sấu, Crocodile Lake Trek, Xã Đak Lua, Thành phố Đồng Nai, 76814, Việt Nam",
+"bounded": true,
+"off_km": 9.9
+},
+"dong_nai|Xem thú đêm Nam Cát Tiên": null,
+"dong_nai|Đảo Tiên - trung tâm cứu hộ linh trưởng": {
+"lat": 11.4333,
+"lon": 107.4333,
+"q": "Đảo Tiên",
+"name": "Trung tâm cứu hộ linh trưởng Đảo Tiên, Thôn 9, Xã Đạ Tẻh 2, Tỉnh Lâm Đồng, 76800, Việt Nam",
+"bounded": true,
+"off_km": 1.7
+},
+"dong_nai|Khu du lịch Bửu Long": {
+"lat": 10.963,
+"lon": 106.7937,
+"q": "Khu du lịch Bửu Long",
+"name": "Khu du lịch Bửu Long, Phường Trấn Biên, Đồng Nai, Thành phố Đồng Nai, 76137, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"dong_nai|Núi Chứa Chan - chùa Gia Lào": {
+"lat": 10.9411,
+"lon": 107.3794,
+"q": "Núi Chứa Chan",
+"name": "Núi Chứa Chan, Long Khánh, Thành phố Đồng Nai, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"dong_nai|Thác Mai & hồ nước nóng": {
+"lat": 10.6025,
+"lon": 107.5586,
+"q": "hồ nước nóng",
+"name": "Khu du lịch Suối nước nóng Bình Châu, Xã Bình Châu, Thành phố Hồ Chí Minh, 78510, Việt Nam",
+"bounded": false,
+"off_km": 59.5
+},
+"dong_nai|Văn miếu Trấn Biên": {
+"lat": 10.9645,
+"lon": 106.8016,
+"q": "Văn miếu Trấn Biên",
+"name": "Văn miếu Trấn Biên, Đường Chu Văn An, Khu phố Bửu Long, Phường Trấn Biên, Đồng Nai, Thành phố Đồng Nai, 76137, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"tay_ninh|Núi Bà Đen (cáp treo, tượng Phật Bà Tây Bổ Đà Sơn)": {
+"lat": 11.3824,
+"lon": 106.1702,
+"q": "Núi Bà Đen",
+"name": "Núi Bà Đen, Phường Bình Minh, Tỉnh Tây Ninh, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"tay_ninh|Tòa Thánh Cao Đài": {
+"lat": 10.7289,
+"lon": 106.6384,
+"q": "Tòa Thánh Cao Đài",
+"name": "Tòa thánh Cao Đài Huỳnh Quang Sắt, Đường Phạm Thế Hiển, Khu phố 18, Phường Bình Đông, Thành phố Hồ Chí Minh, 73024, Việt",
+"bounded": false,
+"off_km": 84.4
+},
+"tay_ninh|Hồ Dầu Tiếng": {
+"lat": 11.4594,
+"lon": 106.385,
+"q": "Hồ Dầu Tiếng",
+"name": "Hồ Dầu Tiếng, Xã Tân Hòa, Tỉnh Tây Ninh, Việt Nam",
+"bounded": true,
+"off_km": 15.6
+},
+"tay_ninh|Thung lũng Ma Thiên Lãnh": null,
+"tay_ninh|Làng nổi Tân Lập": {
+"lat": 10.7086,
+"lon": 105.9858,
+"q": "Làng nổi Tân Lập",
+"name": "Làng nổi Tân Lập, Ấp Tân Lập 4, Xã Mộc Hóa, Tỉnh Tây Ninh, Việt Nam",
+"bounded": true,
+"off_km": 6.8
+},
+"tay_ninh|Chợ đêm Tây Ninh": null,
+"can_tho|Chợ nổi Cái Răng": {
+"lat": 10.0024,
+"lon": 105.7444,
+"q": "Chợ nổi Cái Răng",
+"name": "Chợ nổi Cái Răng, Nguyễn Trãi, Khu vực Yên Thuận, Cái Răng, Phường Cái Răng, Thành phố Cần Thơ, 94908, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"can_tho|Nhà cổ Bình Thủy": {
+"lat": 10.067,
+"lon": 105.7496,
+"q": "Nhà cổ Bình Thủy",
+"name": "Nhà cổ Bình Thủy, 142;144, Bùi Hữu Nghĩa, Bình Thủy, Phường Bình Thủy, Thành phố Cần Thơ, 94120, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"can_tho|Làng du lịch Mỹ Khánh & vườn trái cây Phong Điền": null,
+"can_tho|Cồn Sơn (làng bè, bánh dân gian)": {
+"lat": 10.0845,
+"lon": 105.7499,
+"q": "Cồn Sơn",
+"name": "Cồn Sơn, Bình Thủy, Phường Bình Thủy, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"can_tho|Thiền viện Trúc Lâm Phương Nam": {
+"lat": 9.9897,
+"lon": 105.7037,
+"q": "Thiền viện Trúc Lâm Phương Nam",
+"name": "Thiền Viện Trúc Lâm Phương Nam, Nguyễn Văn Cừ, Phường An Bình, Phong Điền, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 2.6
+},
+"can_tho|Bến Ninh Kiều & chợ đêm, du thuyền tối": {
+"lat": 10.0338,
+"lon": 105.7884,
+"q": "Bến Ninh Kiều",
+"name": "Bến phà Ninh Kiều, Hai Bà Trưng, Ninh Kiều, Phường Ninh Kiều, Thành phố Cần Thơ, 94111, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"soc_trang|Chùa Dơi (chùa Mahatup)": {
+"lat": 9.5829,
+"lon": 105.9767,
+"q": "Chùa Dơi",
+"name": "Khu vực Chùa Dơi, Phường Phú Lợi, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"soc_trang|Chùa Đất Sét (Bửu Sơn Tự)": {
+"lat": 9.6145,
+"lon": 105.9802,
+"q": "Chùa Đất Sét",
+"name": "Bửu Sơn Tự, Tôn Đức Thắng, Khu vực 9, Phường Sóc Trăng, Thành phố Cần Thơ, 96113, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"soc_trang|Chùa Chén Kiểu (Sà Lôn)": {
+"lat": 9.4249,
+"lon": 105.7477,
+"q": "Sà Lôn",
+"name": "Cầu Bào Lớn, Xã Phú Lộc, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 21.9
+},
+"soc_trang|Chùa Som Rong (tượng Phật nằm)": {
+"lat": 16.0406,
+"lon": 108.1489,
+"q": "tượng Phật nằm",
+"name": "Tượng Phật Phước Lý, Đường Trần Đức, Hòa Khánh Nam, Phường Hòa Khánh, Thành phố Đà Nẵng, 55000, Việt Nam",
+"bounded": false,
+"off_km": 753.4
+},
+"soc_trang|Chợ nổi Ngã Năm": {
+"lat": 9.5664,
+"lon": 105.5972,
+"q": "Chợ nổi Ngã Năm",
+"name": "Chợ Nổi Ngã Năm, 30 Tháng 4, Phường Ngã Năm, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"soc_trang|Cồn Mỹ Phước": {
+"lat": 9.7917,
+"lon": 106.0447,
+"q": "Cồn Mỹ Phước",
+"name": "Cù Lao Công Điền, Xã Nhơn Mỹ, Thành phố Cần Thơ, Việt Nam",
+"bounded": true,
+"off_km": 1.7
+},
+"soc_trang|Phố ẩm thực Sóc Trăng buổi tối": null,
+"vinh_long|Cù lao An Bình (đạp xe, vườn trái cây)": {
+"lat": 10.2798,
+"lon": 105.958,
+"q": "Cù lao An Bình",
+"name": "Cù Lao An Bình, Xã An Bình, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 2.5
+},
+"vinh_long|Lò gạch gốm Mang Thít": {
+"lat": 10.227,
+"lon": 106.0685,
+"q": "Lò gạch gốm Mang Thít",
+"name": "Làng Gốm Vĩnh Long, Xã Nhơn Phú, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 4.7
+},
+"vinh_long|Văn Thánh Miếu Vĩnh Long": {
+"lat": 10.2429,
+"lon": 105.9846,
+"q": "Văn Thánh Miếu Vĩnh Long",
+"name": "Văn Thánh Miếu Vĩnh Long, Đường Trần Phú, Phường Phước Hậu, Tỉnh Vĩnh Long, 85108, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"vinh_long|Chùa Phật Ngọc Xá Lợi": null,
+"vinh_long|Nhà cổ Cai Cường": {
+"lat": 10.2807,
+"lon": 106.0103,
+"q": "Nhà cổ Cai Cường",
+"name": "Nhà cổ Cai Cường, Đường huyện 21, Ấp Hòa Ninh, Xã An Bình, Tỉnh Vĩnh Long, 85108, Việt Nam",
+"bounded": true,
+"off_km": 5.5
+},
+"vinh_long|Chợ đêm và bờ kè sông Cổ Chiên": null,
+"ben_tre|Cồn Phụng - Cồn Quy (xuồng chèo, lò kẹo dừa)": {
+"lat": 10.3336,
+"lon": 106.3573,
+"q": "Cồn Phụng",
+"name": "Cồn Phụng, Tân Thạch, Xã Phú Túc, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"ben_tre|Đạp xe Nhơn Thạnh & vườn dừa": {
+"lat": 11.1916,
+"lon": 108.5804,
+"q": "vườn dừa",
+"name": "Vườn Dừa, Quốc lộ 1, Phan Rí Cửa, Xã Phan Rí Cửa, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": false,
+"off_km": 264.3
+},
+"ben_tre|Làng hoa và cây giống Cái Mơn": {
+"lat": 10.3465,
+"lon": 106.0079,
+"q": "Làng hoa",
+"name": "Làng cổ Đông Hòa Hiệp, Báo Định Giang, Cái Bè, Xã Cái Bè, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 21.7
+},
+"ben_tre|Sân chim Vàm Hồ": {
+"lat": 10.1643,
+"lon": 106.6151,
+"q": "Sân chim Vàm Hồ",
+"name": "Sân chim Vàm Hồ, Xã Mỹ Chánh Hòa, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 13.8
+},
+"ben_tre|Bảo tàng Bến Tre": {
+"lat": 10.2351,
+"lon": 106.3742,
+"q": "Bảo tàng Bến Tre",
+"name": "Bảo tàng tỉnh, Hùng Vương, Bến Tre, Phường An Hội, Tỉnh Vĩnh Long, 07584, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"ben_tre|Chợ đêm và bờ sông Bến Tre": {
+"lat": 10.2335,
+"lon": 106.3682,
+"q": "bờ sông Bến Tre",
+"name": "Yaourt bờ sông, Hẻm Bà Bèo, Bến Tre, Phường An Hội, Tỉnh Vĩnh Long, 07584, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"tra_vinh|Ao Bà Om & chùa Âng": {
+"lat": 9.9177,
+"lon": 106.304,
+"q": "Ao Bà Om",
+"name": "Ao Bà Om, Khóm 7, Phường Nguyệt Hóa, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"tra_vinh|Bảo tàng Văn hóa dân tộc Khmer": null,
+"tra_vinh|Chùa Hang (Kompong Chrây)": {
+"lat": 9.8872,
+"lon": 106.3451,
+"q": "Chùa Hang",
+"name": "Chùa Hang, Đường 2 Tháng 9, Ấp Tầm Phương, Châu Thành, Xã Châu Thành, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"tra_vinh|Chùa Vàm Rây": {
+"lat": 9.6555,
+"lon": 106.2747,
+"q": "Chùa Vàm Rây",
+"name": "Chùa Vàm Ray, Đường tỉnh 914C, Xã Hàm Giang, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 6.3
+},
+"tra_vinh|Biển Ba Động & điện gió": {
+"lat": 9.6861,
+"lon": 106.5761,
+"q": "Biển Ba Động",
+"name": "Hải đăng Ba Động, Quốc lộ 53B, Khóm Ba Động, Phường Trường Long Hòa, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"tra_vinh|Cù lao Long Trị": {
+"lat": 10.2295,
+"lon": 106.6784,
+"q": "Cù lao Long Trị",
+"name": "Cù Lao Thới Trung, Xã Bình Đại, Xã Thạnh Trị, Tỉnh Vĩnh Long, Việt Nam",
+"bounded": true,
+"off_km": 45.5
+},
+"tra_vinh|Phố đêm Trà Vinh": null,
+"sa_dec|Làng hoa Sa Đéc": {
+"lat": 10.2819,
+"lon": 105.7822,
+"q": "Làng hoa Sa Đéc",
+"name": "làng gạch An Hiệp, Quốc lộ 80, Ấp An Hòa Nhất, Sa Đéc, Phường Sa Đéc, Tỉnh Đồng Tháp, 81800, Việt Nam",
+"bounded": true,
+"off_km": 5.6
+},
+"sa_dec|Nhà cổ Huỳnh Thủy Lê": {
+"lat": 10.2939,
+"lon": 105.7683,
+"q": "Nhà cổ Huỳnh Thủy Lê",
+"name": "Nhà cổ Huỳnh Thủy Lê, Nguyễn Huệ, Sa Đéc, Phường Sa Đéc, Tỉnh Đồng Tháp, 81800, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"sa_dec|Chùa Kiến An Cung": null,
+"sa_dec|Vườn quốc gia Tràm Chim": {
+"lat": 10.7299,
+"lon": 105.5001,
+"q": "Vườn quốc gia Tràm Chim",
+"name": "Vườn quốc gia Tràm Chim, Xã Tam Nông, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 2.2
+},
+"sa_dec|Khu di tích Xẻo Quýt": null,
+"sa_dec|Lăng cụ Phó bảng Nguyễn Sinh Sắc": null,
+"sa_dec|Phố đi bộ ven sông Sa Đéc": null,
+"my_tho|Cù lao Thới Sơn (xuồng chèo, đờn ca tài tử)": {
+"lat": 10.3324,
+"lon": 106.3207,
+"q": "Cù lao Thới Sơn",
+"name": "Cù Lao Thới Sơn, Phường Thới Sơn, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 1.3
+},
+"my_tho|Chùa Vĩnh Tràng": {
+"lat": 10.3628,
+"lon": 106.3736,
+"q": "Chùa Vĩnh Tràng",
+"name": "Chùa Vĩnh Tràng, Nguyễn Trung Trực, Mỹ Tho, Phường Mỹ Tho, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"my_tho|Trại rắn Đồng Tâm": {
+"lat": 10.3509,
+"lon": 106.2964,
+"q": "Trại rắn Đồng Tâm",
+"name": "Trại rắn Đồng Tâm, Cầu, Xã Kim Sơn, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"my_tho|Làng cổ Đông Hòa Hiệp & Cái Bè": {
+"lat": 10.3465,
+"lon": 106.0079,
+"q": "Làng cổ Đông Hòa Hiệp & Cái Bè",
+"name": "Làng cổ Đông Hòa Hiệp, Báo Định Giang, Cái Bè, Xã Cái Bè, Tỉnh Đồng Tháp, Việt Nam",
+"bounded": true,
+"off_km": 2.7
+},
+"my_tho|Biển Tân Thành - Gò Công": {
+"lat": 10.5935,
+"lon": 107.1247,
+"q": "Biển Tân Thành",
+"name": "Đường cao tốc Biên Hòa – Vũng Tàu, Xã Châu Pha, Thành phố Hồ Chí Minh, 78712, Việt Nam",
+"bounded": true,
+"off_km": 50.6
+},
+"my_tho|Phố ẩm thực đêm và bờ sông Mỹ Tho": null,
+"ca_mau|Mũi Cà Mau (cột mốc GPS 0001, biểu tượng con tàu)": {
+"lat": 8.6058,
+"lon": 104.7228,
+"q": "Mũi Cà Mau",
+"name": "Mũi Cà Mau, Đất Mũi, Xã Đất Mũi, Tỉnh Cà Mau, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"ca_mau|Vườn quốc gia U Minh Hạ": {
+"lat": 9.1988,
+"lon": 104.9586,
+"q": "Vườn quốc gia U Minh Hạ",
+"name": "Vườn quốc gia U Minh Hạ, Xã Đá Bạc, Tỉnh Cà Mau, Việt Nam",
+"bounded": true,
+"off_km": 2.4
+},
+"ca_mau|Đầm Thị Tường": {
+"lat": 9.0023,
+"lon": 104.9347,
+"q": "Đầm Thị Tường",
+"name": "Đầm Thị Tường, Xã Phú Mỹ, Tỉnh Cà Mau, Việt Nam",
+"bounded": true,
+"off_km": 2.2
+},
+"ca_mau|Hòn Đá Bạc": {
+"lat": 9.1788,
+"lon": 104.8012,
+"q": "Hòn Đá Bạc",
+"name": "Hòn Đá Bạc, Xã Đá Bạc, Tỉnh Cà Mau, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"ca_mau|Chợ nổi và chợ Cà Mau": {
+"lat": 9.1765,
+"lon": 105.1472,
+"q": "chợ Cà Mau",
+"name": "Chợ Bách hóa Cà Mau, Phan Bội Châu, Khóm 1, Cà Mau, Phường Tân Thành, Tỉnh Cà Mau, 98100, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"ca_mau|Chùa Monivongsa Bopharam": null,
+"ca_mau|Phố cua và chợ đêm Cà Mau": {
+"lat": 9.1755,
+"lon": 105.1523,
+"q": "Phố cua",
+"name": "Cửa hàng mắt kính Sài Gòn, Lý Thường Kiệt, Khóm 3, Cà Mau, Phường Tân Thành, Tỉnh Cà Mau, 98100, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"bac_lieu|Nhà Công tử Bạc Liêu": {
+"lat": 9.2841,
+"lon": 105.7234,
+"q": "Nhà Công tử Bạc Liêu",
+"name": "Nhà hàng, khách sạn Công tử Bạc Liêu, Phan Ngọc Hiển, Bạc Liêu, Phường Bạc Liêu, Tỉnh Cà Mau, 97000, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"bac_lieu|Khu lưu niệm Cao Văn Lầu (đờn ca tài tử)": null,
+"bac_lieu|Cánh đồng điện gió Bạc Liêu": null,
+"bac_lieu|Quán Âm Phật Đài (Mẹ Nam Hải)": {
+"lat": 15.8779,
+"lon": 108.332,
+"q": "Mẹ Nam Hải",
+"name": "Hội quán Hải Nam, 10, Trần Phú, Phường Hội An, Hội An, Thành phố Đà Nẵng, 51319, Việt Nam, Phố cổ Hội An",
+"bounded": false,
+"off_km": 792.2
+},
+"bac_lieu|Vườn nhãn cổ & vườn chim Bạc Liêu": {
+"lat": 9.24,
+"lon": 105.7164,
+"q": "vườn chim Bạc Liêu",
+"name": "Vườn chim Bạc Liêu, Phường Hiệp Thành, Tỉnh Cà Mau, Việt Nam",
+"bounded": true,
+"off_km": 2.6
+},
+"bac_lieu|Quảng trường Hùng Vương & nhà hát ba nón lá": {
+"lat": 9.294,
+"lon": 105.7249,
+"q": "Quảng trường Hùng Vương",
+"name": "Quảng trường Hùng Vương, Bạc Liêu, Phường Bạc Liêu, Tỉnh Cà Mau, 97000, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"chau_doc|Miếu Bà Chúa Xứ & chùa Tây An": {
+"lat": 10.6822,
+"lon": 105.0801,
+"q": "Miếu Bà Chúa Xứ",
+"name": "Miếu Bà Chúa Xứ, Phường Vĩnh Tế, Châu Đốc, Tỉnh An Giang, 90509, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"chau_doc|Đỉnh Núi Sam (cáp treo)": {
+"lat": 10.6776,
+"lon": 105.0767,
+"q": "Đỉnh Núi Sam",
+"name": "Núi Sam, Phường Vĩnh Tế, Tỉnh An Giang, 90509, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"chau_doc|Rừng tràm Trà Sư": {
+"lat": 10.5859,
+"lon": 105.0583,
+"q": "Rừng tràm Trà Sư",
+"name": "Rừng tràm Trà Sư, Xã An Cư, Tỉnh An Giang, 90708, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"chau_doc|Làng Chăm Châu Giang & làng bè Châu Đốc": {
+"lat": 10.7107,
+"lon": 105.1186,
+"q": "làng bè Châu Đốc",
+"name": "Chi Lăng, Phường Châu Đốc, Châu Đốc, Tỉnh An Giang, 90513, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"chau_doc|Núi Cấm (tượng Phật Di Lặc)": {
+"lat": 10.4911,
+"lon": 104.9961,
+"q": "Núi Cấm",
+"name": "Núi Cấm, Xã Núi Cấm, Tỉnh An Giang, 90720, Việt Nam",
+"bounded": true,
+"off_km": 1.3
+},
+"chau_doc|Hồ Tà Pạ & đồi Tức Dụp": {
+"lat": 10.4135,
+"lon": 104.9891,
+"q": "Hồ Tà Pạ",
+"name": "Hồ Tà Pạ, Đường tỉnh 959, Xã Tri Tôn, Xã Ô Lâm, Tỉnh An Giang, 90817, Việt Nam",
+"bounded": true,
+"off_km": 2.3
+},
+"chau_doc|Chợ Châu Đốc và phố đêm": {
+"lat": 10.7111,
+"lon": 105.1189,
+"q": "Chợ Châu Đốc",
+"name": "Chợ Châu Đốc, Bạch Đằng, Phường Châu Đốc, Châu Đốc, Tỉnh An Giang, 90513, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"ha_tien|Thạch Động": {
+"lat": 10.4118,
+"lon": 104.4757,
+"q": "Thạch Động",
+"name": "THẠCH ĐỘNG, Nguyễn Phúc Chu, Mỹ Lộ, Phường Hà Tiên, Hà Tiên, Tỉnh An Giang, 91513, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"ha_tien|Biển Mũi Nai": null,
+"ha_tien|Lăng Mạc Cửu & núi Bình San": {
+"lat": 10.3853,
+"lon": 104.4832,
+"q": "Lăng Mạc Cửu",
+"name": "Lăng Mạc Cửu忠义祠, Mạc Cửu, 3 - Bình San, Phường Hà Tiên, Hà Tiên, Tỉnh An Giang, 91513, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ha_tien|Quần đảo Hải Tặc": {
+"lat": 10.3174,
+"lon": 104.3298,
+"q": "Quần đảo Hải Tặc",
+"name": "Quần đảo Hải Tặc, Hòn Giang, Xã Tiên Hải, Tỉnh An Giang, 91511, Việt Nam",
+"bounded": true,
+"off_km": 16.4
+},
+"ha_tien|Hòn Phụ Tử - chùa Hang": {
+"lat": 10.1429,
+"lon": 104.6351,
+"q": "Hòn Phụ Tử",
+"name": "Hòn phụ tử, Đường tỉnh 971, Bãi Giếng, Xã Kiên Lương, Tỉnh An Giang, 91606, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ha_tien|Chợ đêm Hà Tiên": null,
+"nam_du|Bãi Cây Mến": null,
+"nam_du|Hải đăng Nam Du": {
+"lat": 9.6789,
+"lon": 104.3532,
+"q": "Hải đăng Nam Du",
+"name": "Hải đăng Nam Du, An Cư, Đặc khu Kiên Hải, Tỉnh An Giang, 92410, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"nam_du|Tour Hòn Mấu - Hai Bờ Đập (lặn san hô)": {
+"lat": 9.6511,
+"lon": 104.3906,
+"q": "Hai Bờ Đập",
+"name": "Hòn Bờ Đập, An Phú, Đặc khu Kiên Hải, Tỉnh An Giang, 92410, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"nam_du|Bãi Ngự": {
+"lat": 9.6873,
+"lon": 104.3517,
+"q": "Bãi Ngự",
+"name": "Bãi Ngự, Đặc khu Kiên Hải, Tỉnh An Giang, 92410, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"nam_du|Hải sản cầu cảng Hòn Lớn buổi tối": null,
+"co_to|Con đường tình yêu & chợ đêm thị trấn": null,
+"binh_lieu|Sống lưng khủng long & mốc 1305": {
+"lat": 21.6423,
+"lon": 107.2259,
+"q": "mốc 1305",
+"name": "Xã Kiên Mộc, Tỉnh Lạng Sơn, Việt Nam",
+"bounded": true,
+"off_km": 15.6
+},
+"binh_lieu|Mốc 1300-1302 đồi cỏ lau": null,
+"binh_lieu|Ruộng bậc thang Lục Hồn": null,
+"ha_noi|Hoàng thành Thăng Long": {
+"lat": 21.0363,
+"lon": 105.8403,
+"q": "Hoàng thành Thăng Long",
+"name": "Hoàng thành Thăng Long, Đường Điện Biên Phủ, Phường Ba Đình, Hà Nội, 11120, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ha_noi|Phố Tạ Hiện & chợ đêm phố cổ": {
+"lat": 21.0353,
+"lon": 105.852,
+"q": "Phố Tạ Hiện",
+"name": "Phố Tạ Hiện, Tổ dân phố Hàng Buồm 3, Phường Hoàn Kiếm, Hà Nội, 11024, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"ha_noi|Nhà hát Lớn & phố Tràng Tiền": {
+"lat": 21.0242,
+"lon": 105.8578,
+"q": "Nhà hát Lớn & phố Tràng Tiền",
+"name": "Nhà hát Lớn, 1A, Phố Tràng Tiền, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam, Hà Nội, 11018, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ha_noi|Làng gốm Bát Tràng": {
+"lat": 20.9731,
+"lon": 105.9163,
+"q": "Làng gốm Bát Tràng",
+"name": "Trung tâm Tinh hoa làng nghề Việt, 28, Đường Bát Tràng, Gốm Bát Tràng, Thôn 1, Thôn Tháp, 12423, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"ha_noi|Bảo tàng Lịch sử Quân sự Việt Nam": {
+"lat": 21.0111,
+"lon": 105.7571,
+"q": "Bảo tàng Lịch sử Quân sự Việt Nam",
+"name": "Bảo tàng Lịch sử Quân sự Việt Nam, Hầm chui nút giao đại học Tây Nam, Phường Xuân Phương, Hà Nội, 12008, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"ha_noi|Chùa Hương": {
+"lat": 20.8944,
+"lon": 106.0436,
+"q": "Chùa Hương",
+"name": "chùa hương, Đường tỉnh 376, Xã Yên Mỹ, Đông Phong, 17707, Việt Nam",
+"bounded": true,
+"off_km": 43.5
+},
+"da_nang|Đèo Hải Vân & Hải Vân Quan": {
+"lat": 16.1877,
+"lon": 108.1313,
+"q": "Đèo Hải Vân & Hải Vân Quan",
+"name": "Hải Vân Quan, Đèo Hải Vân, Xã Chân Mây - Lăng Cô, Thành phố Huế, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"da_nang|Chợ đêm Sơn Trà & cầu Tình Yêu": {
+"lat": 20.9914,
+"lon": 107.0126,
+"q": "cầu Tình Yêu",
+"name": "Cầu Cửa Lục 1, Phường Việt Hưng, Thành phố Quảng Ninh, Việt Nam",
+"bounded": false,
+"off_km": 563.1
+},
+"da_nang|Công viên Châu Á & vòng quay Sun Wheel": {
+"lat": 16.0378,
+"lon": 108.2259,
+"q": "Công viên Châu Á",
+"name": "Công viên Châu Á, Đường Phan Đăng Lưu, Tổ dân phố 43, Phường Hòa Cường, Thành phố Đà Nẵng, 50219, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"da_nang|Rạn Nam Ô": null,
+"da_nang|Suối khoáng nóng núi Thần Tài": null,
+"hoi_an|Thánh địa Mỹ Sơn": {
+"lat": 15.7655,
+"lon": 108.1235,
+"q": "Thánh địa Mỹ Sơn",
+"name": "Thánh địa Mỹ Sơn, Cầu Thẻ - Mỹ Sơn, Xã Thu Bồn, Thành phố Đà Nẵng, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"hoi_an|Chợ đêm Nguyễn Hoàng": null,
+"hoi_an|Làng gốm Thanh Hà": {
+"lat": 20.9033,
+"lon": 105.8667,
+"q": "Làng gốm Thanh Hà",
+"name": "Làng sơn mài Hạ Thái, Đường Gom Cao Tốc Pháp Vân - Cầu Giẽ, Xã Hồng Vân, Hà Nội, 13611, Việt Nam",
+"bounded": false,
+"off_km": 615.0
+},
+"hoi_an|Làng mộc Kim Bồng": {
+"lat": 15.8645,
+"lon": 108.3253,
+"q": "Làng mộc Kim Bồng",
+"name": "Làng mộc Kim Bồng, L’Oréal, An Hội, Phường Hội An, Cẩm Kim, Thành phố Đà Nẵng, 51319, Việt Nam",
+"bounded": true,
+"off_km": 1.0
+},
+"hoi_an|Cù lao Chàm": {
+"lat": 15.9509,
+"lon": 108.5227,
+"q": "Cù lao Chàm",
+"name": "Cù Lao Chàm, Thành phố Đà Nẵng, Việt Nam",
+"bounded": true,
+"off_km": 1.5
+},
+"hue|Lăng Minh Mạng": {
+"lat": 16.3878,
+"lon": 107.5678,
+"q": "Lăng Minh Mạng",
+"name": "Lăng Minh Mạng, Minh Mang, Tổ dân phố Hương Thọ Bắc, Phường Kim Long, La Khê Trem, Thành phố Huế, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"hue|Phố đi bộ Nguyễn Đình Chiểu & cầu Trường Tiền": {
+"lat": 16.4676,
+"lon": 107.5903,
+"q": "cầu Trường Tiền",
+"name": "Cầu Trường Tiền, Tổ dân phố 3, Phường Thuận Hoá, Huế, Thành phố Huế, 49118, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"hue|Làng hương Thủy Xuân": {
+"lat": 16.434,
+"lon": 107.5627,
+"q": "Làng hương Thủy Xuân",
+"name": "Huyền Trân Công Chúa, Tổ dân phố 9, Phường Thủy Xuân, Huế, Thành phố Huế, 54000, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"hue|Chợ Đông Ba": {
+"lat": 16.4724,
+"lon": 107.5886,
+"q": "Chợ Đông Ba",
+"name": "Chợ Đông Ba, Trần Hưng Đạo, Tổ dân phố Đông Ba, Phường Phú Xuân, Thành phố Huế, 54000, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"hue|Phá Tam Giang": {
+"lat": 16.6015,
+"lon": 107.5432,
+"q": "Phá Tam Giang",
+"name": "Phá Tam Giang, Huế, Thành phố Huế, Việt Nam",
+"bounded": true,
+"off_km": 4.0
+},
+"hue|Biển Thuận An": {
+"lat": 16.5527,
+"lon": 107.6444,
+"q": "Biển Thuận An",
+"name": "Trạm Kiểm soát Biên phòng cửa khẩu Cảng Thuận An, Phường Thuận An, Thành phố Huế, Việt Nam",
+"bounded": true,
+"off_km": 0.4
+},
+"hue|Vườn quốc gia Bạch Mã": {
+"lat": 16.1327,
+"lon": 107.8169,
+"q": "Vườn quốc gia Bạch Mã",
+"name": "Vườn quốc gia Bạch Mã, 53000, Việt Nam",
+"bounded": true,
+"off_km": 8.5
+},
+"sa_pa|Núi Hàm Rồng": {
+"lat": 22.3326,
+"lon": 103.8624,
+"q": "Núi Hàm Rồng",
+"name": "Núi Hàm Rồng, Phường Sa Pa, Tỉnh Lào Cai, 33300, Việt Nam",
+"bounded": true,
+"off_km": 1.7
+},
+"sa_pa|Bản Tả Phìn": {
+"lat": 22.3616,
+"lon": 103.5567,
+"q": "Bản Tả Phìn",
+"name": "Phìn Hồ, Hồ Thầu, Xã Tả Lèng, Tỉnh Lai Châu, Việt Nam",
+"bounded": true,
+"off_km": 30.5
+},
+"sa_pa|Thác Tình Yêu": {
+"lat": 22.3473,
+"lon": 103.7724,
+"q": "Thác Tình Yêu",
+"name": "Thác Tình Yêu, Xã Bình Lư, Tỉnh Lai Châu, Việt Nam",
+"bounded": true,
+"off_km": 0.8
+},
+"sa_pa|Bảo tàng Sa Pa": {
+"lat": 22.3355,
+"lon": 103.8401,
+"q": "Bảo tàng Sa Pa",
+"name": "Bảo Tàng Sapa, 103, Đường Thác Bạc, Sapa, Phường Sa Pa, Tỉnh Lào Cai, 31786, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"sa_pa|Cầu kính Rồng Mây": {
+"lat": 22.3727,
+"lon": 103.7573,
+"q": "Cầu kính Rồng Mây",
+"name": "Khu Du Lịch Cầu Kính Rồng Mây, Đèo Ô Quy Hồ, Xã Bình Lư, Tỉnh Lai Châu, Việt Nam",
+"bounded": true,
+"off_km": 1.8
+},
+"ha_long|Bãi tắm Bãi Cháy": null,
+"ha_long|Phố đi bộ & chợ đêm Bãi Cháy": null,
+"ha_long|Chùa Long Tiên & chân núi Bài Thơ": {
+"lat": 20.9422,
+"lon": 105.6964,
+"q": "Chùa Long Tiên",
+"name": "Chùa Long Tiên, Đường Long Châu, Phụng Châu, Phường Chương Mỹ, Hà Nội, 13400, Việt Nam",
+"bounded": false,
+"off_km": 144.0
+},
+"ha_long|Chợ Hạ Long 1": {
+"lat": 10.3411,
+"lon": 107.0737,
+"q": "Chợ Hạ Long 1",
+"name": "Hạ Long, Khu phố 1, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 78207, Việt Nam",
+"bounded": false,
+"off_km": 1179.7
+},
+"ha_long|Đảo Tuần Châu": {
+"lat": 20.9285,
+"lon": 106.9702,
+"q": "Đảo Tuần Châu",
+"name": "Đảo Tuần Châu, Thành phố Quảng Ninh, Việt Nam",
+"bounded": true,
+"off_km": 2.0
+},
+"da_lat|Đồi chè Cầu Đất": {
+"lat": 11.8778,
+"lon": 108.5603,
+"q": "Đồi chè Cầu Đất",
+"name": "đồi chè cầu đất, Quốc lộ 20, Phát Chi, Phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 1.2
+},
+"da_lat|Đỉnh Lang Biang": {
+"lat": 12.0326,
+"lon": 108.4138,
+"q": "Đỉnh Lang Biang",
+"name": "Đồi Radar, Lạc Dương, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 3.3
+},
+"da_lat|Quảng trường Lâm Viên": {
+"lat": 11.9388,
+"lon": 108.445,
+"q": "Quảng trường Lâm Viên",
+"name": "Quảng trường Lâm Viên, Phường Xuân Hương - Đà Lạt, Đà Lạt, Tỉnh Lâm Đồng, 02633, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"da_lat|Chùa Linh Phước (chùa Ve Chai)": {
+"lat": 11.9443,
+"lon": 108.4994,
+"q": "Chùa Linh Phước",
+"name": "Chùa Linh Phước, Xuân Thành, Phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"da_lat|Dinh III Bảo Đại": {
+"lat": 11.93,
+"lon": 108.4297,
+"q": "Dinh III Bảo Đại",
+"name": "Dinh III Bảo Đại, 1, Triệu Việt Vương, Ấp An Lạc, Phường Xuân Hương - Đà Lạt, Đà Lạt, Tỉnh Lâm Đồng, 66115, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"da_lat|Vườn hoa thành phố": {
+"lat": 11.9518,
+"lon": 108.4494,
+"q": "Vườn hoa thành phố",
+"name": "Vườn hoa Thành phố Đà Lạt, Lâm Viên, Phường Lâm Viên - Đà Lạt, Tỉnh Lâm Đồng, Việt Nam",
+"bounded": true,
+"off_km": 0.2
+},
+"da_lat|Làng hoa Vạn Thành": {
+"lat": 11.9473,
+"lon": 108.4145,
+"q": "Làng hoa Vạn Thành",
+"name": "Làng Hoa Van Thành, Hoàng Văn Thụ, Phường Cam Ly - Đà Lạt, Đà Lạt, Tỉnh Lâm Đồng, 66113, Việt Nam",
+"bounded": true,
+"off_km": 1.1
+},
+"nha_trang|Bãi biển Trần Phú": null,
+"nha_trang|Tháp Trầm Hương & chợ đêm Nha Trang": {
+"lat": 12.2406,
+"lon": 109.1969,
+"q": "Tháp Trầm Hương",
+"name": "Tháp Trầm Hương, Trần Phú, Phước Hòa, Phường Nha Trang, Nha Trang, Khánh Hòa, 57106, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"nha_trang|Hòn Chồng": {
+"lat": 12.2727,
+"lon": 109.2064,
+"q": "Hòn Chồng",
+"name": "Hòn Chồng, Phường Bắc Nha Trang, Nha Trang, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"nha_trang|Nhà thờ Núi": {
+"lat": 12.2467,
+"lon": 109.1881,
+"q": "Nhà thờ Núi",
+"name": "Nhà thờ Chính tòa Nha Trang, 31a, Thái Nguyên, Phước Hòa, Phường Nha Trang, Nha Trang, Khánh Hòa, 57100, Việt Nam",
+"bounded": true,
+"off_km": 0.0
+},
+"nha_trang|Chùa Long Sơn": {
+"lat": 12.2513,
+"lon": 109.1806,
+"q": "Chùa Long Sơn",
+"name": "Chùa Long Sơn, Thái Nguyên, Phường Nha Trang, Nha Trang, Khánh Hòa, 57100, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"nha_trang|Bãi Dài": {
+"lat": 12.05,
+"lon": 109.2083,
+"q": "Bãi Dài",
+"name": "Bãi Dài, Phường Bắc Cam Ranh, Cam Lâm, Xã Cam Lâm, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 3.0
+},
+"nha_trang|Dốc Lết": {
+"lat": 12.5494,
+"lon": 109.2293,
+"q": "Dốc Lết",
+"name": "Doc Let, Đường Hà Huy Tập, Phường Đông Ninh Hòa, Khánh Hòa, Việt Nam",
+"bounded": true,
+"off_km": 0.5
+},
+"phu_quoc|Tour ca nô 4 đảo An Thới": null,
+"phu_quoc|Thị trấn Hoàng Hôn & cầu Hôn": {
+"lat": 10.0283,
+"lon": 104.0042,
+"q": "cầu Hôn",
+"name": "Cầu Hôn, 2 An Thới, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": true,
+"off_km": 0.9
+},
+"phu_quoc|Làng chài Hàm Ninh": null,
+"phu_quoc|Vườn tiêu & nhà thùng nước mắm": {
+"lat": 10.2113,
+"lon": 103.9835,
+"q": "Vườn tiêu",
+"name": "Vườn Tiêu Ngọc Hà, Đường 30 Tháng 4, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": true,
+"off_km": 1.8
+},
+"phu_quoc|Thiền viện Trúc Lâm Hộ Quốc": {
+"lat": 10.1092,
+"lon": 104.0275,
+"q": "Thiền viện Trúc Lâm Hộ Quốc",
+"name": "THIỀN VIỆN TRÚC LÂM-HỘ QUỐC, Đường tỉnh 973, Suối Lớn Dương Tơ, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": true,
+"off_km": 2.3
+},
+"phu_quoc|Mũi Gành Dầu": null,
+"phu_quoc|Suối Tranh": {
+"lat": 10.1838,
+"lon": 104.0153,
+"q": "Suối Tranh",
+"name": "Suối Tranh, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": true,
+"off_km": 0.7
+},
+"phu_quoc|VinWonders Phú Quốc": {
+"lat": 10.3384,
+"lon": 103.8547,
+"q": "VinWonders Phú Quốc",
+"name": "VinWonders Phú Quốc, Đường tỉnh 975B, Gành Dầu, Đặc khu Phú Quốc, Tỉnh An Giang, 92516, Việt Nam",
+"bounded": true,
+"off_km": 0.6
+},
+"ho_chi_minh|Chợ Lớn & chùa Bà Thiên Hậu": {
+"lat": 10.7518,
+"lon": 106.659,
+"q": "Chợ Lớn",
+"name": "Phường Chợ Lớn, Thành phố Hồ Chí Minh, 72723, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ho_chi_minh|Phố Tây Bùi Viện": {
+"lat": 9.605,
+"lon": 105.9782,
+"q": "Phố Tây Bùi Viện",
+"name": "Bùi Viện, Khu vực Mỹ Phương, Phường Phú Lợi, Thành phố Cần Thơ, 96113, Việt Nam",
+"bounded": false,
+"off_km": 151.0
+},
+"ho_chi_minh|Landmark 81 SkyView": null,
+"ho_chi_minh|Phố ẩm thực Vĩnh Khánh": null,
+"ho_chi_minh|Thảo Cầm Viên": {
+"lat": 10.7896,
+"lon": 106.7046,
+"q": "Thảo Cầm Viên",
+"name": "Thảo Cầm Viên, Đường Nguyễn Thị Minh Khai, Khu phố 1, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+"bounded": true,
+"off_km": 0.3
+},
+"ho_chi_minh|Bảo tàng Mỹ thuật TP.HCM": {
+"lat": 10.7692,
+"lon": 106.6997,
+"q": "Bảo tàng Mỹ thuật TP.HCM",
+"name": "Bảo tàng Mỹ thuật, Đường Nguyễn Thái Bình, Khu phố 16, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ho_chi_minh|Chùa Ngọc Hoàng": {
+"lat": 10.7915,
+"lon": 106.6977,
+"q": "Chùa Ngọc Hoàng",
+"name": "Chùa Ngọc Hoàng, 73, Đường Mai Thị Lựu, Khu phố 12, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam",
+"bounded": true,
+"off_km": 0.1
+},
+"ho_chi_minh|Rừng ngập mặn Cần Giờ": {
+"lat": 10.528,
+"lon": 106.8993,
+"q": "Rừng ngập mặn Cần Giờ",
+"name": "Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ, Thành phố Hồ Chí Minh, Việt Nam",
+"bounded": true,
+"off_km": 13.2
+}
+}

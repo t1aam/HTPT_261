@@ -1,0 +1,15 @@
+# travel-writer-v3: Qwen2.5-3B-Instruct + LoRA SFT/DPO (training/finetune_v3.py) - model VIẾT CÂU TRẢ LỜI trung thực.
+# Chuyển sang GGUF:  python tools/llama.cpp-src/llama.cpp-1.1.1/convert_hf_to_gguf.py training/out_v3/merged --outtype q8_0 --outfile models/travel-writer-v3-q8_0.gguf
+# Tạo:  ollama create travel-writer-v3 -f Modelfile.writer-v3
+# Dùng: config.ANSWER_MODEL = "travel-writer-v3" (NLU vẫn là travel-qwen-v2)
+FROM ./models/travel-writer-v3-q8_0.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+PARAMETER temperature 0.3
+PARAMETER num_ctx 4096

@@ -1,0 +1,35 @@
+{
+  "qwen-base": {
+    "json_valid": 20,
+    "intent": 12,
+    "dest": 15,
+    "slot_ok": 24,
+    "slot_total": 25,
+    "halluc": 17,
+    "rewrite_pass": 12,
+    "n": 20,
+    "seconds": 61.9
+  },
+  "qwen-base-q8": {
+    "json_valid": 20,
+    "intent": 11,
+    "dest": 14,
+    "slot_ok": 23,
+    "slot_total": 25,
+    "halluc": 12,
+    "rewrite_pass": 12,
+    "n": 20,
+    "seconds": 39.2
+  },
+  "travel-qwen-ft": {
+    "json_valid": 20,
+    "intent": 16,
+    "dest": 19,
+    "slot_ok": 25,
+    "slot_total": 25,
+    "halluc": 0,
+    "rewrite_pass": 20,
+    "n": 20,
+    "seconds": 41.9
+  }
+}

@@ -1,0 +1,647 @@
+@sam_son|Sầm Sơn - Thanh Hóa|thanh_hoa|Bắc Trung Bộ|1,2,3|1,0.95,0.95|luxury
+n: Sầm Sơn; Thanh Hóa; Hải Tiến!; Lam Kinh
+b: 4,5,6,7,8
+r: 9,10
+c: 5,6,7
+t: biển; lịch sử; gia đình; ẩm thực; tâm linh
+k: Mùa biển từ tháng 4 đến 8; tháng 9-10 hay mưa bão; đông lạnh, biển vắng.
+f: nem chua Thanh Hóa; bánh khoái tép; chả tôm; gỏi nhệch Nga Sơn; bún chả que; hải sản Sầm Sơn
+p: Hỏi giá hải sản và cân trước khi chọn món; tránh cuối tuần tháng 6-7 nếu ngại đông.
+v: Bãi biển đông vui nhất xứ Thanh, hải sản tươi và di sản Thành nhà Hồ, Lam Kinh.
+g: Từ Hà Nội theo cao tốc khoảng 2,5-3 giờ hoặc tàu tới ga Thanh Hóa rồi đi thêm 16km.
+e: 4=Khai trương du lịch biển Sầm Sơn (cuối tháng 4); 9=Lễ hội Lam Kinh (21-22/8 âm lịch)
+- Bãi biển Sầm Sơn|sam_son|Sầm Sơn|19.745,105.905|m|3|o|0|tắm biển,đông vui
+- Hòn Trống Mái & đền Độc Cước|sam_son|Núi Trường Lệ|19.731,105.903|a|1.5|o|20|truyền thuyết,toàn cảnh
+- Phố đi bộ và quảng trường biển Sầm Sơn|sam_son|Sầm Sơn|19.748,105.906|e|2|o|0|nhạc nước,hải sản
+- Thành nhà Hồ|vinh_loc|Vĩnh Lộc (cách TP ~45km)|20.078,105.605|f|5|o|40|di sản UNESCO,thành đá
+- Khu di tích Lam Kinh|tho_xuan|Thọ Xuân (cách TP ~50km)|19.927,105.408|f|5|o|30|lịch sử nhà Lê
+- Suối cá thần Cẩm Lương|cam_thuy|Cẩm Thủy|20.280,105.420|f|5|o|30|suối cá,trẻ em
+- Cầu Hàm Rồng & động Tiên Sơn|tp|TP. Thanh Hóa|19.838,105.788|a|1.5|o|30|lịch sử,hang động
+
+@pu_luong|Pù Luông|thanh_hoa|Bắc Trung Bộ|2,2,3|1.05,0.95,1.05|luxury
+n: Pù Luông; Bá Thước
+b: 5,6,9,10,11
+r: 7,8
+c: 5,9,10
+t: núi; ruộng bậc thang; bản làng; trekking; nghỉ dưỡng; cặp đôi; săn mây; thác
+k: Mát hơn đồng bằng; lúa chín cuối tháng 5 và cuối tháng 9; hè mưa rào, đông sương lạnh.
+f: vịt Cổ Lũng; măng đắng; cá suối nướng; gà đồi; xôi nếp nương; ốc đá
+p: Resort view ruộng bậc thang hết phòng sớm vào mùa lúa, đặt trước 2-4 tuần.
+v: Ruộng bậc thang, guồng nước và bể bơi nhìn ra thung lũng; yên bình và ít xô bồ.
+g: Từ Hà Nội khoảng 4 giờ xe limousine; trong khu đi xe máy hoặc xe ôm bản.
+e: 5=Lúa chín vụ xuân (cuối tháng 5 đến đầu tháng 6); 9=Lúa chín vụ mùa (cuối tháng 9 đến đầu tháng 10)
+- Bản Đôn & ruộng bậc thang|don|Bản Đôn|20.452,105.223|m|2|o|0|ruộng bậc thang,view thung lũng
+- Thác Hiêu|hieu|Bản Hiêu|20.470,105.275|a|2|o|0|tắm thác
+- Guồng nước suối Chàm (đi bè)|ban_cong|Ban Công|20.385,105.245|a|1.5|o|80|guồng nước,đi bè
+- Đỉnh Pù Luông (leo núi)|don|Đỉnh Pù Luông 1.700m|20.480,105.170|f|8|o|0|trekking,săn mây
+- Chợ phiên phố Đoàn|pho_doan|Lũng Niêm|20.440,105.290|m|1.5|o|0|chợ phiên thứ Năm và Chủ nhật
+- Hang Kho Mường|kho_muong|Kho Mường|20.500,105.220|a|2|i|0|hang động,trekking nhẹ
+- Lửa trại và ẩm thực Thái tại bản|don|Bản Đôn|20.452,105.222|e|2|o|0|văn hóa Thái
+
+@vinh_cua_lo|Vinh - Cửa Lò|nghe_an|Bắc Trung Bộ|2,2,3|0.9,0.9,0.95|luxury
+n: Cửa Lò; Nghệ An~; Vinh!; thành phố Vinh; Nam Đàn; Pù Mát; quê Bác
+b: 3,4,5,6,7,8
+r: 9,10
+c: 5,6,7
+t: biển; lịch sử; tâm linh; ẩm thực; gia đình; rừng
+k: Mùa hè có gió Lào khô nóng; mưa bão tập trung tháng 9-10; mùa biển tháng 5-8.
+f: cháo lươn; súp lươn; nhút Thanh Chương; mực nhảy Cửa Lò; bánh mướt; cam Vinh
+p: Nắng gió Lào tháng 6-7 rất gắt, đi tham quan sớm hoặc chiều muộn.
+v: Quê Bác mộc mạc, biển Cửa Lò thoai thoải và món lươn trứ danh.
+g: Từ Hà Nội theo cao tốc khoảng 4 giờ, có tàu đêm; Vinh đi Cửa Lò khoảng 16km.
+e: 4=Lễ hội du lịch biển Cửa Lò (cuối tháng 4); 5=Lễ hội Làng Sen (19/5)
+- Khu di tích Kim Liên (Làng Sen, Hoàng Trù)|nam_dan|Nam Đàn (cách Vinh ~15km)|18.678,105.558|m|2.5|o|0|lịch sử,quê Bác
+- Bãi biển Cửa Lò|cua_lo|Cửa Lò|18.815,105.715|a|3|o|0|tắm biển,hải sản
+- Núi Quyết & đền thờ vua Quang Trung|vinh|TP. Vinh|18.662,105.703|a|1.5|o|0|toàn cảnh,sông Lam
+- Đảo chè Thanh Chương|thanh_chuong|Thanh Chương (cách Vinh ~50km)|18.800,105.210|f|5|o|80|đồi chè,đi thuyền
+- Vườn quốc gia Pù Mát & thác Kèm|con_cuong|Con Cuông (cách Vinh ~130km)|18.970,104.800|f|8|o|40|rừng,thác
+- Chợ đêm và quảng trường Hồ Chí Minh Vinh|vinh|TP. Vinh|18.672,105.690|e|1.5|o|0|ăn đêm,cháo lươn
+
+@ha_tinh|Hà Tĩnh|ha_tinh|Bắc Trung Bộ|1,2,3|0.8,0.85,1|comfort
+n: Hà Tĩnh; Thiên Cầm; Ngã ba Đồng Lộc; Đồng Lộc; Hương Sơn
+b: 2,3,4,5,6,7
+r: 9,10,11
+c: 2,6,7
+t: tâm linh; biển; lịch sử; hồ; văn hóa
+k: Hè gió Lào nóng khô; mưa lớn tháng 9-11; xuân mát và nhiều lễ hội.
+f: cu đơ; bún bò Đò Trai; ram bánh mướt; mực nhảy Vũng Áng; bưởi Phúc Trạch; hến sông La
+p: Tránh tháng 10 vì hay mưa lũ; chùa Hương Tích mùa hội nên đi cáp treo.
+v: Đất Nguyễn Du với chùa trên non Hồng, biển Thiên Cầm yên ả và ngã ba Đồng Lộc.
+g: Cách Vinh khoảng 50km theo QL1A; các điểm rải rác, nên thuê ô tô hoặc xe máy.
+e: 2=Lễ hội chùa Hương Tích (từ 18 tháng Giêng âm lịch)
+- Chùa Hương Tích & cáp treo|hong_linh|Can Lộc, núi Hồng Lĩnh|18.515,105.740|m|3|o|170|chùa trên núi,cáp treo
+- Khu lưu niệm Nguyễn Du|nghi_xuan|Nghi Xuân|18.663,105.760|a|1.5|i|20|văn học,lịch sử
+- Ngã ba Đồng Lộc|can_loc|Can Lộc|18.378,105.690|a|1.5|o|0|lịch sử
+- Bãi biển Thiên Cầm|cam_xuyen|Cẩm Xuyên|18.275,106.100|m|2.5|o|0|biển yên,hải sản
+- Hồ Kẻ Gỗ|cam_xuyen|Cẩm Xuyên|18.210,105.920|a|2|o|30|đi thuyền,rừng
+- Quảng trường và phố ẩm thực Hà Tĩnh|tp|TP. Hà Tĩnh|18.343,105.906|e|1.5|o|0|ăn tối
+
+@phong_nha|Phong Nha - Đồng Hới|quang_tri|Bắc Trung Bộ|2,3,4|0.9,0.95,1.1|luxury
+n: Phong Nha; Quảng Bình; Đồng Hới; Kẻ Bàng; Sơn Đoòng; Nhật Lệ; động Thiên Đường
+b: 3,4,5,6,7,8
+r: 9,10,11
+c: 6,7
+t: hang động; rừng; biển; trekking; mạo hiểm; gia đình; lịch sử
+k: Mùa khô tháng 3-8, hè nóng; tháng 9-11 mưa lũ, nhiều hang đóng cửa.
+f: cháo canh; bánh bột lọc lá chuối; khoai deo; lẩu cá khoai; gà đồi nướng; bánh xèo Quảng Hòa
+p: Tháng 10-11 nước sông dâng, gọi hỏi tình trạng mở cửa động Phong Nha trước khi đi.
+v: Vương quốc hang động thế giới, tắm sông Chày nước xanh và biển Nhật Lệ.
+g: Bay hoặc đi tàu tới Đồng Hới, rồi xe buýt hay taxi lên Phong Nha khoảng 45km; thuê xe máy ở thị trấn.
+e: 6=Mùa cao điểm tour hang động, biển đẹp; 9=Mùa mưa lũ bắt đầu
+- Động Phong Nha (đi thuyền sông Son)|phong_nha|Thị trấn Phong Nha|17.583,106.283|m|2.5|i|205|đi thuyền,thạch nhũ
+- Động Thiên Đường|thien_duong|Trong vườn quốc gia|17.520,106.223|m|2.5|i|250|thạch nhũ,hoành tráng
+- Sông Chày - Hang Tối (zipline, tắm bùn)|thien_duong|Trong vườn quốc gia|17.570,106.230|a|3|o|350|zipline,tắm sông,mạo hiểm
+- Suối nước Moọc|thien_duong|Trong vườn quốc gia|17.545,106.240|a|2|o|100|tắm suối,kayak
+- Bãi biển Nhật Lệ & cồn cát Quang Phú|dong_hoi|Đồng Hới (cách Phong Nha ~45km)|17.500,106.630|a|2.5|o|0|biển,trượt cát
+- Phố Tây Phong Nha buổi tối|phong_nha|Thị trấn Phong Nha|17.610,106.308|e|2|o|0|quán bar nhỏ,ăn uống
+- Tour hệ thống hang Tú Làn|tan_hoa|Tân Hóa (cách Phong Nha ~70km)|17.780,105.980|f|8|o|1800|thám hiểm,bơi hang
+
+@quang_tri|Quảng Trị - Đông Hà|quang_tri|Bắc Trung Bộ|1,2,3|0.8,0.85,1.05|comfort
+n: Quảng Trị; Đông Hà; Vịnh Mốc; Vĩnh Linh; Khe Sanh; Lao Bảo; Cửa Tùng; Cồn Cỏ
+b: 2,3,4,5,6,7
+r: 9,10,11
+c: 4,7
+t: lịch sử; biển; tâm linh; đảo; rừng
+k: Hè gió Lào nóng khô tháng 5-8; mưa bão tháng 9-11; xuân dễ chịu nhất.
+f: cháo bột cá lóc (cháo vạt giường); bún hến Mai Xá; thịt trâu lá trơng; bánh ướt Phương Lang; hải sản Cửa Việt
+p: Tháng 7 có nhiều đoàn tri ân, nên đặt phòng và xe sớm.
+v: Miền ký ức vĩ tuyến 17, trang nghiêm và xúc động, có biển Cửa Tùng hoang sơ.
+g: Tàu hoặc xe tới Đông Hà; thuê ô tô theo tour DMZ vì các điểm cách nhau 20-70km.
+e: 4=Lễ hội Thống nhất non sông (30/4 ở cầu Hiền Lương); 7=Tháng tri ân, thả hoa đăng sông Thạch Hãn (27/7)
+- Thành cổ Quảng Trị|thanh_co|Thị xã Quảng Trị|16.752,107.189|m|1.5|o|0|lịch sử,tưởng niệm
+- Cầu Hiền Lương - sông Bến Hải|vinh_linh|Vĩnh Linh|17.004,107.051|m|1|o|50|vĩ tuyến 17
+- Địa đạo Vịnh Mốc|vinh_linh|Vĩnh Linh|17.074,107.110|a|1.5|i|50|địa đạo,lịch sử
+- Biển Cửa Tùng|vinh_linh|Vĩnh Linh|17.020,107.110|a|2|o|0|tắm biển
+- Nghĩa trang liệt sĩ Trường Sơn|gio_linh|Gio Linh|17.090,106.930|m|1.5|o|0|tưởng niệm
+- Sân bay Tà Cơn - Khe Sanh|khe_sanh|Hướng Hóa (cách Đông Hà ~65km)|16.655,106.730|f|5|o|50|lịch sử,cà phê Khe Sanh
+- Thánh địa La Vang|thanh_co|Hải Lăng|16.708,107.195|a|1|o|0|hành hương
+- Phố đêm Đông Hà ven sông Hiếu|dong_ha|Đông Hà|16.822,107.098|e|1.5|o|0|ăn tối
+
+@ly_son|Đảo Lý Sơn - Quảng Ngãi|quang_ngai|Nam Trung Bộ|2,3,3|0.9,1.05,1|comfort
+n: Lý Sơn; Quảng Ngãi; Sa Huỳnh; Sa Kỳ
+b: 3,4,5,6,7,8
+r: 10,11,12
+c: 6,7
+t: biển; đảo; văn hóa; lịch sử; cặp đôi; phượt
+k: Biển êm tháng 3-8; từ tháng 9 sóng lớn, tàu hay dừng; mưa nhiều tháng 10-12.
+f: gỏi tỏi; gỏi rong biển; ốc tượng; cua huỳnh đế; don Quảng Ngãi; cá bống sông Trà
+p: Đặt vé tàu sớm cuối tuần hè; có ngày sóng lớn tàu không chạy, nên để dư thời gian.
+v: Vương quốc tỏi trên đảo núi lửa, nước trong và vách đá nham thạch.
+g: Bay tới Chu Lai hoặc tàu tới Quảng Ngãi, ra cảng Sa Kỳ rồi tàu cao tốc 35-45 phút; trên đảo thuê xe máy.
+e: 4=Lễ khao lề thế lính Hoàng Sa (16-18/3 âm lịch); 12=Mùa trồng tỏi, đồng tỏi xanh
+x: 15.213,108.922|178,250|tàu cao tốc cảng Sa Kỳ
+- Đỉnh Thới Lới & cột cờ|dao_lon|Đảo Lớn|15.385,109.145|m|1.5|o|0|miệng núi lửa,toàn cảnh
+- Cổng Tò Vò|dao_lon|Đảo Lớn|15.390,109.090|a|1|o|0|hoàng hôn,nham thạch
+- Hang Câu|dao_lon|Đảo Lớn|15.393,109.137|a|1.5|o|0|vách đá,lặn ngắm san hô
+- Chùa Hang|dao_lon|Đảo Lớn|15.394,109.130|m|1|i|0|chùa trong hang
+- Đảo Bé (An Bình)|dao_be|Đảo Bé|15.430,109.083|f|5|o|100|lặn san hô,hoang sơ
+- Bảo tàng Hải đội Hoàng Sa kiêm quản Bắc Hải|dao_lon|Đảo Lớn|15.377,109.112|a|1|i|0|lịch sử
+- Hải sản bến cảng Lý Sơn buổi tối|dao_lon|Đảo Lớn|15.378,109.100|e|2|o|0|hải sản
+
+@mang_den|Măng Đen - Kon Tum|quang_ngai|Tây Nguyên|2,3,4|0.95,0.95,1.15|comfort
+n: Măng Đen; Kon Tum; Kontum; Kon Plông; Ngọc Linh
+b: 12,1,2,3,4
+r: 7,8,9,10
+c: 12,1
+t: núi; rừng; thác; hồ; khí hậu mát; nghỉ dưỡng; cặp đôi; văn hóa; săn mây; hoa; bản làng
+k: Khoảng 1.200m, mát lạnh quanh năm; khô tháng 12-4; mưa nhiều tháng 7-10.
+f: gà nướng cơm lam; gỏi lá Kon Tum; cá tầm; heo quay sóc Măng Đen; rượu ghè; măng le
+p: Đêm lạnh cả mùa hè nên mang áo ấm; ít taxi, nên thuê xe máy hoặc ô tô tự lái.
+v: Được ví như Đà Lạt thứ hai: rừng thông, hồ, thác và nhà rông, vắng và trong lành.
+g: Bay tới Pleiku rồi đi xe khoảng 100km, hoặc từ Quảng Ngãi lên 130km; trong vùng đi xe máy.
+e: 1=Mai anh đào Măng Đen nở (tháng 12-1); 12=Tuần văn hóa du lịch Măng Đen (tùy năm)
+- Thác Pa Sỹ|mang_den|Măng Đen|14.640,108.260|m|1.5|o|40|thác,nhà rông
+- Hồ Đắk Ke & tượng gỗ|mang_den|Măng Đen|14.607,108.285|a|1.5|o|0|hồ,rừng thông
+- Tượng Đức Mẹ Măng Đen|mang_den|Măng Đen|14.598,108.275|a|1|o|0|hành hương,yên tĩnh
+- Chùa Khánh Lâm|mang_den|Măng Đen|14.610,108.300|m|1|o|0|chùa giữa rừng thông
+- Nhà thờ gỗ Kon Tum & Tòa Giám mục|kon_tum|TP. Kon Tum (cách ~55km)|14.346,108.012|m|1.5|o|0|kiến trúc gỗ
+- Làng Kon K'Tu & cầu treo Kon Klor|kon_tum|TP. Kon Tum|14.340,108.040|a|1.5|o|0|nhà rông,sông Đắk Bla
+- Chợ đêm Măng Đen|mang_den|Măng Đen|14.603,108.290|e|2|o|0|gà nướng,se lạnh
+
+@quy_nhon|Quy Nhơn|gia_lai|Nam Trung Bộ|2,3,4|1,0.95,1.05|luxury
+n: Quy Nhơn; Qui Nhơn; Bình Định; Kỳ Co; Eo Gió; Nhơn Lý
+b: 3,4,5,6,7,8
+r: 10,11,12
+c: 6,7
+t: biển; đảo; văn hóa; lịch sử; ẩm thực; gia đình; cặp đôi; nghỉ dưỡng
+k: Nắng đẹp tháng 3-9; mưa tập trung tháng 10-12; tháng 1-2 biển còn động.
+f: bún chả cá; bánh xèo tôm nhảy; bánh ít lá gai; nem chợ Huyện; bún sứa; tré Bình Định
+p: Đi Kỳ Co bằng cano buổi sáng biển êm hơn; hải sản Nhơn Hải nên hỏi giá trước.
+v: Phố biển hiền hòa, tháp Chăm và những vịnh nước xanh; ăn ngon mà giá mềm.
+g: Bay tới Phù Cát (cách 30km) hoặc tàu ga Diêu Trì; trong thành phố thuê xe máy.
+e: 1=Lễ hội Đống Đa - Tây Sơn (mùng 5 tháng Giêng âm lịch); 8=Liên hoan võ cổ truyền (tùy năm)
+- Kỳ Co - Eo Gió|nhon_ly|Nhơn Lý (cách trung tâm ~20km)|13.890,109.290|f|6|o|350|cano,lặn san hô,vách đá
+- Hòn Khô - Nhơn Hải|nhon_hai|Nhơn Hải|13.765,109.300|m|3|o|300|lặn san hô,làng chài
+- Tháp Đôi|tp|Trung tâm|13.786,109.211|a|1|o|20|tháp Chăm
+- Ghềnh Ráng - mộ Hàn Mặc Tử|tp|Phía Nam trung tâm|13.748,109.215|a|2|o|20|bãi đá,thơ
+- Bảo tàng Quang Trung|tay_son|Tây Sơn (cách ~45km)|13.930,108.915|f|5|i|50|võ Tây Sơn,lịch sử
+- Trung tâm Khám phá khoa học (ExploraScience)|ghenh_rang|Ghềnh Ráng|13.720,109.212|m|2|i|150|khoa học,trẻ em
+- Phố biển Xuân Diệu & chợ đêm Quy Nhơn|tp|Trung tâm|13.770,109.232|e|2|o|0|hải sản,dạo biển
+
+@pleiku|Pleiku - Gia Lai|gia_lai|Tây Nguyên|2,2,3|0.85,0.9,1.1|comfort
+n: Pleiku; Gia Lai; Plei Ku; Biển Hồ~; Chư Đăng Ya; Chư Đang Ya
+b: 11,12,1,2,3,4
+r: 6,7,8,9
+c: 11
+t: núi; hồ; hoa; văn hóa; thác; khí hậu mát; rừng; phượt
+k: Cao nguyên khoảng 800m; mùa khô tháng 11-4, sáng và tối se lạnh; mưa tháng 5-10.
+f: phở khô hai tô; bún mắm cua; bò một nắng muối kiến vàng; gà nướng cơm lam; cà phê
+p: Mùa dã quỳ Chư Đăng Ya kéo dài chỉ vài tuần tháng 11, đi sáng sớm để ít người.
+v: Phố núi mù sương, Biển Hồ xanh ngắt, núi lửa Chư Đăng Ya và văn hóa cồng chiêng.
+g: Có sân bay Pleiku; từ Quy Nhơn lên khoảng 160km; tại chỗ nên thuê xe máy hoặc ô tô.
+e: 11=Lễ hội hoa dã quỳ núi lửa Chư Đăng Ya, mùa lúa và cỏ hồng; 3=Mùa hoa cà phê trắng
+- Biển Hồ (hồ T'Nưng)|bac_tp|Phía Bắc (cách trung tâm ~7km)|14.050,108.005|m|1.5|o|10|hồ núi lửa,hàng thông
+- Biển Hồ chè & hàng thông trăm tuổi|bac_tp|Chư Păh|14.110,107.990|m|1.5|o|0|đồi chè,hàng thông
+- Núi lửa Chư Đăng Ya|chu_pah|Chư Păh (cách trung tâm ~20km)|14.130,108.045|a|2|o|0|núi lửa,dã quỳ
+- Chùa Minh Thành|tp|Trung tâm|13.972,107.995|a|1|o|0|kiến trúc,yên tĩnh
+- Nhà tù Pleiku & quảng trường Đại Đoàn Kết|tp|Trung tâm|13.980,108.005|a|1.5|o|0|lịch sử
+- Thác Phú Cường|chu_se|Chư Sê (cách ~45km)|13.700,108.080|f|5|o|0|thác,nham thạch
+- Cà phê và phố đêm Pleiku|tp|Trung tâm|13.983,108.000|e|2|o|0|cà phê,se lạnh
+
+@tuy_hoa|Phú Yên - Tuy Hòa|dak_lak|Nam Trung Bộ|2,3,3|0.9,0.9,1.05|luxury
+n: Phú Yên; Tuy Hòa; Gành Đá Đĩa; Ghềnh Đá Đĩa; Bãi Xép; Sông Cầu!; Đầm Ô Loan
+b: 3,4,5,6,7,8
+r: 10,11,12
+c: 6,7
+t: biển; cặp đôi; phượt; ẩm thực; gia đình; văn hóa
+k: Nắng nhiều, biển êm tháng 3-8; mưa và gió mạnh tháng 10-12.
+f: mắt cá ngừ đại dương; sò huyết Ô Loan; bánh hỏi lòng heo; bò một nắng; bún cá ngừ; cơm gà Tuy Hòa
+p: Ngắm bình minh Mũi Điện phải đi từ 4 giờ sáng, mang đèn pin và nước.
+v: Xứ hoa vàng trên cỏ xanh: gành đá lạ, bãi vắng và làng chài mộc mạc.
+g: Bay hoặc tàu tới Tuy Hòa; thuê xe máy chạy ven biển, hướng Bắc và hướng Nam tách riêng mỗi ngày.
+e: 4=Mùa biển đẹp bắt đầu; 6=Cao điểm hè
+- Gành Đá Đĩa|bac|Tuy An (hướng Bắc, ~35km)|13.353,109.293|m|1.5|o|20|đá bazan,kỳ lạ
+- Nhà thờ Mằng Lăng|bac|Tuy An (hướng Bắc)|13.360,109.200|a|1|o|0|kiến trúc Gothic
+- Bãi Xép & Gành Ông|bac|An Chấn (cách ~15km)|13.200,109.300|a|2|o|20|phim trường,biển
+- Hải đăng Mũi Điện (Đại Lãnh) & Bãi Môn|nam|Hướng Nam (cách ~35km)|12.893,109.455|m|3|o|30|bình minh,cực Đông
+- Vũng Rô|nam|Hướng Nam|12.865,109.410|a|1.5|o|0|vịnh,tôm hùm
+- Tháp Nhạn|tp|TP. Tuy Hòa|13.089,109.302|a|1|o|0|tháp Chăm,toàn cảnh
+- Tháp Nghinh Phong & biển đêm Tuy Hòa|tp|TP. Tuy Hòa|13.094,109.323|e|1.5|o|0|dạo biển,ăn đêm
+
+@buon_ma_thuot|Buôn Ma Thuột|dak_lak|Tây Nguyên|2,2,4|0.9,0.9,1.1|luxury
+n: Buôn Ma Thuột; Buôn Mê Thuột; Ban Mê Thuột; Ban Mê; Đắk Lắk; Đắc Lắc; Daklak; Buôn Đôn; Bản Đôn~; Hồ Lắk
+b: 11,12,1,2,3,4
+r: 6,7,8,9
+c: 3
+t: thác; văn hóa; hồ; rừng; ẩm thực; gia đình; phượt
+k: Khô nắng tháng 11-4; mưa tháng 5-10, thác nhiều nước nhất tháng 8-11.
+f: bún đỏ; gà nướng Bản Đôn; bò nhúng me; cà đắng; bánh ướt chồng đĩa; cà phê
+p: Nên chọn tour voi thân thiện (ngắm voi), không cưỡi voi.
+v: Thủ phủ cà phê đại ngàn: thác hùng vĩ, buôn làng Ê Đê và tiếng cồng chiêng.
+g: Có sân bay; trong thành phố đi taxi hoặc xe máy, các thác cách 25-30km, hồ Lắk 55km.
+e: 3=Lễ hội Cà phê Buôn Ma Thuột (2 năm một lần, năm lẻ), hoa cà phê; 11=Dã quỳ nở, cuối mùa thác
+- Bảo tàng Thế giới Cà phê|tp|Trung tâm|12.697,108.045|m|2|i|150|kiến trúc,cà phê
+- Thác Dray Nur & Dray Sáp|thac|Krông Ana (cách ~25km)|12.537,107.887|f|5|o|50|thác hùng vĩ
+- Buôn Đôn & cầu treo sông Sêrêpốk|buon_don|Buôn Đôn (cách ~45km)|12.895,107.790|f|6|o|60|voi,nhà sàn cổ
+- Hồ Lắk & buôn Jun|ho_lak|Lắk (cách ~55km)|12.415,108.180|f|6|o|50|thuyền độc mộc,buôn làng
+- Buôn Ako Dhong|tp|Trung tâm|12.700,108.040|a|1.5|o|0|nhà dài Ê Đê,cà phê
+- Bảo tàng Đắk Lắk|tp|Trung tâm|12.673,108.047|a|1.5|i|30|văn hóa Tây Nguyên
+- Ngã sáu Ban Mê & chợ đêm|tp|Trung tâm|12.680,108.044|e|1.5|o|0|ăn đêm
+
+@ninh_chu|Ninh Chữ - Vĩnh Hy|khanh_hoa|Nam Trung Bộ|2,3,3|0.95,0.9,1.05|luxury
+n: Ninh Thuận; Phan Rang; Ninh Chữ; Vĩnh Hy; Hang Rái; Núi Chúa
+b: 1,2,3,4,5,6,7,8
+r: 10,11
+c: 6,7
+t: biển; phượt; văn hóa; cặp đôi; ẩm thực; gia đình
+k: Nơi khô nắng nhất nước, mưa rất ít; gió mạnh tháng 11-2 hợp lướt ván diều.
+f: bánh căn; cơm gà Phan Rang; cừu nướng; dông nướng; nho và táo; bún sứa
+p: Nắng gắt và ít bóng cây, mang đủ nước; đi đồi cát trước 8 giờ hoặc sau 16 giờ.
+v: Nắng gió Phan Rang: cung đường biển đẹp, đồi cát, vườn nho và tháp Chăm.
+g: Tàu tới ga Tháp Chàm hoặc bay Cam Ranh rồi đi 60km; thuê xe máy chạy ven biển DT702.
+e: 10=Lễ hội Katê của người Chăm (tháng 7 lịch Chăm, thường tháng 9-10); 6=Mùa nho chín, biển êm
+- Vịnh Vĩnh Hy (tàu đáy kính)|nui_chua|Vĩnh Hy (cách Phan Rang ~40km)|11.722,109.197|m|3|o|150|vịnh,san hô
+- Hang Rái|nui_chua|Núi Chúa|11.679,109.180|m|1.5|o|60|bình minh,san hô cổ
+- Vườn nho Thái An|nui_chua|Vĩnh Hải|11.690,109.160|a|1|o|20|vườn nho,mua quà
+- Bãi biển Ninh Chữ|ninh_chu|Ninh Chữ|11.585,109.035|a|2.5|o|0|tắm biển,gia đình
+- Tháp Po Klong Garai|phan_rang|Phan Rang - Tháp Chàm|11.601,108.948|m|1.5|o|30|tháp Chăm
+- Đồi cát Nam Cương & làng gốm Bàu Trúc|nam|Ninh Phước|11.500,108.990|a|2.5|o|0|đồi cát,làng gốm
+- Chợ đêm và quảng trường 16/4|phan_rang|Phan Rang|11.568,108.995|e|1.5|o|0|bánh căn,ăn đêm
+
+@mui_ne|Mũi Né - Phan Thiết|lam_dong|Nam Trung Bộ|2,3,4|1.1,1.05,1|luxury
+n: Mũi Né; Phan Thiết; Bình Thuận; Kê Gà; Bàu Trắng; Cổ Thạch
+b: 11,12,1,2,3,4,5
+r: 8,9,10
+c: 12,1,2,6,7
+t: biển; nghỉ dưỡng; gia đình; cặp đôi; phượt
+k: Nắng gần như quanh năm; gió mạnh tháng 11-3 hợp lướt ván; mưa rào tháng 8-10.
+f: lẩu thả; bánh căn; răng mực nướng; gỏi cá mai; bánh hỏi lòng heo; dông nướng
+p: Thỏa thuận giá xe jeep và thời lượng trước; đi đồi cát lúc bình minh để đỡ nắng.
+v: Đồi cát, biển xanh và resort ven biển; chuyến nghỉ dưỡng gần TP.HCM.
+g: Cao tốc từ TP.HCM khoảng 2,5-3 giờ; tàu tới ga Phan Thiết; đi lại bằng taxi, xe máy, jeep.
+e: 10=Lễ hội Nghinh Ông, Katê tháp Po Sah Inư; 12=Cao điểm khách và mùa lướt ván diều
+- Đồi cát bay Mũi Né|mui_ne|Mũi Né|10.948,108.297|a|1.5|o|0|trượt cát,hoàng hôn
+- Bàu Trắng (đồi cát trắng)|bac_binh|Bắc Bình (cách ~30km)|11.067,108.425|m|3|o|150|bình minh,xe địa hình
+- Suối Tiên Mũi Né|mui_ne|Hàm Tiến|10.947,108.254|a|1|o|15|đất đỏ,lội suối
+- Làng chài Mũi Né|mui_ne|Mũi Né|10.935,108.287|m|1|o|0|thuyền thúng,hải sản
+- Tháp Chăm Po Sah Inư|phan_thiet|Phan Thiết|10.937,108.146|a|1|o|20|tháp Chăm
+- Hải đăng Kê Gà|ke_ga|Hàm Thuận Nam (cách ~40km)|10.697,107.993|f|5|o|80|hải đăng,đá hoa cương
+- Phố Tây Hàm Tiến & bờ kè hải sản|mui_ne|Hàm Tiến|10.950,108.230|e|2|o|0|hải sản,bar biển
+
+@phu_quy|Đảo Phú Quý|lam_dong|Nam Trung Bộ|2,3,3|0.85,1.05,0.95|mid
+n: Phú Quý~; đảo Phú Quý
+b: 12,1,2,3,4,5,6
+r: 8,9,10
+c: 4,5,6
+t: biển; đảo; phượt; cắm trại; cặp đôi
+k: Biển êm nhất tháng 12-6; tháng 7-11 gió Tây Nam và mưa, tàu dễ hoãn.
+f: cua mặt trăng; bò nóng Phú Quý; ốc nhảy; cá mú đỏ; gỏi ốc giác; bánh canh chả cá
+p: Vé tàu phụ thuộc sóng gió, nên để dư một ngày trước chuyến bay hoặc ngày đi làm.
+v: Đảo nhỏ giữa khơi, đường ven biển chill, vực nước trong và hải sản rẻ.
+g: Tàu cao tốc từ Phan Thiết 2,5-3 giờ; trên đảo thuê xe máy chạy vòng quanh khoảng 25km.
+e: 4=Mùa biển lặng trong nhất
+x: 10.918,108.103|250,380|tàu cao tốc cảng Phan Thiết
+- Gành Hang & vực Gành Hang|nam_dao|Phía Nam đảo|10.510,108.955|m|2|o|0|vực nước trong,nhảy đá
+- Hòn Tranh (cano, lặn san hô)|hon_tranh|Hòn Tranh|10.495,108.962|f|5|o|250|lặn san hô,hoang sơ
+- Cột cờ chủ quyền & dốc Phượt|dong_dao|Phía Đông đảo|10.520,108.965|a|1|o|0|đường biển,hoàng hôn
+- Hải đăng núi Cấm|bac_dao|Phía Bắc đảo|10.545,108.935|a|1.5|o|0|toàn cảnh
+- Chùa Linh Sơn - núi Cao Cát|bac_dao|Phía Bắc đảo|10.542,108.950|m|1.5|o|0|vách đá,bình minh
+- Làng bè Lạch Dù & hải sản tối|tay_dao|Phía Tây đảo|10.515,108.930|e|2|o|0|hải sản bè
+
+@ta_dung|Tà Đùng - Gia Nghĩa|lam_dong|Tây Nguyên|1,2,2|0.85,0.9,1.15|comfort
+n: Tà Đùng; Đắk Nông; Đắc Nông; Gia Nghĩa; Bảo Lộc
+b: 11,12,1,2,3,4
+r: 6,7,8,9,10
+c: 12
+t: hồ; núi; thác; săn mây; phượt; cặp đôi; khí hậu mát; rừng
+k: Cao nguyên mát; khô tháng 11-4; mưa nhiều tháng 6-10, hồ đầy nước nhất cuối mùa mưa.
+f: cá lăng sông Sêrêpốk; canh thụt; cơm lam gà nướng; bơ Đắk Mil; măng le; cà phê
+p: Hồ đẹp nhất từ tháng 9 đến 12 khi nước đầy; đường đèo nhiều khúc cua, tránh đi đêm.
+v: Vịnh Hạ Long trên cao nguyên với hàng chục đảo nhỏ, rẫy cà phê và thác trong công viên địa chất.
+g: Từ TP.HCM khoảng 6 giờ, từ Đà Lạt khoảng 5 giờ; đi ô tô hoặc xe máy phân khối đủ khỏe.
+e: 11=Dã quỳ nở, hồ đầy nước
+- Hồ Tà Đùng (ngắm toàn cảnh)|ta_dung|Đắk Glong|11.840,107.990|m|2|o|50|toàn cảnh,săn mây
+- Đi thuyền các đảo hồ Tà Đùng|ta_dung|Đắk Glong|11.845,107.985|a|2.5|o|150|đi thuyền
+- Thác Liêng Nung|gia_nghia|Gia Nghĩa|11.940,107.690|a|1.5|o|0|thác,đá bazan
+- Hang động núi lửa Krông Nô|krong_no|Krông Nô (cách Gia Nghĩa ~90km)|12.510,107.900|f|7|o|0|hang núi lửa,thám hiểm
+- Thác Đambri Bảo Lộc|bao_loc|Bảo Lộc|11.640,107.740|f|5|o|200|thác,đồi chè
+- Trung tâm Gia Nghĩa buổi tối|gia_nghia|Gia Nghĩa|12.000,107.690|e|1.5|o|0|cà phê,ăn tối
+
+@vung_tau|Vũng Tàu|ho_chi_minh|Đông Nam Bộ|1,2,3|1.15,1.1,0.95|luxury
+n: Vũng Tàu; Bà Rịa; Long Hải
+b: 11,12,1,2,3,4,5
+r: 6,7,8,9
+c: 4,5,6,7
+t: biển; ẩm thực; gia đình; tâm linh; nghỉ dưỡng; cặp đôi
+k: Nắng ấm quanh năm; khô tháng 11-4; mưa rào ngắn tháng 5-10.
+f: bánh khọt; lẩu cá đuối; bánh bông lan trứng muối; hải sản; kem Alibaba
+p: Cuối tuần giá phòng tăng mạnh, đi từ thứ Hai đến thứ Năm rẻ hơn đáng kể.
+v: Biển gần TP.HCM nhất: tượng Chúa, hải đăng, hải sản; hợp đi 1-2 ngày.
+g: Từ TP.HCM đi xe limousine 2 giờ hoặc tàu cao tốc; trong thành phố đi xe máy hoặc xe đạp.
+e: 9=Lễ hội Nghinh Ông Thắng Tam (16/8 âm lịch)
+- Bãi Sau (Thùy Vân)|bai_sau|Bãi Sau|10.338,107.093|m|2.5|o|0|tắm biển
+- Tượng Chúa Kitô Vua & Mũi Nghinh Phong|nui_nho|Núi Nhỏ|10.326,107.085|a|2|o|0|leo bậc,toàn cảnh
+- Ngọn hải đăng Vũng Tàu|nui_nho|Núi Nhỏ|10.334,107.077|a|1|o|0|toàn cảnh
+- Bạch Dinh|bai_truoc|Bãi Trước|10.351,107.068|m|1|i|15|kiến trúc Pháp
+- Bãi Trước & phố ẩm thực đêm|bai_truoc|Bãi Trước|10.345,107.074|e|2|o|0|hoàng hôn,hải sản
+- Thích Ca Phật Đài|nui_lon|Núi Lớn|10.376,107.068|m|1|o|0|tâm linh
+
+@ho_tram|Hồ Tràm - Bình Châu|ho_chi_minh|Đông Nam Bộ|1,2,3|1.5,1.2,1.05|luxury
+n: Hồ Tràm; Bình Châu; Hồ Cốc; Xuyên Mộc; Lộc An
+b: 11,12,1,2,3,4
+r: 6,7,8,9
+c: 12,1,4
+t: biển; nghỉ dưỡng; gia đình; cặp đôi; cắm trại; rừng
+k: Khô nắng tháng 11-4; mưa rào chiều tháng 5-10.
+f: hải sản Lộc An; bánh canh cá lóc; trứng luộc suối khoáng; lẩu súng cá kèo; bánh khọt
+p: Resort giữa tuần giảm giá nhiều; ngoài resort ít hàng quán nên mang theo đồ ăn vặt.
+v: Bãi biển dài vắng, resort cao cấp và suối khoáng nóng, gần TP.HCM.
+g: Từ TP.HCM khoảng 2,5 giờ theo cao tốc Long Thành; nên đi ô tô riêng hoặc xe limousine.
+e: 12=Cao điểm nghỉ dưỡng cuối năm
+- Bãi biển Hồ Tràm|ho_tram|Hồ Tràm|10.475,107.395|a|3|o|0|bãi dài,vắng
+- Suối khoáng nóng Bình Châu|binh_chau|Bình Châu|10.600,107.555|m|3|o|250|tắm khoáng,luộc trứng
+- Hồ Cốc|binh_chau|Hồ Cốc|10.500,107.470|a|2|o|0|bãi đá,hoang sơ
+- Khu bảo tồn Bình Châu - Phước Bửu|binh_chau|Xuyên Mộc|10.530,107.490|m|2|o|40|rừng ven biển
+- Làng chài Lộc An & hải sản tối|ho_tram|Lộc An|10.455,107.340|e|2|o|0|hải sản,hoàng hôn
+
+@con_dao|Côn Đảo|ho_chi_minh|Đông Nam Bộ|3,3,4|1.5,1.3,1.05|luxury
+n: Côn Đảo~
+b: 3,4,5,6,7,8
+r: 9,10,11
+c: 4,6,7
+t: biển; đảo; lịch sử; tâm linh; nghỉ dưỡng; cặp đôi; trekking; rừng
+k: Biển êm tháng 3-8; gió chướng tháng 10-2 làm biển động phía Đông; mưa tháng 5-11.
+f: ốc vú nàng; cháo hàu; mứt hạt bàng; gỏi cá nhồng; cua mặt trăng
+p: Vé bay và phòng ít, đặt trước ít nhất một tháng; viếng nghĩa trang Hàng Dương mặc kín đáo.
+v: Đảo thiêng lịch sử, biển trong vắt và rừng nguyên sinh; trầm lắng và ít xô bồ.
+g: Bay từ TP.HCM khoảng 1 giờ, hoặc tàu cao tốc từ Vũng Tàu, Sóc Trăng; trên đảo thuê xe máy.
+e: 6=Mùa rùa biển đẻ trứng ở hòn Bảy Cạnh (tháng 5-10); 7=Lễ giỗ, tri ân tại nghĩa trang Hàng Dương (27/7)
+x: 10.350,107.070|750,950|tàu cao tốc Vũng Tàu
+- Trại Phú Hải & chuồng cọp|thi_tran|Trung tâm Côn Đảo|8.690,106.608|m|2|i|50|lịch sử
+- Nghĩa trang Hàng Dương (mộ cô Sáu)|thi_tran|Trung tâm Côn Đảo|8.697,106.612|e|1.5|o|0|tâm linh,về đêm
+- Bãi Đầm Trầu|co_ong|Cỏ Ống|8.727,106.620|a|2.5|o|0|biển đẹp,ngắm máy bay
+- Hòn Bảy Cạnh (lặn san hô, rùa biển)|hon_bay_canh|Hòn Bảy Cạnh|8.665,106.680|f|6|o|600|lặn san hô,rùa biển
+- Bãi Ông Đụng & rừng nguyên sinh|rung|Vườn quốc gia Côn Đảo|8.710,106.575|m|2.5|o|60|trekking,lặn
+- Mũi Cá Mập & đường Tôn Đức Thắng|thi_tran|Trung tâm Côn Đảo|8.670,106.600|a|1.5|o|0|hoàng hôn,ven biển
+
+@dong_nai|Đồng Nai - Nam Cát Tiên|dong_nai|Đông Nam Bộ|1,2,3|0.85,0.9,1.05|comfort
+n: Đồng Nai; Biên Hòa; Nam Cát Tiên; Cát Tiên; Bình Phước; Bù Gia Mập; Long Khánh; Núi Chứa Chan; Bửu Long
+b: 12,1,2,3,4,5
+r: 7,8,9,10
+c: 6
+t: rừng; trekking; hồ; thác; gia đình; cắm trại; tâm linh; văn hóa
+k: Khô tháng 12-4; mưa rào tháng 5-11; trong rừng ẩm và nhiều vắt mùa mưa.
+f: gỏi cá Biên Hòa; bưởi Tân Triều; lẩu lá khổ qua rừng; dơi xào lăn; hạt điều Bình Phước; chôm chôm Long Khánh
+p: Đặt tour xem thú đêm và phòng trong vườn quốc gia trước; mùa mưa mang tất chống vắt.
+v: Rừng nguyên sinh Nam Cát Tiên, hồ và núi cắm trại; đổi gió gần TP.HCM.
+g: Biên Hòa cách TP.HCM 30km; Nam Cát Tiên khoảng 3,5 giờ xe; trong rừng đi xe đạp hoặc xe tải mui trần.
+e: 6=Mùa trái cây Long Khánh; 2=Hội chùa Gia Lào, núi Chứa Chan
+- Vườn quốc gia Nam Cát Tiên (Bàu Sấu)|cat_tien|Tân Phú (cách Biên Hòa ~120km)|11.422,107.428|f|7|o|60|rừng,cá sấu,đạp xe
+- Xem thú đêm Nam Cát Tiên|cat_tien|Tân Phú|11.425,107.430|e|1.5|o|250|thú đêm
+- Đảo Tiên - trung tâm cứu hộ linh trưởng|cat_tien|Tân Phú|11.420,107.440|a|1.5|o|300|vượn,bảo tồn
+- Khu du lịch Bửu Long|bien_hoa|Biên Hòa|10.957,106.795|m|2|o|120|hồ,núi đá
+- Núi Chứa Chan - chùa Gia Lào|xuan_loc|Xuân Lộc|10.943,107.380|f|5|o|200|leo núi,cáp treo
+- Thác Mai & hồ nước nóng|dinh_quan|Định Quán|11.120,107.420|a|2.5|o|30|thác,cắm trại
+- Văn miếu Trấn Biên|bien_hoa|Biên Hòa|10.955,106.799|a|1|o|0|văn hóa
+
+@tay_ninh|Tây Ninh - Núi Bà Đen|tay_ninh|Đông Nam Bộ|1,1,2|0.85,0.85,0.95|luxury
+n: Tây Ninh; Núi Bà Đen; Bà Đen; Tòa Thánh; Dầu Tiếng; Long An!; Tân Lập!; Ma Thiên Lãnh
+b: 11,12,1,2,3,4
+r: 6,7,8,9,10
+c: 1,2
+t: núi; tâm linh; săn mây; hồ; gia đình; ẩm thực; rừng
+k: Nóng khô tháng 12-4; mưa rào tháng 5-10; đỉnh núi Bà mát hơn dưới chân khoảng 5 độ.
+f: bánh canh Trảng Bàng; bánh tráng phơi sương; bò tơ Củ Chi - Tây Ninh; muối ớt tôm; mãng cầu Bà Đen; lạp xưởng Long An
+p: Mùa hội xuân núi Bà rất đông, mua vé cáp treo online và đi ngày thường.
+v: Nóc nhà Nam Bộ săn mây, Tòa Thánh Cao Đài rực rỡ; gọn trong một ngày từ TP.HCM.
+g: Từ TP.HCM khoảng 2-2,5 giờ xe; xe buýt hoặc xe riêng, từ Tòa Thánh đến núi khoảng 11km.
+e: 1=Hội xuân núi Bà Đen (tháng Giêng âm lịch); 9=Đại lễ Hội Yến Diêu Trì Cung (15/8 âm lịch)
+- Núi Bà Đen (cáp treo, tượng Phật Bà Tây Bổ Đà Sơn)|nui_ba|Núi Bà Đen|11.382,106.172|m|4|o|400|săn mây,cáp treo
+- Tòa Thánh Cao Đài|toa_thanh|Hòa Thành|11.304,106.134|a|1.5|o|0|kiến trúc độc đáo,lễ trưa
+- Hồ Dầu Tiếng|dau_tieng|Dương Minh Châu|11.330,106.330|a|2|o|0|hoàng hôn,cắm trại
+- Thung lũng Ma Thiên Lãnh|nui_ba|Chân núi Bà Đen|11.395,106.155|a|1.5|o|0|hồ,núi
+- Làng nổi Tân Lập|long_an|Mộc Hóa, Long An (cách ~90km)|10.770,105.990|f|5|o|150|rừng tràm,đi thuyền
+- Chợ đêm Tây Ninh|toa_thanh|TP. Tây Ninh|11.310,106.100|e|1.5|o|0|ăn chay,ăn vặt
+
+@can_tho|Cần Thơ|can_tho|Miền Tây|1,2,3|0.95,0.9,0.95|luxury
+n: Cần Thơ; Cái Răng; Ninh Kiều; Phong Điền~; Hậu Giang; Vị Thanh
+b: 12,1,2,3,4,5
+r: 6,7,8,9,10
+c: 1,2,6
+t: sông nước; miệt vườn; ẩm thực; gia đình; văn hóa
+k: Nóng ấm quanh năm; khô tháng 12-4; mưa rào ngắn tháng 5-11; trái cây rộ tháng 5-8.
+f: lẩu mắm; bánh cống; vịt nấu chao; nem nướng Cái Răng; hủ tiếu pizza; bánh tét lá cẩm
+p: Chợ nổi Cái Răng đông nhất 5-7 giờ sáng, thỏa thuận giá thuyền từ tối hôm trước.
+v: Thủ phủ miền Tây: chợ nổi lúc bình minh, vườn trái cây và bến Ninh Kiều gạo trắng nước trong.
+g: Từ TP.HCM khoảng 3 giờ theo cao tốc; có sân bay; đi lại bằng taxi, xe máy và thuyền.
+e: 4=Lễ hội bánh dân gian Nam Bộ (giỗ Tổ, 10/3 âm lịch); 12=Đêm hoa đăng Ninh Kiều (tùy năm); 6=Mùa trái cây chín
+- Chợ nổi Cái Răng|cai_rang|Cái Răng|10.003,105.745|m|2.5|o|100|bình minh,đi thuyền
+- Nhà cổ Bình Thủy|binh_thuy|Bình Thủy|10.066,105.747|a|1|i|20|nhà cổ,phim trường
+- Làng du lịch Mỹ Khánh & vườn trái cây Phong Điền|phong_dien|Phong Điền|9.995,105.700|a|2.5|o|100|miệt vườn,trẻ em
+- Cồn Sơn (làng bè, bánh dân gian)|binh_thuy|Cồn Sơn|10.090,105.755|m|3|o|150|cá lóc bay,làm bánh
+- Thiền viện Trúc Lâm Phương Nam|phong_dien|Phong Điền|9.992,105.680|a|1|o|0|thanh tịnh
+- Bến Ninh Kiều & chợ đêm, du thuyền tối|ninh_kieu|Ninh Kiều|10.033,105.788|e|2|o|50|đờn ca tài tử,chợ đêm
+
+@soc_trang|Sóc Trăng|can_tho|Miền Tây|1,1,2|0.8,0.85,0.95|comfort
+n: Sóc Trăng; Chùa Dơi; chợ nổi Ngã Năm
+b: 12,1,2,3,4,11
+r: 6,7,8,9,10
+c: 11
+t: văn hóa; tâm linh; ẩm thực; sông nước; miệt vườn
+k: Nóng ấm; khô tháng 12-4; mưa tháng 5-11.
+f: bún nước lèo; bánh pía; bánh cống; lạp xưởng Vũng Thơm; bún gỏi dà
+p: Vào chùa Khmer ăn mặc lịch sự, bỏ giày dép ngoài chánh điện.
+v: Nơi ba dân tộc Kinh, Khmer, Hoa hòa quyện: chùa vàng rực và bún nước lèo đậm đà.
+g: Cách Cần Thơ khoảng 60km; các chùa nằm quanh trung tâm, đi taxi hoặc xe máy.
+e: 11=Lễ hội Oóc Om Bóc và đua ghe ngo (rằm tháng 10 âm lịch); 4=Tết Chôl Chnăm Thmây của người Khmer
+- Chùa Dơi (chùa Mahatup)|tp|TP. Sóc Trăng|9.578,105.980|a|1|o|0|chùa Khmer,đàn dơi
+- Chùa Đất Sét (Bửu Sơn Tự)|tp|TP. Sóc Trăng|9.607,105.972|m|1|i|0|tượng đất sét
+- Chùa Chén Kiểu (Sà Lôn)|my_xuyen|Mỹ Xuyên|9.540,105.910|a|1|o|0|mảnh sứ,kiến trúc
+- Chùa Som Rong (tượng Phật nằm)|tp|TP. Sóc Trăng|9.600,105.990|m|1|o|0|chụp ảnh,tượng lớn
+- Chợ nổi Ngã Năm|nga_nam|Ngã Năm (cách ~60km)|9.565,105.600|f|5|o|80|chợ nổi nguyên bản
+- Cồn Mỹ Phước|ke_sach|Kế Sách|9.790,106.060|f|5|o|100|vườn trái cây
+- Phố ẩm thực Sóc Trăng buổi tối|tp|TP. Sóc Trăng|9.603,105.974|e|1.5|o|0|bún nước lèo,ăn đêm
+
+@vinh_long|Vĩnh Long|vinh_long|Miền Tây|1,1,2|0.85,0.85,0.95|comfort
+n: Vĩnh Long; Cù lao An Bình; Mang Thít
+b: 12,1,2,3,4,5,6
+r: 7,8,9,10
+c: 6
+t: sông nước; miệt vườn; làng nghề; văn hóa; gia đình
+k: Nóng ẩm; khô tháng 12-4; trái cây chín rộ tháng 5-7; mưa tháng 5-11.
+f: cá tai tượng chiên xù; bưởi Năm Roi; khoai lang tím; bánh xèo hến; chôm chôm
+p: Ngủ một đêm homestay cù lao An Bình mới thấy hết không khí sông nước.
+v: Giữa sông Tiền và sông Hậu: cù lao xanh mát và vương quốc gạch gốm Mang Thít.
+g: Từ TP.HCM khoảng 2,5 giờ; qua cù lao bằng phà, trên cù lao đi xe đạp.
+e: 6=Mùa chôm chôm, nhãn trên cù lao
+- Cù lao An Bình (đạp xe, vườn trái cây)|an_binh|Cù lao An Bình|10.275,105.980|f|5|o|100|đạp xe,miệt vườn
+- Lò gạch gốm Mang Thít|mang_thit|Mang Thít|10.190,106.090|a|2|o|0|chụp ảnh,làng nghề
+- Văn Thánh Miếu Vĩnh Long|tp|TP. Vĩnh Long|10.243,105.990|m|1|o|0|cổ kính
+- Chùa Phật Ngọc Xá Lợi|tp|TP. Vĩnh Long|10.240,105.950|m|1|o|0|tượng Phật lớn
+- Nhà cổ Cai Cường|an_binh|Cù lao An Bình|10.280,105.960|a|1|i|20|nhà cổ,đờn ca
+- Chợ đêm và bờ kè sông Cổ Chiên|tp|TP. Vĩnh Long|10.255,105.973|e|1.5|o|0|hóng gió,ăn tối
+
+@ben_tre|Bến Tre|vinh_long|Miền Tây|1,2,2|0.9,0.85,0.95|luxury
+n: Bến Tre; Xứ dừa; Cồn Phụng; Chợ Lách
+b: 12,1,2,3,4,5,6
+r: 7,8,9,10
+c: 1,6
+t: sông nước; miệt vườn; gia đình; làng nghề; ẩm thực; đạp xe
+k: Nóng ẩm quanh năm; khô tháng 12-4; mưa rào tháng 5-11.
+f: kẹo dừa; bánh tráng Mỹ Lồng; chuối đập; cháo dừa; đuông dừa; gỏi củ hủ dừa
+p: Đi xuồng chèo nên chọn rạch nhỏ và giờ nước lớn; kẹo dừa mua tại lò ngon hơn.
+v: Xứ dừa xanh mát, chèo xuồng rạch nhỏ và nghe đờn ca tài tử.
+g: Từ TP.HCM khoảng 2 giờ qua cầu Rạch Miễu; tại chỗ đi xuồng, xe lôi và xe đạp.
+e: 1=Làng hoa Cái Mơn - Chợ Lách rực rỡ trước Tết; 11=Lễ hội Dừa (tùy năm)
+- Cồn Phụng - Cồn Quy (xuồng chèo, lò kẹo dừa)|con|Châu Thành|10.330,106.350|f|5|o|150|xuồng ba lá,kẹo dừa
+- Đạp xe Nhơn Thạnh & vườn dừa|tp|TP. Bến Tre|10.215,106.375|m|2|o|50|đạp xe,yên bình
+- Làng hoa và cây giống Cái Mơn|cho_lach|Chợ Lách (cách ~35km)|10.250,106.180|a|2|o|0|hoa Tết,cây cảnh
+- Sân chim Vàm Hồ|ba_tri|Ba Tri (cách ~50km)|10.040,106.620|f|5|o|20|chim,rừng ngập mặn
+- Bảo tàng Bến Tre|tp|TP. Bến Tre|10.232,106.375|a|1|i|0|lịch sử Đồng Khởi
+- Chợ đêm và bờ sông Bến Tre|tp|TP. Bến Tre|10.235,106.377|e|1.5|o|0|ăn vặt,hóng gió
+
+@tra_vinh|Trà Vinh|vinh_long|Miền Tây|1,1,2|0.8,0.85,0.95|comfort
+n: Trà Vinh; Ao Bà Om; Duyên Hải; Ba Động!
+b: 12,1,2,3,4,11
+r: 6,7,8,9,10
+c: 11
+t: văn hóa; tâm linh; biển; miệt vườn; ẩm thực
+k: Nóng ấm có gió biển; khô tháng 12-4; mưa tháng 5-11.
+f: bún nước lèo; bánh tét Trà Cuôn; dừa sáp Cầu Kè; cháo ám; chù ụ rang me
+p: Thành phố nhiều cây cổ thụ, dạo bằng xe đạp buổi sáng là thích nhất.
+v: Thành phố trong rừng cây, hơn trăm ngôi chùa Khmer và món dừa sáp lạ miệng.
+g: Từ TP.HCM khoảng 3 giờ qua Bến Tre; trung tâm nhỏ, đi xe máy hoặc xe đạp.
+e: 11=Lễ hội Ok Om Bok ở Ao Bà Om (rằm tháng 10 âm lịch); 8=Lễ Vu Lan Thắng Hội Cầu Kè (tháng 7 âm lịch)
+- Ao Bà Om & chùa Âng|tp|Gần TP. Trà Vinh|9.918,106.305|m|2|o|0|cây cổ thụ,chùa Khmer
+- Bảo tàng Văn hóa dân tộc Khmer|tp|Gần TP. Trà Vinh|9.917,106.307|m|1|i|0|văn hóa Khmer
+- Chùa Hang (Kompong Chrây)|chau_thanh|Châu Thành|9.880,106.340|a|1|o|0|khắc gỗ,chim cò
+- Chùa Vàm Rây|tra_cu|Trà Cú (cách ~50km)|9.620,106.230|f|5|o|0|chùa mạ vàng
+- Biển Ba Động & điện gió|duyen_hai|Duyên Hải (cách ~55km)|9.680,106.580|f|5|o|50|biển,điện gió
+- Cù lao Long Trị|tp|TP. Trà Vinh|9.955,106.370|a|1.5|o|0|vườn dừa,yên tĩnh
+- Phố đêm Trà Vinh|tp|TP. Trà Vinh|9.935,106.343|e|1.5|o|0|ăn vặt
+
+@sa_dec|Sa Đéc - Đồng Tháp|dong_thap|Miền Tây|1,2,2|0.85,0.85,1|comfort
+n: Sa Đéc; Đồng Tháp; Cao Lãnh; Tràm Chim; Lai Vung; Xẻo Quýt
+b: 12,1,2,3,4,9,10,11
+r: 6,7,8
+c: 12,1
+t: hoa; sông nước; rừng; miệt vườn; lịch sử; gia đình; văn hóa
+k: Nóng ẩm; khô tháng 12-4; mùa nước nổi tháng 9-11 rất riêng.
+f: hủ tiếu Sa Đéc; nem Lai Vung; cá lóc nướng lá sen; lẩu cá linh bông điên điển; quýt hồng Lai Vung
+p: Làng hoa đẹp nhất từ giữa tháng Chạp tới giáp Tết, đến sớm để tránh nắng.
+v: Làng hoa trăm năm, đồng sen Tháp Mười và mùa nước nổi xem chim ở Tràm Chim.
+g: Từ TP.HCM khoảng 3 giờ; Sa Đéc và Cao Lãnh cách nhau khoảng 25km, đi xe máy hoặc taxi.
+e: 12=Festival hoa Sa Đéc, hoa vào vụ Tết; 1=Cao điểm hoa Tết và quýt hồng; 10=Mùa nước nổi ở Tràm Chim
+- Làng hoa Sa Đéc|sa_dec|Sa Đéc|10.317,105.745|m|2.5|o|20|hoa Tết,chụp ảnh
+- Nhà cổ Huỳnh Thủy Lê|sa_dec|Sa Đéc|10.293,105.768|a|1|i|40|phim Người tình,nhà cổ
+- Chùa Kiến An Cung|sa_dec|Sa Đéc|10.291,105.767|a|0.5|o|0|chùa Hoa
+- Vườn quốc gia Tràm Chim|tram_chim|Tam Nông (cách Sa Đéc ~60km)|10.710,105.500|f|6|o|150|chim,đi xuồng,bông súng
+- Khu di tích Xẻo Quýt|cao_lanh|Cao Lãnh|10.420,105.800|a|2|o|30|rừng tràm,đi xuồng
+- Lăng cụ Phó bảng Nguyễn Sinh Sắc|cao_lanh|TP. Cao Lãnh|10.453,105.637|m|1|o|0|lịch sử
+- Phố đi bộ ven sông Sa Đéc|sa_dec|Sa Đéc|10.292,105.766|e|1.5|o|0|hủ tiếu,hóng mát
+
+@my_tho|Mỹ Tho - Tiền Giang|dong_thap|Miền Tây|1,1,2|0.9,0.9,0.95|luxury
+n: Mỹ Tho; Tiền Giang; Cái Bè~; Cồn Thới Sơn; Gò Công; Cai Lậy
+b: 12,1,2,3,4,5,6
+r: 7,8,9,10
+c: 1,6
+t: sông nước; miệt vườn; gia đình; văn hóa; ẩm thực; làng nghề
+k: Nóng ẩm; khô tháng 12-4; trái cây nhiều nhất tháng 5-8; mưa tháng 5-11.
+f: hủ tiếu Mỹ Tho; chả Gò Công; bún gỏi già; vú sữa Lò Rèn; ốc gạo Tân Phong; bánh giá chợ Giồng
+p: Mua tour cồn ở bến tàu chính thức, hỏi rõ đã gồm xuồng chèo và đờn ca chưa.
+v: Cửa ngõ miền Tây: cồn Thới Sơn, chùa Vĩnh Tràng; đi về trong ngày từ TP.HCM.
+g: Cách TP.HCM khoảng 70km, 1,5 giờ; tại chỗ đi tàu, xuồng và taxi.
+e: 6=Mùa trái cây Cái Bè; 1=Chợ hoa Tết bến sông
+- Cù lao Thới Sơn (xuồng chèo, đờn ca tài tử)|thoi_son|Sông Tiền|10.340,106.330|f|5|o|150|xuồng ba lá,miệt vườn
+- Chùa Vĩnh Tràng|tp|TP. Mỹ Tho|10.361,106.372|m|1|o|0|kiến trúc Á - Âu
+- Trại rắn Đồng Tâm|chau_thanh|Châu Thành|10.350,106.290|a|1.5|o|50|trại rắn,trẻ em
+- Làng cổ Đông Hòa Hiệp & Cái Bè|cai_be|Cái Bè (cách ~45km)|10.335,106.030|f|5|o|100|nhà cổ,sông nước
+- Biển Tân Thành - Gò Công|go_cong|Gò Công Đông (cách ~50km)|10.290,106.780|f|5|o|0|cầu biển,nghêu
+- Phố ẩm thực đêm và bờ sông Mỹ Tho|tp|TP. Mỹ Tho|10.352,106.362|e|1.5|o|0|hủ tiếu,hóng gió
+
+@ca_mau|Cà Mau - Đất Mũi|ca_mau|Miền Tây|2,2,3|0.85,0.9,1.05|comfort
+n: Cà Mau; Đất Mũi; Mũi Cà Mau; U Minh Hạ; Năm Căn; Đầm Thị Tường; Hòn Đá Bạc
+b: 12,1,2,3,4
+r: 6,7,8,9,10
+c: 2,4
+t: rừng; sông nước; biển; ẩm thực; phượt; trải nghiệm; miệt vườn
+k: Nắng ấm; khô tháng 12-4; mưa nhiều hàng đầu miền Tây tháng 5-11.
+f: cua Cà Mau; lẩu mắm U Minh; ba khía muối; cá thòi lòi nướng muối ớt; tôm khô Rạch Gốc; mật ong U Minh
+p: Từ thành phố ra Đất Mũi hơn 100km, nên khởi hành trước 7 giờ; mang thuốc chống muỗi.
+v: Điểm cực Nam Tổ quốc, rừng đước ngập mặn và cua Cà Mau chắc thịt.
+g: Có sân bay và cao tốc mới nối Cần Thơ; từ thành phố ra Đất Mũi đi ô tô khoảng 2,5 giờ hoặc tàu.
+e: 12=Ngày hội Cua Cà Mau (tùy năm); 2=Lễ hội Nghinh Ông Sông Đốc (14-16/2 âm lịch)
+- Mũi Cà Mau (cột mốc GPS 0001, biểu tượng con tàu)|dat_mui|Đất Mũi (cách TP ~110km)|8.607,104.727|f|7|o|30|cực Nam,hoàng hôn
+- Vườn quốc gia U Minh Hạ|u_minh|U Minh Hạ (cách TP ~45km)|9.220,104.960|f|6|o|50|rừng tràm,gác kèo ong
+- Đầm Thị Tường|phu_tan|Cái Nước|8.990,104.950|a|2.5|o|80|đầm nước,hoàng hôn
+- Hòn Đá Bạc|song_doc|Trần Văn Thời|9.180,104.810|a|2|o|20|đảo đá,biển
+- Chợ nổi và chợ Cà Mau|tp|TP. Cà Mau|9.177,105.153|m|1.5|o|0|chợ sông
+- Chùa Monivongsa Bopharam|tp|TP. Cà Mau|9.183,105.148|a|1|o|0|chùa Khmer
+- Phố cua và chợ đêm Cà Mau|tp|TP. Cà Mau|9.178,105.152|e|2|o|0|cua,hải sản
+
+@bac_lieu|Bạc Liêu|ca_mau|Miền Tây|1,1,2|0.85,0.9,0.95|luxury
+n: Bạc Liêu; Công tử Bạc Liêu; Gành Hào; Cao Văn Lầu
+b: 12,1,2,3,4
+r: 6,7,8,9,10
+c: 2,9
+t: văn hóa; tâm linh; lịch sử; ẩm thực; gia đình
+k: Nắng nóng; khô tháng 12-4; mưa tháng 5-11.
+f: bún bò cay; lẩu mắm; bánh củ cải; bánh tằm Ngan Dừa; ba khía; muối Bạc Liêu
+p: Điện gió và Quán Âm Phật Đài cùng hướng ven biển, đi chung một buổi chiều.
+v: Đất Công tử Bạc Liêu, quê bản Dạ cổ hoài lang và cánh đồng điện gió ven biển.
+g: Từ Cần Thơ khoảng 2 giờ; trung tâm gọn, các điểm ven biển cách khoảng 10-15km.
+e: 2=Lễ hội Đồng Nọc Nạng và nghề muối (tùy năm); 9=Lễ hội Dạ cổ hoài lang (15/8 âm lịch)
+- Nhà Công tử Bạc Liêu|tp|TP. Bạc Liêu|9.285,105.724|m|1|i|50|kiến trúc Pháp,giai thoại
+- Khu lưu niệm Cao Văn Lầu (đờn ca tài tử)|tp|TP. Bạc Liêu|9.278,105.727|m|1.5|i|20|đờn ca tài tử
+- Cánh đồng điện gió Bạc Liêu|ven_bien|Ven biển (cách ~17km)|9.205,105.810|a|1.5|o|50|điện gió,hoàng hôn
+- Quán Âm Phật Đài (Mẹ Nam Hải)|ven_bien|Nhà Mát|9.215,105.745|a|1|o|0|tâm linh,hướng biển
+- Vườn nhãn cổ & vườn chim Bạc Liêu|hiep_thanh|Hiệp Thành|9.240,105.740|a|1.5|o|20|vườn nhãn,chim
+- Quảng trường Hùng Vương & nhà hát ba nón lá|tp|TP. Bạc Liêu|9.295,105.720|e|1.5|o|0|đèn đêm,ăn vặt
+
+@chau_doc|Châu Đốc - An Giang|an_giang|Miền Tây|2,2,3|0.85,0.85,1.05|luxury
+n: Châu Đốc; An Giang; Núi Sam; Trà Sư; Núi Cấm; Long Xuyên; Tịnh Biên; Tri Tôn
+b: 12,1,2,3,9,10,11
+r: 6,7,8
+c: 2,3,4,10
+t: tâm linh; rừng; núi; sông nước; văn hóa; ẩm thực; gia đình; mua sắm
+k: Nóng ẩm; khô tháng 12-4; mùa nước nổi tháng 9-11 là lúc rừng Trà Sư đẹp nhất.
+f: bún cá Châu Đốc; mắm Châu Đốc; lẩu cá linh bông điên điển; bò bảy món Núi Sam; gà đốt lá chúc; bánh bò thốt nốt
+p: Tháng 1-4 âm lịch chùa Bà rất đông, giữ đồ và hỏi giá trước khi mua lễ.
+v: Vùng Bảy Núi linh thiêng, rừng tràm Trà Sư phủ bèo xanh và văn hóa Chăm - Khmer.
+g: Từ TP.HCM khoảng 5-6 giờ xe giường nằm; tại chỗ thuê xe máy hoặc ô tô, Trà Sư cách 25km.
+e: 4=Lễ hội Vía Bà Chúa Xứ Núi Sam (23-27/4 âm lịch, thường tháng 5-6); 10=Mùa nước nổi, hội đua bò Bảy Núi (tùy năm)
+- Miếu Bà Chúa Xứ & chùa Tây An|nui_sam|Núi Sam|10.682,105.080|m|1.5|o|20|tâm linh
+- Đỉnh Núi Sam (cáp treo)|nui_sam|Núi Sam|10.680,105.077|a|1.5|o|150|toàn cảnh,hoàng hôn
+- Rừng tràm Trà Sư|tra_su|Tịnh Biên (cách Châu Đốc ~25km)|10.585,105.060|m|3|o|200|đi xuồng,bèo xanh,chim
+- Làng Chăm Châu Giang & làng bè Châu Đốc|chau_doc|Châu Đốc|10.710,105.130|a|2|o|80|thánh đường,dệt thổ cẩm
+- Núi Cấm (tượng Phật Di Lặc)|nui_cam|Tịnh Biên (cách ~35km)|10.495,104.985|f|6|o|200|cáp treo,mây núi
+- Hồ Tà Pạ & đồi Tức Dụp|tri_ton|Tri Tôn (cách ~45km)|10.410,105.010|f|5|o|20|hồ xanh,lịch sử
+- Chợ Châu Đốc và phố đêm|chau_doc|Châu Đốc|10.706,105.120|e|2|o|0|mắm,ăn đêm
+
+@ha_tien|Hà Tiên - Rạch Giá|an_giang|Miền Tây|2,2,3|0.9,0.9,1|comfort
+n: Hà Tiên~; Rạch Giá; Đảo Hải Tặc; Hòn Phụ Tử; Mũi Nai
+b: 12,1,2,3,4,5
+r: 6,7,8,9
+c: 1,4
+t: biển; đảo; tâm linh; hang động; lịch sử; ẩm thực
+k: Ấm quanh năm; khô tháng 12-4 biển lặng; mưa nhiều tháng 6-9.
+f: bún kèn; bún cá Kiên Giang; xôi xiêm; hủ tiếu hấp; ghẹ và mực tươi; tiêu Hà Tiên
+p: Đi đảo Hải Tặc nên theo chuyến tàu sáng và đặt vé về trước.
+v: Thị xã biển biên giới thơ mộng, Thạch Động, biển Mũi Nai và quần đảo Hải Tặc.
+g: Từ TP.HCM khoảng 7 giờ xe giường nằm, hoặc bay Rạch Giá rồi đi 90km; tại chỗ thuê xe máy.
+e: 2=Lễ hội Tao đàn Chiêu Anh Các (rằm tháng Giêng âm lịch); 9=Lễ hội Nguyễn Trung Trực ở Rạch Giá (cuối tháng 8 âm lịch)
+- Thạch Động|ha_tien|Hà Tiên|10.412,104.470|m|1|i|10|hang,truyền thuyết
+- Biển Mũi Nai|ha_tien|Hà Tiên|10.373,104.445|a|2.5|o|20|tắm biển,hoàng hôn
+- Lăng Mạc Cửu & núi Bình San|ha_tien|Hà Tiên|10.385,104.482|m|1|o|0|lịch sử
+- Quần đảo Hải Tặc|hai_tac|Đảo Hòn Tre Vinh|10.170,104.330|f|7|o|200|lặn san hô,hoang sơ
+- Hòn Phụ Tử - chùa Hang|kien_luong|Kiên Lương (cách ~30km)|10.140,104.635|f|5|o|20|biển,đá vôi
+- Chợ đêm Hà Tiên|ha_tien|Hà Tiên|10.380,104.487|e|2|o|0|hải sản,ven sông
+
+@nam_du|Nam Du|an_giang|Miền Tây|2,3,3|0.85,1.05,0.95|mid
+n: Nam Du!; đảo Nam Du; quần đảo Nam Du
+b: 12,1,2,3,4
+r: 6,7,8,9
+c: 3,4
+t: biển; đảo; phượt; cắm trại; cặp đôi
+k: Biển êm tháng 12-4; tháng 6-9 sóng lớn và mưa, tàu hay hoãn.
+f: nhum nướng mỡ hành; cháo nhum; bún cá; cá xanh xương; mực trứng; ghẹ
+p: Điện, nước ngọt và ATM hạn chế, mang đủ tiền mặt; xem dự báo sóng trước khi đi.
+v: Quần đảo hoang sơ, đường dừa ven biển và lặn ngắm san hô giá mềm.
+g: Tàu cao tốc từ Rạch Giá khoảng 2,5 giờ; trên Hòn Lớn thuê xe máy, đi tour các hòn bằng tàu.
+e: 3=Mùa biển lặng đẹp nhất
+x: 10.010,105.080|210,280|tàu cao tốc Rạch Giá
+- Bãi Cây Mến|hon_lon|Hòn Lớn|9.690,104.355|m|2.5|o|0|bãi dừa,tắm biển
+- Hải đăng Nam Du|hon_lon|Hòn Lớn|9.680,104.350|a|1.5|o|0|toàn cảnh
+- Tour Hòn Mấu - Hai Bờ Đập (lặn san hô)|hon_nho|Các hòn lân cận|9.650,104.390|f|6|o|250|lặn san hô,câu cá
+- Bãi Ngự|hon_lon|Hòn Lớn|9.695,104.345|a|1.5|o|0|hoàng hôn
+- Hải sản cầu cảng Hòn Lớn buổi tối|hon_lon|Hòn Lớn|9.687,104.360|e|2|o|0|hải sản

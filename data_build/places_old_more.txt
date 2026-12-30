@@ -1,0 +1,97 @@
+@ha_noi|Hà Nội|ha_noi|Đồng bằng sông Hồng|1,3,4|1.05,1.0,0.95|luxury
+f: bún đậu mắm tôm; kem Tràng Tiền; cốm làng Vòng
+d: Ninh Bình (Tràng An, Tam Cốc) - khoảng 2 giờ xe, đi về trong ngày
+- Hoàng thành Thăng Long|ba_dinh|Ba Đình|21.035,105.840|m|2|o|100|di sản,cổng thành,yên tĩnh
+- Phố Tạ Hiện & chợ đêm phố cổ|hoan_kiem|Hoàn Kiếm|21.035,105.852|e|2|o|0|bia hơi,đông vui,ăn vặt
+- Nhà hát Lớn & phố Tràng Tiền|hoan_kiem|Hoàn Kiếm|21.024,105.857|a|1|o|0|kiến trúc Pháp,kem
+- Làng gốm Bát Tràng|bat_trang|Gia Lâm (cách trung tâm ~14km)|20.976,105.913|m|3|o|0|nặn gốm,làng nghề
+- Bảo tàng Lịch sử Quân sự Việt Nam|tay_mo|Đại lộ Thăng Long (cách trung tâm ~15km)|21.005,105.757|m|3|i|40|lịch sử,máy bay xe tăng
+- Chùa Hương|huong_son|Mỹ Đức (cách trung tâm ~60km)|20.618,105.747|f|8|o|230|đi đò suối Yến,hành hương
+
+@da_nang|Đà Nẵng|da_nang|Nam Trung Bộ|2,3,5|1.1,1.05,1.0|luxury
+f: bánh xèo; bê thui Cầu Mống; kem bơ
+- Đèo Hải Vân & Hải Vân Quan|hai_van|Phía Bắc (cách trung tâm ~25km)|16.188,108.131|m|3|o|0|săn ảnh,đường đèo,biển
+- Chợ đêm Sơn Trà & cầu Tình Yêu|trung_tam|Sơn Trà|16.061,108.232|e|2|o|0|ăn vặt,ngắm cầu
+- Công viên Châu Á & vòng quay Sun Wheel|trung_tam|Hải Châu|16.040,108.227|e|2|o|150|vòng quay,trẻ em
+- Rạn Nam Ô|hai_van|Liên Chiểu|16.115,108.130|a|1.5|o|0|rêu xanh,bình minh,làng chài
+- Suối khoáng nóng núi Thần Tài|ba_na|Hòa Vang (cách trung tâm ~30km)|15.968,108.020|f|6|o|500|tắm khoáng,gia đình
+
+@hoi_an|Hội An|da_nang|Nam Trung Bộ|1,2,4|1.1,1.05,1.0|luxury
+f: hoành thánh; chè bắp; bánh đập hến xào
+d: Đà Nẵng (Ngũ Hành Sơn, Sơn Trà) - khoảng 45 phút
+- Thánh địa Mỹ Sơn|my_son|Duy Xuyên (cách phố cổ ~40km)|15.764,108.124|m|4.5|o|150|tháp Chăm,di sản
+- Chợ đêm Nguyễn Hoàng|pho_co|An Hội, cạnh phố cổ|15.876,108.326|e|1.5|o|0|đèn lồng,ăn vặt
+- Làng gốm Thanh Hà|thanh_ha|Thanh Hà (cách phố cổ ~3km)|15.877,108.300|a|1.5|o|35|nặn gốm,làng nghề
+- Làng mộc Kim Bồng|cam_kim|Cẩm Kim (qua cầu từ phố cổ)|15.872,108.321|m|2|o|0|đạp xe,làng nghề
+- Cù lao Chàm|cu_lao|Đảo ngoài khơi Cửa Đại (ca nô ~20 phút)|15.957,108.510|f|7|o|600|lặn san hô,đảo
+
+@hue|Huế|hue|Bắc Trung Bộ|1,2,4|0.9,0.9,1.0|luxury
+f: bánh khoái; nem lụi; mè xửng
+d: Biển Lăng Cô - khoảng 1,5 giờ
+- Lăng Minh Mạng|lang_tam|Phía Nam (cách trung tâm ~12km)|16.388,107.571|m|2|o|150|đối xứng,hồ và rừng thông
+- Phố đi bộ Nguyễn Đình Chiểu & cầu Trường Tiền|trung_tam|Bờ Nam sông Hương|16.467,107.589|e|1.5|o|0|đi dạo,ngắm cầu đổi màu
+- Làng hương Thủy Xuân|lang_tam|Phía Nam (cách trung tâm ~6km)|16.432,107.566|m|1|o|0|chụp ảnh,làng nghề
+- Chợ Đông Ba|trung_tam|Bờ Bắc sông Hương|16.4725,107.5885|a|1.5|i|0|ăn vặt,đặc sản
+- Phá Tam Giang|pha|Quảng Điền (cách trung tâm ~15km)|16.585,107.510|a|3|o|0|hoàng hôn,đầm phá
+- Biển Thuận An|pha|Thuận An (cách trung tâm ~13km)|16.556,107.646|m|2|o|0|tắm biển
+- Vườn quốc gia Bạch Mã|bach_ma|Phú Lộc (cách trung tâm ~45km)|16.197,107.860|f|7|o|60|rừng,thác,ngắm đầm phá
+
+@sa_pa|Sa Pa|lao_cai|Tây Bắc|2,3,4|1.1,1.05,1.1|luxury
+f: đồ nướng Sa Pa; thịt trâu gác bếp; gà đen
+- Núi Hàm Rồng|trung_tam|Ngay trung tâm thị trấn|22.333,103.846|m|2|o|70|vườn hoa,ngắm thị trấn
+- Bản Tả Phìn|ta_phin|Tả Phìn (cách trung tâm ~12km)|22.400,103.850|m|3|o|20|thổ cẩm,bản người Dao
+- Thác Tình Yêu|o_quy_ho|Ô Quy Hồ (cách trung tâm ~14km)|22.351,103.779|m|2|o|70|đi rừng,suối
+- Bảo tàng Sa Pa|trung_tam|Trung tâm thị trấn|22.334,103.842|a|1|i|0|văn hóa,trang phục dân tộc
+
+@ha_long|Hạ Long|quang_ninh|Đông Bắc|1,2,3|1.1,1.1,1.0|luxury
+f: bún bề bề; ngán; sam biển
+- Bãi tắm Bãi Cháy|bai_chay|Bãi Cháy|20.951,107.048|m|2|o|0|tắm biển,đi dạo
+- Phố đi bộ & chợ đêm Bãi Cháy|bai_chay|Bãi Cháy|20.955,107.050|e|2|o|0|mua quà,hải sản
+- Chùa Long Tiên & chân núi Bài Thơ|hong_gai|Hồng Gai|20.951,107.083|a|1|o|0|chùa cổ,phố cũ
+- Chợ Hạ Long 1|hong_gai|Hồng Gai|20.950,107.085|m|1.5|i|0|hải sản,chả mực
+- Đảo Tuần Châu|tuan_chau|Tuần Châu (cách Bãi Cháy ~10km)|20.928,106.989|a|3|o|0|bãi tắm,bến du thuyền
+
+@da_lat|Đà Lạt|lam_dong|Tây Nguyên|2,3,5|1.05,1.0,1.0|luxury
+f: nem nướng; bánh mì xíu mại; dâu tây
+- Đồi chè Cầu Đất|cau_dat|Xuân Trường (cách trung tâm ~25km)|11.867,108.561|m|3|o|0|săn mây,bình minh
+- Đỉnh Lang Biang|phia_bac|Lạc Dương (cách trung tâm ~12km)|12.047,108.440|m|3|o|50|ngắm toàn cảnh,xe jeep
+- Quảng trường Lâm Viên|trung_tam|Trung tâm|11.939,108.445|e|1|o|0|nụ hoa atiso,chụp ảnh
+- Chùa Linh Phước (chùa Ve Chai)|trai_mat|Trại Mát (cách trung tâm ~8km)|11.945,108.500|a|1.5|o|0|khảm sành,kiến trúc lạ
+- Dinh III Bảo Đại|trung_tam|Trung tâm|11.930,108.429|a|1.5|i|60|lịch sử,biệt thự cổ
+- Vườn hoa thành phố|trung_tam|Bờ Bắc hồ Xuân Hương|11.950,108.450|a|1.5|o|100|hoa,chụp ảnh
+- Làng hoa Vạn Thành|phia_tay|Phía Tây (cách trung tâm ~4km)|11.945,108.405|m|1.5|o|0|nhà vườn,hoa hồng
+
+@nha_trang|Nha Trang|khanh_hoa|Nam Trung Bộ|2,3,5|1.1,1.05,1.0|luxury
+f: bún sứa; bò nướng Lạc Cảnh; yến sào
+d: Đảo Bình Ba / Bình Hưng; Vịnh Ninh Vân
+- Bãi biển Trần Phú|trung_tam|Trung tâm|12.239,109.197|m|2|o|0|tắm biển,đi dạo
+- Tháp Trầm Hương & chợ đêm Nha Trang|trung_tam|Trung tâm|12.240,109.196|e|2|o|0|mua quà,ăn vặt
+- Hòn Chồng|phia_bac|Phía Bắc (cách trung tâm ~4km)|12.273,109.206|m|1.5|o|30|ghềnh đá,ngắm vịnh
+- Nhà thờ Núi|trung_tam|Trung tâm|12.247,109.188|a|1|o|0|kiến trúc Pháp
+- Chùa Long Sơn|trung_tam|Trung tâm|12.252,109.181|m|1|o|0|tượng Phật trắng
+- Bãi Dài|bai_dai|Cam Lâm (cách trung tâm ~25km)|12.070,109.190|m|3|o|0|biển vắng,lướt ván
+- Dốc Lết|doc_let|Ninh Hòa (cách trung tâm ~50km)|12.553,109.226|f|6|o|50|cát trắng,biển nông
+
+@phu_quoc|Phú Quốc|an_giang|Miền Tây|3,4,6|1.2,1.15,1.1|luxury
+f: ghẹ Hàm Ninh; nấm tràm; rượu sim
+d: Tour câu mực đêm
+- Tour ca nô 4 đảo An Thới|nam_dao|Quần đảo An Thới|9.980,104.010|f|6|o|700|lặn san hô,đảo hoang
+- Thị trấn Hoàng Hôn & cầu Hôn|nam_dao|Nam đảo (An Thới)|10.021,104.008|e|2.5|o|100|hoàng hôn,chụp ảnh
+- Làng chài Hàm Ninh|dong_dao|Hàm Ninh (đông đảo)|10.183,104.049|a|1.5|o|0|ghẹ,nhà sàn
+- Vườn tiêu & nhà thùng nước mắm|duong_dong|Quanh Dương Đông|10.220,103.970|a|1.5|i|0|đặc sản,làng nghề
+- Thiền viện Trúc Lâm Hộ Quốc|nam_dao|Dương Tơ|10.090,104.020|m|1|o|0|chùa nhìn ra biển
+- Mũi Gành Dầu|bac_dao|Bắc đảo (Gành Dầu)|10.367,103.845|a|2|o|0|biển vắng,hải sản
+- Suối Tranh|dong_dao|Dương Tơ|10.178,104.013|m|2|o|30|suối mùa mưa,dã ngoại
+- VinWonders Phú Quốc|bac_dao|Bắc đảo (Gành Dầu)|10.334,103.857|f|7|o|950|công viên,trẻ em
+
+@ho_chi_minh|TP. Hồ Chí Minh|ho_chi_minh|Đông Nam Bộ|1,3,4|1.1,1.05,1.0|luxury
+f: bột chiên; phá lấu; cà phê vợt
+d: Miền Tây sông nước (Mỹ Tho - Bến Tre) - khoảng 2 giờ
+- Chợ Lớn & chùa Bà Thiên Hậu|cho_lon|Quận 5 (khu người Hoa)|10.753,106.661|m|2.5|o|0|hội quán,ẩm thực Hoa
+- Phố Tây Bùi Viện|quan_1|Quận 1|10.767,106.693|e|2|o|0|nhộn nhịp,bia
+- Landmark 81 SkyView|binh_thanh|Bình Thạnh|10.795,106.722|a|2|i|420|ngắm toàn thành phố
+- Phố ẩm thực Vĩnh Khánh|quan_4|Quận 4|10.761,106.702|e|2|o|0|ốc,ăn đêm
+- Thảo Cầm Viên|quan_1|Quận 1|10.787,106.705|m|2.5|o|60|trẻ em,vườn thú cổ
+- Bảo tàng Mỹ thuật TP.HCM|quan_1|Quận 1|10.770,106.699|a|1.5|i|30|biệt thự cổ,hội họa
+- Chùa Ngọc Hoàng|quan_1|Đa Kao|10.792,106.698|m|1|o|0|cầu duyên,chùa cổ
+- Rừng ngập mặn Cần Giờ|can_gio|Cần Giờ (cách trung tâm ~50km)|10.410,106.890|f|7|o|100|đảo khỉ,xuồng

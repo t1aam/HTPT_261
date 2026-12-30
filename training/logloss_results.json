@@ -1,0 +1,46 @@
+{
+ "n_test": 20,
+ "test_in_train": 0,
+ "results": {
+  "base (Qwen2.5-1.5B-Instruct)": {
+   "logloss_per_token": 0.23014273802439372,
+   "perplexity": 1.2587796728304559,
+   "tokens": 900,
+   "worst": [
+    [
+     "nhóm 5 đứa muốn đi biển tháng 6 với 4 củ mỗi người",
+     0.5320552125269052
+    ],
+    [
+     "Tháng 2 đi đâu ngắm hoa",
+     0.34880770706548925
+    ],
+    [
+     "tháng 7 đi đâu mát mẻ",
+     0.32150117362417824
+    ]
+   ],
+   "seconds": 19.5
+  },
+  "fine-tuned (LoRA merged)": {
+   "logloss_per_token": 0.025992870554877704,
+   "perplexity": 1.026333631258057,
+   "tokens": 900,
+   "worst": [
+    [
+     "nhóm 5 đứa muốn đi biển tháng 6 với 4 củ mỗi người",
+     0.2711902345929827
+    ],
+    [
+     "Thủ đô Hà Nội 2 ngày nên đi đâu",
+     0.12256711179559882
+    ],
+    [
+     "Đi Hà Giang được không? à thôi, đi Sa Pa 3 ngày đi",
+     0.05298077228457429
+    ]
+   ],
+   "seconds": 1.6
+  }
+ }
+}

@@ -13,6 +13,7 @@ Lệnh:
   python travel_agent.py card               in Agent Card để dán vào Dashboard Registry
   python travel_agent.py status             xem trạng thái agent của mình trên Registry
   python travel_agent.py auth               kiểm tra đổi client_secret lấy JWT ở Identity (không in token)
+  python travel_agent.py peer <to> "<câu>"   nhờ agent đang chạy hỏi agent nhóm khác qua Broker
   python travel_agent.py quota              Gemini đã dùng bao nhiêu lượt, đang dùng Gemini hay Qwen
   python travel_agent.py inbox              thống kê inbox bền vững + các tin dead-letter
 
@@ -28,6 +29,7 @@ import signal
 import sys
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
@@ -116,6 +118,8 @@ class Http(BaseHTTPRequestHandler):
             self._send(404, {"error": "not found"})
 
     def do_POST(self):
+        if self.path == "/peer":                   # chỉ nghe ở HTTP_HOST (mặc định 127.0.0.1): gọi từ máy này
+            return self._peer()
         if self.path != "/invoke":
             return self._send(404, {"error": "not found"})
         try:
@@ -126,6 +130,24 @@ class Http(BaseHTTPRequestHandler):
         result = planner.handle_request(body, planner.Ctx(BROKER, trace, "conv-" + trace, "http"))
         code = 400 if result.get("status") == "error" and "supported" in result else 200
         self._send(code, result)
+
+    def _peer(self):
+        """Agent đang chạy gửi request tới agent nhóm khác qua Broker và chờ response (dùng để thử phối hợp)."""
+        try:
+            body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
+            to, payload = body["to"], body.get("payload") or {"text": body["text"]}
+        except (ValueError, KeyError, TypeError):
+            return self._send(400, {"error": 'cần {"to": "<agent_id>", "text": "..."} hoặc "payload": {...}'})
+        trace = uuid.uuid4().hex
+        t0 = time.time()
+        try:
+            env = BROKER.request(to, payload, timeout=float(body.get("timeout", 45)),
+                                 conversation_id="peer-" + trace[:8], trace_id=trace)
+        except Exception as err:
+            return self._send(504, {"to": to, "error": str(err), "trace_id": trace,
+                                    "waited_s": round(time.time() - t0, 1)})
+        self._send(200, {"to": to, "from": env.get("from"), "trace_id": trace, "latency_s": round(time.time() - t0, 1),
+                         "payload": env.get("payload")})
 
     def log_message(self, *args):
         pass
@@ -257,6 +279,22 @@ def cmd_send(to, text):
     print("=" * 70)
 
 
+def cmd_peer(to, text):
+    """Nhờ agent ĐANG CHẠY (lệnh run) hỏi agent nhóm khác, để câu hỏi đi ra từ chính ID của agent."""
+    payload = json.loads(text) if text.strip().startswith("{") else {"text": text}
+    body = json.dumps({"to": to, "payload": payload, "timeout": 45}, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request("http://127.0.0.1:%d/peer" % config.HTTP_PORT, data=body, method="POST",
+                                 headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out = json.loads(r.read())
+    except urllib.error.HTTPError as err:
+        out = json.loads(err.read() or b"{}")
+    except OSError as err:
+        sys.exit("Agent chưa chạy? Bật 'python travel_agent.py run' trước. (%s)" % err)
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+
+
 def cmd_auth():
     import identity_client
     tc = identity_client.TokenClient()
@@ -293,6 +331,8 @@ def main():
         print(json.dumps(config.agent_card(), ensure_ascii=False, indent=2))
     elif cmd == "auth":
         cmd_auth()
+    elif cmd == "peer" and len(args) >= 3:
+        cmd_peer(args[1], " ".join(args[2:]))
     elif cmd == "quota":
         print(json.dumps(gemini_quota.info(), ensure_ascii=False, indent=2))
     elif cmd == "inbox":

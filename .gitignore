@@ -18,3 +18,8 @@ __pycache__/
 # Model nặng
 models/
 *.gguf
+# Dữ liệu train lớn và log
+training/out*/
+training/data_*/
+training/*.jsonl
+backup_*/

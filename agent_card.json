@@ -1,0 +1,22 @@
+{
+  "agent_id": "nhom_09_travel",
+  "name": "Travel Planner Agent",
+  "domain": "travel",
+  "description": "Lap lich trinh du lich Viet Nam theo ngan sach, thoi tiet va tin tuc. Nhan tin qua Broker (pull).",
+  "capabilities": [
+    "travel_plan",
+    "destination_info",
+    "travel_budget_estimate",
+    "recommend_destination",
+    "share_knowledge",
+    "travel_qa"
+  ],
+  "endpoint": "https://pull.invalid",
+  "version": "1.0",
+  "transport": {
+    "type": "broker_pull",
+    "broker_url": "http://103.81.84.102:8080",
+    "registry_url": "https://103-180-134-53.sslip.io"
+  },
+  "contract": "AGENT_CONTRACT.md"
+}

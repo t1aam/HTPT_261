@@ -1,0 +1,188 @@
+{
+ "n_nlu": 50,
+ "n_guide": 14,
+ "base": {
+  "nlu": {
+   "json_valid_%": 98.0,
+   "intent_%": 14.0,
+   "dest_%": 60.0,
+   "slot_%": 73.26732673267327,
+   "halluc_slots": 7,
+   "hard_intent_%": 13.333333333333334,
+   "clarify_%": 66.66666666666667,
+   "oos_%": 0.0,
+   "unknown_place_%": 0.0,
+   "hard_logloss": 0.29107882445665845,
+   "hard_perplexity": 1.3378700366725742,
+   "intent_errors": [
+    [
+     "ê ông, tết dương này t vs gấu đi đà lạt 3 hôm, lên giùm cái lịch",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "phuquoc 5 ngay 4 dem cho ca nha 4 nguoi thang 3",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "I have 2 days in Hue, what should I do?",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "Đi đà nẵng tháng 10 có ổn ko, tính đi 4 ngày với 2 đứa bạn",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "xếp lịch 3 ngày hội an thích chụp ảnh với ăn vặt, tầm 5tr",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "Nha Trang nghỉ dưỡng 4 ngày kiểu luxury cho 2 vợ chồng",
+     "travel_plan",
+     "clarify"
+    ]
+   ]
+  },
+  "guide": {
+   "guide_pass_%": 50.0,
+   "guide_fail_reasons": {
+    "lost_money": 3,
+    "unknown_name": 4,
+    "ok": 7
+   },
+   "preference_acc_%": 85.71428571428571,
+   "n_prompts": 14,
+   "sample_answers": [
+    "Chào bạn! Rất vui được hỗ trợ bạn trong việc sắp xếp lịch trình cho chuyến đi Đà Lạt cuối tháng 12 này. Tôi sẽ giúp bạn lập kế hoạch một cách chi tiết và phù hợp với mong muốn của bạn.\n\nNgày 1:\n- Thời điểm tốt nhất để đến khu Đèo Prenn vào buổi chiều vì tầm nhìn tuyệt vời từ đây. Bạn có thể tham gia trò chơi màng trượt tại thác Datanla sau đó thưởng thức bữa tối tại Hồ Xuân Hương và chợ Đà Lạt.\n- Ăn: Bánh tráng nướng tại khu vực chợ Đà Lạt.\n\nNgày 2:\n- Khu vực Phía Bắc có nhiều điểm thú vị như Thung lũng Tình Yêu và Ga Đà Lạt. Đây là nơi lý tưởng để tận hưởng không khí lãng mạn và chill.\n- Ăn: Lẩu gà lá é tại Ga Đà Lạt.\n\nNgày 3:\n- Khu vực Phía Nam mang đến những trải nghiệm mới lạ như Thiền v",
+    "Chào bạn! Tôi rất vui được giúp bạn thiết kế lịch trình 3 ngày tại Hội An vào tháng 10. Đây là cách tôi sắp xếp lịch trình:\n\nNgày 1:\n- Chiều: Hội quán Phúc Kiến & nhà cổ Tấn Ký\n- Tối: Show Ký ức Hội An\n- Ăn: Cao lầu (Đến nơi, nhận phòng)\n\nNgày 2:\n- Sáng: Lớp học nấu ăn làng rau Trà Quế\n- Chợ: Biển An Bàng\n- Tối: Thả đèn hoa đăng sông Hoài\n- Ăn: Cơm gà Hội An\n\nNgày 3:\n- Sáng: Rừng dừa Bảy Mẫu\n- Ăn: Bánh mì Phượng (Mua đặc sản, trả phòng, về)\n\nNhìn chung, lịch trình này phù hợp với thời tiết tháng 10, khi phố cổ có thể ngập nước. Điểm nổi bật của Hội An là phong cảnh tuyệt đẹp và không khí yên tĩnh, đặc biệt là buổi tối khi phố cổ được ánh đèn lồng làm ấm áp.\n\nGiá cả dự kiến khoảng 6.500.000 đ"
+   ]
+  },
+  "seconds": 190
+ },
+ "v1": {
+  "nlu": {
+   "json_valid_%": 98.0,
+   "intent_%": 70.0,
+   "dest_%": 90.0,
+   "slot_%": 92.07920792079207,
+   "halluc_slots": 9,
+   "hard_intent_%": 63.333333333333336,
+   "clarify_%": 0.0,
+   "oos_%": 0.0,
+   "unknown_place_%": 0.0,
+   "hard_logloss": 0.16872061393304227,
+   "hard_perplexity": 1.1837893584654273,
+   "intent_errors": [
+    [
+     "Đi đà nẵng tháng 10 có ổn ko, tính đi 4 ngày với 2 đứa bạn",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "12 triệu đi Phú Quốc 5 ngày 2 người đủ không bạn",
+     "travel_budget_estimate",
+     "travel_plan"
+    ],
+    [
+     "đà lạt tháng 8 mưa ko",
+     "destination_info",
+     "weather"
+    ],
+    [
+     "Nghỉ hè tháng 6, 3 triệu, đi đâu cho rẻ mà vui",
+     "recommend_destination",
+     "travel_plan"
+    ],
+    [
+     "muốn đi đâu đó cho khuây khỏa",
+     "clarify",
+     "recommend_destination"
+    ],
+    [
+     "Lên lịch trình giúp tôi",
+     "clarify",
+     "travel_plan"
+    ]
+   ]
+  },
+  "guide": {
+   "guide_pass_%": 100.0,
+   "guide_fail_reasons": {
+    "ok": 14
+   },
+   "preference_acc_%": 78.57142857142857,
+   "n_prompts": 14,
+   "sample_answers": [
+    "Lịch trình 3 ngày ở Đà Lạt (tháng 12, 2 người) - Tháng 12 là thời điểm đẹp để đi Đà Lạt.\n  Ngày 1 [khu Đèo Prenn (cách trung tâm ~6km)]: chiều: Thác Datanla (máng trượt); tối: Hồ Xuân Hương & chợ Đà Lạt; ăn: bánh tráng nướng (Đến nơi, nhận phòng)\n  Ngày 2 [khu Phía Bắc (cách trung tâm ~5km)]: sáng: Thung lũng Tình Yêu; chiều: Ga Đà Lạt; ăn: lẩu gà lá é\n  Ngày 3 [khu Phía Nam (cách trung tâm ~6km)]: sáng: Thiền viện Trúc Lâm & hồ Tuyền Lâm; ăn: sữa đậu nành nóng (Mua đặc sản, trả phòng, về)\nCách sắp xếp: mỗi ngày gom các điểm gần nhau (xa nhất 4.7 km giữa 2 điểm liên tiếp), tối dành cho hoạt động về đêm.\nKhông khí: Thành phố ngàn hoa se lạnh quanh năm, đồi thông, cà phê săn mây; lãng mạn và c",
+    "Lịch trình 3 ngày ở Hội An (tháng 10, 1 người) - Tháng 10 là mùa mưa ở Hội An - nên ưu tiên hoạt động trong nhà.\n  Ngày 1 [khu Phố cổ]: chiều: Hội quán Phúc Kiến & nhà cổ Tấn Ký; tối: Show Ký ức Hội An; ăn: cao lầu (Đến nơi, nhận phòng)\n  Ngày 2 [khu Trà Quế (cách phố cổ ~3km)]: sáng: Lớp học nấu ăn làng rau Trà Quế; chiều: Biển An Bàng; tối: Thả đèn hoa đăng sông Hoài; ăn: cơm gà Hội An\n  Ngày 3 [khu Cẩm Thanh (cách phố cổ ~5km)]: sáng: Rừng dừa Bảy Mẫu; ăn: bánh mì Phượng (Mua đặc sản, trả phòng, về)\nCách sắp xếp: mỗi ngày gom các điểm gần nhau (xa nhất 4.3 km giữa 2 điểm liên tiếp), tối dành cho hoạt động về đêm.\nKhông khí: Phố cổ đèn lồng yên bình, đẹp nhất về chiều tối; nhịp sống chậm, "
+   ]
+  },
+  "seconds": 132
+ },
+ "v2": {
+  "nlu": {
+   "json_valid_%": 100.0,
+   "intent_%": 84.0,
+   "dest_%": 98.0,
+   "slot_%": 94.05940594059406,
+   "halluc_slots": 2,
+   "hard_intent_%": 83.33333333333333,
+   "clarify_%": 66.66666666666667,
+   "oos_%": 100.0,
+   "unknown_place_%": 66.66666666666667,
+   "hard_logloss": 0.033659451409845526,
+   "hard_perplexity": 1.0342323403842089,
+   "intent_errors": [
+    [
+     "12 triệu đi Phú Quốc 5 ngày 2 người đủ không bạn",
+     "travel_budget_estimate",
+     "travel_plan"
+    ],
+    [
+     "muốn đi đâu đó cho khuây khỏa",
+     "clarify",
+     "recommend_destination"
+    ],
+    [
+     "lịch trình đi Singapore 3 ngày",
+     "travel_plan",
+     "clarify"
+    ],
+    [
+     "phượt nha trang 3 ngày 2tr được hông",
+     "travel_budget_estimate",
+     "travel_plan"
+    ],
+    [
+     "Sapa tháng 9 có lúa chín không, nếu có thì đi 3 ngày",
+     "travel_plan",
+     "destination_info"
+    ],
+    [
+     "Đi Hà Giang được không? à thôi, đi Sa Pa 3 ngày đi",
+     "travel_plan",
+     "recommend_destination"
+    ]
+   ]
+  },
+  "guide": {
+   "guide_pass_%": 71.42857142857143,
+   "guide_fail_reasons": {
+    "ok": 10,
+    "len/cjk": 2,
+    "unknown_name": 2
+   },
+   "preference_acc_%": 92.85714285714286,
+   "n_prompts": 14,
+   "sample_answers": [
+    "Chào bạn! Rất vui được tư vấn cho chuyến đi của bạn đến Đà Lạt vào cuối tháng 12. Đây là lịch trình 3 ngày 2 đêm dành cho bạn:\n\nNgày 1:\nSáng: Bạn sẽ bắt đầu hành trình tại khu Đèo Prenn, cách trung tâm khoảng 6km. Chiều, hãy tham gia trò chơi máng trượt thác Datanla. Tối, ghé thăm Hồ Xuân Hương và chợ Đà Lạt. Ăn trưa tại nhà hàng bánh tráng nướng.\n\nNgày 2:\nSáng: Thăm Thung lũng Tình Yêu, cách trung tâm khoảng 5km. Chiều, hãy tham quan ga Đà Lạt. Ăn trưa tại nhà hàng lẩu gà lá é.\n\nNgày 3:\nSáng: Thăm Thiền viện Trúc Lâm và hồ Tuyền Lâm, cách trung tâm khoảng 6km. Ăn trưa tại nhà hàng sữa đậu nành nóng.\n\nLịch trình này được sắp xếp để mỗi ngày gom các điểm gần nhau, xa nhất chỉ 4.7km giữa hai đ",
+    "Chào bạn! Rất vui được tư vấn cho chuyến đi của bạn đến Hội An vào tháng 10. Đây là lịch trình 3 ngày dành cho bạn:\n\nNgày 1:\n- Chiều: Bạn sẽ tham quan Hội quán Phúc Kiến và nhà cổ Tấn Ký. Đây là những di tích lịch sử quan trọng của Hội An.\n- Tối: Xem show Ký ức Hội An tại đây. Đây là một trải nghiệm thú vị để hiểu hơn về văn hóa địa phương.\n- Ăn: Bạn sẽ thưởng thức món cao lầu tại một nhà hàng địa phương.\n\nNgày 2:\n- Sáng: Tham gia lớp học nấu ăn làng rau Trà Quế. Đây là một trải nghiệm thực tế về cuộc sống hàng ngày của người dân địa phương.\n- Chiều: Đi dạo bãi biển An Bàng. Đây là một lựa chọn tuyệt vời để thư giãn sau khi tham quan phố cổ.\n- Tối: Thả đèn hoa đăng trên sông Hoài. Đây là một"
+   ]
+  },
+  "seconds": 165
+ }
+}

@@ -1,0 +1,18 @@
+# travel-qwen sau fine-tune LoRA (training/finetune_lora.py)
+# Ollama >= 0.40 không nạp được safetensors Qwen2, không còn LoRA adapter và không còn -q q4_K_M,
+# nên phải chuyển model merge sang GGUF bằng llama.cpp trước:
+#   python convert_hf_to_gguf.py training/out/merged --outtype q8_0 --outfile models/travel-qwen-ft-q8_0.gguf
+# Tạo:  ollama create travel-qwen-ft -f Modelfile.finetuned
+FROM ./models/travel-qwen-ft-q8_0.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+PARAMETER temperature 0.3
+PARAMETER num_ctx 4096
+
+SYSTEM """Bạn là Travel Agent của nhóm, chuyên gia du lịch Việt Nam. Trả lời bằng tiếng Việt, ngắn gọn, thân thiện. Chỉ dùng số liệu được cung cấp trong phần DỮ LIỆU, không bịa giá hay địa điểm. Khi được yêu cầu trả JSON thì chỉ trả JSON hợp lệ."""

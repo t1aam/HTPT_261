@@ -1,0 +1,2723 @@
+{
+ "local": [
+  {
+   "set": "cũ",
+   "q": "Cho mình lịch trình 4 ngày ở Đà Nẵng, 2 người, tầm 10 triệu",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 4,
+    "people": 2,
+    "budget_vnd": 10000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "days": 4,
+    "people": 2,
+    "budget_vnd": 10000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 5.81
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Hà Giang được không? à thôi, đi Sa Pa 3 ngày đi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "sa_pa",
+    "days": 3
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "destination": "ha_giang",
+    "stops": [
+     "ha_giang",
+     "sa_pa"
+    ],
+    "days": 3
+   },
+   "bad": [
+    "intent",
+    "destination"
+   ],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "Phú Quốc 5 ngày tốn bao nhiêu tiền vậy",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "phu_quoc",
+    "days": 5
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "tháng 7 đi đâu mát mẻ",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 7
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 7
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.3
+  },
+  {
+   "set": "cũ",
+   "q": "Huế có món gì ngon",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hue"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hue"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "du lich ha long 2 ngay 1 dem cho 4 nguoi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_long",
+    "days": 2,
+    "people": 4
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_long",
+    "days": 2,
+    "people": 4
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Sài Gòn có gì vui không bạn",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ho_chi_minh"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ho_chi_minh"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Ngân sách 3tr thì nên đi đâu",
+   "gold": {
+    "intent": "recommend_destination",
+    "budget_vnd": 3000000
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "budget_vnd": 3000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Lên plan đi Đà Lạt tháng 12 giúp mình, 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "month": 12
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 3,
+    "month": 12
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Dự trù kinh phí 6 ngày Nha Trang",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "nha_trang",
+    "days": 6
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 6
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Hội An tháng 10 có ngập không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hoi_an",
+    "month": 10
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hoi_an",
+    "month": 10
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "Thủ đô Hà Nội 2 ngày nên đi đâu",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_noi",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_noi",
+    "days": 2
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "nhóm 5 đứa muốn đi biển tháng 6 với 4 củ mỗi người",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 6,
+    "people": 5,
+    "budget_vnd": 4000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "people": 5,
+    "month": 6,
+    "budget_vnd": 20000000
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Nha Trang nghỉ dưỡng cao cấp 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "nha_trang",
+    "days": 3,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 3,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Tôi có 7.000.000đ, muốn đi Huế 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hue",
+    "days": 3,
+    "budget_vnd": 7000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "days": 3,
+    "budget_vnd": 7000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.37
+  },
+  {
+   "set": "cũ",
+   "q": "Kể cho tôi nghe về Phú Quốc",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "phu_quoc"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "phu_quoc"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Mùa nào đi Sapa đẹp nhất",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "sa_pa"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "sa_pa"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "Lịch trình 5 ngày Đà Nẵng - Hội An",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 5
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "stops": [
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 5
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "Tháng 2 đi đâu ngắm hoa",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 2
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 2
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Hạ Long hết khoảng bao nhiêu cho 2 người 3 ngày",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "ha_long",
+    "days": 3,
+    "people": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_long",
+    "days": 3,
+    "people": 2
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "ê ông, tết dương này t vs gấu đi đà lạt 3 hôm, lên giùm cái lịch",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "month": 1,
+    "people": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 3
+   },
+   "bad": [
+    "people",
+    "month"
+   ],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "phuquoc 5 ngay 4 dem cho ca nha 4 nguoi thang 3",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 4,
+    "month": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 4,
+    "month": 3
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.36
+  },
+  {
+   "set": "cũ",
+   "q": "I have 2 days in Hue, what should I do?",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hue",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "days": 2
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Lich trinh Ha Long 3 ngay co choi kayak",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_long",
+    "days": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_long",
+    "days": 3
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Đi đà nẵng tháng 10 có ổn ko, tính đi 4 ngày với 2 đứa bạn",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 4,
+    "month": 10,
+    "people": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "days": 4,
+    "people": 2,
+    "month": 10
+   },
+   "bad": [
+    "people"
+   ],
+   "src": "llm",
+   "s": 0.36
+  },
+  {
+   "set": "cũ",
+   "q": "xếp lịch 3 ngày hội an thích chụp ảnh với ăn vặt, tầm 5tr",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hoi_an",
+    "days": 3,
+    "budget_vnd": 5000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hoi_an",
+    "days": 3,
+    "budget_vnd": 5000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.37
+  },
+  {
+   "set": "cũ",
+   "q": "Nha Trang nghỉ dưỡng 4 ngày kiểu luxury cho 2 vợ chồng",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "nha_trang",
+    "days": 4,
+    "people": 2,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 4,
+    "people": 2,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.36
+  },
+  {
+   "set": "cũ",
+   "q": "tính coi đi sapa 2 ngày hết nhiu tiền",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "sa_pa",
+    "days": 2
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "sa_pa",
+    "days": 2
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "Budget for 4 days Ho Chi Minh City for 3 people?",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "ho_chi_minh",
+    "days": 4,
+    "people": 3
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "ho_chi_minh",
+    "days": 4,
+    "people": 3
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "12 triệu đi Phú Quốc 5 ngày 2 người đủ không bạn",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 2,
+    "budget_vnd": 12000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 2,
+    "budget_vnd": 12000000
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.41
+  },
+  {
+   "set": "cũ",
+   "q": "Hà Nội có quán cà phê nào view hồ không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ha_noi"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ha_noi"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "đà lạt tháng 8 mưa ko",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "da_lat",
+    "month": 8
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "da_lat",
+    "month": 8
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "What's the vibe of Hoi An at night?",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hoi_an"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hoi_an"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Hạ Long có gì ngoài đi tàu không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ha_long"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ha_long"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "tháng 11 nên đi đâu ngắm hoa",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 11
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 11
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "Nghỉ hè tháng 6, 3 triệu, đi đâu cho rẻ mà vui",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 6,
+    "budget_vnd": 3000000,
+    "style": "budget"
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 6,
+    "budget_vnd": 3000000,
+    "style": "budget"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.37
+  },
+  {
+   "set": "cũ",
+   "q": "Best beach destination in Vietnam for March?",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 3
+   },
+   "cap": "recommend_destination",
+   "slots": {},
+   "bad": [
+    "month"
+   ],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "muốn đi đâu đó cho khuây khỏa",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "recommend_destination",
+   "slots": {},
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.3
+  },
+  {
+   "set": "cũ",
+   "q": "Lên lịch trình giúp tôi",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "travel_plan",
+   "slots": {},
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "tư vấn đi chơi cho 3 người với",
+   "gold": {
+    "intent": "clarify",
+    "people": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "days": 3,
+    "people": 3
+   },
+   "bad": [
+    "intent",
+    "days"
+   ],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Hà Giang 4 ngày chi phí bao nhiêu",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "days": 4,
+    "destination": "ha_giang"
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "ha_giang",
+    "days": 4
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.34
+  },
+  {
+   "set": "cũ",
+   "q": "lịch trình đi Singapore 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "days": 3,
+    "other_place": "Singapore"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "days": 3
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Tam Đảo có lạnh không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "tam_dao"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "tam_dao"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "Dự báo xổ số hôm nay",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "cũ",
+   "q": "Dịch giúp câu này sang tiếng Anh: tôi yêu bạn",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "travel_plan",
+   "slots": {},
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.3
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Đà Lạt tắm biển 2 ngày được không",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 2
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "cũ",
+   "q": "định đi Huế mà thôi chuyển qua Hội An 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hoi_an",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "stops": [
+     "hue",
+     "hoi_an"
+    ],
+    "days": 2
+   },
+   "bad": [
+    "destination"
+   ],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "cũ",
+   "q": "Sài Gòn 3 ngày cho người thích bảo tàng, tháng 4, đi một mình",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ho_chi_minh",
+    "days": 3,
+    "month": 4,
+    "people": 1
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ho_chi_minh",
+    "days": 3,
+    "month": 4
+   },
+   "bad": [
+    "people"
+   ],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "phượt nha trang 3 ngày 2tr được hông",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "nha_trang",
+    "days": 3,
+    "budget_vnd": 2000000,
+    "style": "budget"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 3,
+    "budget_vnd": 2000000,
+    "style": "backpacker"
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "cũ",
+   "q": "Sapa tháng 9 có lúa chín không, nếu có thì đi 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "sa_pa",
+    "days": 3,
+    "month": 9
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "sa_pa",
+    "days": 3,
+    "month": 9
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "từ Sài Gòn đi Măng Đen 4 ngày 2 người tầm trung",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "mang_den",
+    "origin": "ho_chi_minh",
+    "days": 4,
+    "people": 2,
+    "style": "mid"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "mang_den",
+    "origin": "ho_chi_minh",
+    "days": 4,
+    "people": 2,
+    "style": "mid"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.38
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Nhà em ở Vinh, muốn ra Cát Bà 3 ngày, cả nhà 5 người",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "cat_ba",
+    "origin": "vinh_cua_lo",
+    "days": 3,
+    "people": 5
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "cat_ba",
+    "origin": "vinh_cua_lo",
+    "days": 3,
+    "people": 5
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "hai đứa mình có 7 củ, ba ngày, Cao Bằng ổn hông",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "cao_bang",
+    "days": 3,
+    "people": 2,
+    "budget_vnd": 7000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "cao_bang",
+    "people": 2,
+    "budget_vnd": 7000000
+   },
+   "bad": [
+    "days"
+   ],
+   "src": "llm",
+   "s": 0.37
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Định đi Mộc Châu nhưng thôi đổi sang Tà Xùa 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ta_xua",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "moc_chau",
+    "stops": [
+     "moc_chau",
+     "ta_xua"
+    ],
+    "days": 2
+   },
+   "bad": [
+    "destination"
+   ],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Côn Đảo 3 ngày hết nhiêu z",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "con_dao",
+    "days": 3
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "con_dao",
+    "days": 3
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.42
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "10 triệu cho 4 người đi Quy Nhơn 3 ngày có đủ ko",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "quy_nhon",
+    "days": 3,
+    "people": 4,
+    "budget_vnd": 10000000
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "quy_nhon",
+    "days": 3,
+    "people": 4,
+    "budget_vnd": 10000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.49
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Đi Huế rồi vào Đà Nẵng, Hội An tổng 6 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "stops": [
+     "hue",
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 6,
+    "destination": "hue"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "stops": [
+     "hue",
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 6
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.43
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Mù Cang Chải mùa lúa chín là tháng mấy",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "mu_cang_chai"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "mu_cang_chai"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.4
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Cà Mau có gì chơi",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ca_mau"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ca_mau"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.4
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "đất mũi xa không, đi 2 ngày kịp không",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ca_mau",
+    "days": 2
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ca_mau",
+    "days": 2
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.4
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "muốn ngắm hoa tam giác mạch thì đi đâu tháng 10",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 10
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 10
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.38
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "chỗ nào gần Hà Nội đi trong ngày mà mát",
+   "gold": {
+    "intent": "recommend_destination",
+    "origin": "ha_noi",
+    "days": 1
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "origin": "ha_noi",
+    "days": 1
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Tết tây này 3 mẹ con đi Phú Quốc bốn ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "phu_quoc",
+    "days": 4,
+    "people": 3,
+    "month": 1
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "phu_quoc",
+    "people": 3
+   },
+   "bad": [
+    "days",
+    "month"
+   ],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "gợi ý giúp mình mỗi tỉnh một chỗ",
+   "gold": {
+    "intent": "recommend_destination"
+   },
+   "cap": "recommend_destination",
+   "slots": {},
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "đi bụi Hà Giang một mình 4 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_giang",
+    "days": 4,
+    "people": 1,
+    "style": "backpacker"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_giang",
+    "days": 4,
+    "style": "backpacker"
+   },
+   "bad": [
+    "people"
+   ],
+   "src": "llm",
+   "s": 0.36
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "from Da Nang to Ly Son, 3 days, 2 people, cheap",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ly_son",
+    "origin": "da_nang",
+    "days": 3,
+    "people": 2,
+    "style": "budget"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "stops": [
+     "da_nang",
+     "ly_son"
+    ],
+    "days": 3,
+    "people": 2
+   },
+   "bad": [
+    "destination",
+    "origin",
+    "style"
+   ],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Kon Tum tháng 12 lạnh không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "mang_den",
+    "month": 12
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "mang_den",
+    "month": 12
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.32
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "quê Bác có gì tham quan",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "vinh_cua_lo"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "vinh_cua_lo"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "thành phố ngàn hoa 3 ngày 2 đêm cho cặp đôi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "people": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "days": 3,
+    "people": 2
+   },
+   "bad": [
+    "destination"
+   ],
+   "src": "llm",
+   "s": 0.37
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "t ở Cần Thơ, cuối tuần chạy qua Châu Đốc 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "chau_doc",
+    "origin": "can_tho",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "can_tho",
+    "stops": [
+     "can_tho",
+     "chau_doc"
+    ],
+    "days": 2
+   },
+   "bad": [
+    "destination",
+    "origin"
+   ],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "nghỉ dưỡng sang xịn ở Hồ Tràm 2 ngày 2 vợ chồng",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ho_tram",
+    "days": 2,
+    "people": 2,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ho_tram",
+    "days": 2,
+    "people": 2,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.35
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "bạn là ai vậy",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "llm",
+   "s": 0.33
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "code giúp mình bài python",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "llm",
+   "s": 0.31
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "rảnh quá muốn xách ba lô lên và đi",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "travel_plan",
+   "slots": {},
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 0.3
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Điện Biên với Lai Châu 5 ngày nhóm 6 người",
+   "gold": {
+    "intent": "travel_plan",
+    "stops": [
+     "dien_bien",
+     "lai_chau"
+    ],
+    "days": 5,
+    "people": 6,
+    "destination": "dien_bien"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "dien_bien",
+    "stops": [
+     "dien_bien",
+     "lai_chau"
+    ],
+    "days": 5,
+    "people": 6
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 0.43
+  }
+ ],
+ "gemini": [
+  {
+   "set": "cũ",
+   "q": "Cho mình lịch trình 4 ngày ở Đà Nẵng, 2 người, tầm 10 triệu",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 4,
+    "people": 2,
+    "budget_vnd": 10000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "days": 4,
+    "people": 2,
+    "budget_vnd": 10000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.98
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Hà Giang được không? à thôi, đi Sa Pa 3 ngày đi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "sa_pa",
+    "days": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "sa_pa",
+    "days": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.48
+  },
+  {
+   "set": "cũ",
+   "q": "Phú Quốc 5 ngày tốn bao nhiêu tiền vậy",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "phu_quoc",
+    "days": 5
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.05
+  },
+  {
+   "set": "cũ",
+   "q": "tháng 7 đi đâu mát mẻ",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 7
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 7
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.05
+  },
+  {
+   "set": "cũ",
+   "q": "Huế có món gì ngon",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hue"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hue"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.21
+  },
+  {
+   "set": "cũ",
+   "q": "du lich ha long 2 ngay 1 dem cho 4 nguoi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_long",
+    "days": 2,
+    "people": 4
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_long",
+    "days": 2,
+    "people": 4
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.61
+  },
+  {
+   "set": "cũ",
+   "q": "Sài Gòn có gì vui không bạn",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ho_chi_minh"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ho_chi_minh"
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 5.68
+  },
+  {
+   "set": "cũ",
+   "q": "Ngân sách 3tr thì nên đi đâu",
+   "gold": {
+    "intent": "recommend_destination",
+    "budget_vnd": 3000000
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "budget_vnd": 3000000
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 3.01
+  },
+  {
+   "set": "cũ",
+   "q": "Lên plan đi Đà Lạt tháng 12 giúp mình, 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "month": 12
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 3,
+    "month": 12
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.93
+  },
+  {
+   "set": "cũ",
+   "q": "Dự trù kinh phí 6 ngày Nha Trang",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "nha_trang",
+    "days": 6
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 6
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.13
+  },
+  {
+   "set": "cũ",
+   "q": "Hội An tháng 10 có ngập không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hoi_an",
+    "month": 10
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hoi_an",
+    "month": 10
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.11
+  },
+  {
+   "set": "cũ",
+   "q": "Thủ đô Hà Nội 2 ngày nên đi đâu",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_noi",
+    "days": 2
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ha_noi",
+    "days": 2
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "gemini",
+   "s": 3.88
+  },
+  {
+   "set": "cũ",
+   "q": "nhóm 5 đứa muốn đi biển tháng 6 với 4 củ mỗi người",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 6,
+    "people": 5,
+    "budget_vnd": 4000000
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "people": 5,
+    "month": 6,
+    "budget_vnd": 20000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.23
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Nha Trang nghỉ dưỡng cao cấp 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "nha_trang",
+    "days": 3,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 3,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.03
+  },
+  {
+   "set": "cũ",
+   "q": "Tôi có 7.000.000đ, muốn đi Huế 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hue",
+    "days": 3,
+    "budget_vnd": 7000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "days": 3,
+    "budget_vnd": 7000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.68
+  },
+  {
+   "set": "cũ",
+   "q": "Kể cho tôi nghe về Phú Quốc",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "phu_quoc"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "phu_quoc"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.4
+  },
+  {
+   "set": "cũ",
+   "q": "Mùa nào đi Sapa đẹp nhất",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "sa_pa"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "sa_pa"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.87
+  },
+  {
+   "set": "cũ",
+   "q": "Lịch trình 5 ngày Đà Nẵng - Hội An",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 5
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "stops": [
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 5
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.13
+  },
+  {
+   "set": "cũ",
+   "q": "Tháng 2 đi đâu ngắm hoa",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 2
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.67
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Hạ Long hết khoảng bao nhiêu cho 2 người 3 ngày",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "ha_long",
+    "days": 3,
+    "people": 2
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "ha_long",
+    "days": 3,
+    "people": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.53
+  },
+  {
+   "set": "cũ",
+   "q": "ê ông, tết dương này t vs gấu đi đà lạt 3 hôm, lên giùm cái lịch",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "month": 1,
+    "people": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 3,
+    "people": 2,
+    "month": 1
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.34
+  },
+  {
+   "set": "cũ",
+   "q": "phuquoc 5 ngay 4 dem cho ca nha 4 nguoi thang 3",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 4,
+    "month": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 4,
+    "month": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.93
+  },
+  {
+   "set": "cũ",
+   "q": "I have 2 days in Hue, what should I do?",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hue",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.3
+  },
+  {
+   "set": "cũ",
+   "q": "Lich trinh Ha Long 3 ngay co choi kayak",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_long",
+    "days": 3
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_long",
+    "days": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.83
+  },
+  {
+   "set": "cũ",
+   "q": "Đi đà nẵng tháng 10 có ổn ko, tính đi 4 ngày với 2 đứa bạn",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_nang",
+    "days": 4,
+    "month": 10,
+    "people": 3
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "da_nang",
+    "days": 4,
+    "people": 3,
+    "month": 10
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "gemini",
+   "s": 1.37
+  },
+  {
+   "set": "cũ",
+   "q": "xếp lịch 3 ngày hội an thích chụp ảnh với ăn vặt, tầm 5tr",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hoi_an",
+    "days": 3,
+    "budget_vnd": 5000000
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hoi_an",
+    "days": 3,
+    "budget_vnd": 5000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.37
+  },
+  {
+   "set": "cũ",
+   "q": "Nha Trang nghỉ dưỡng 4 ngày kiểu luxury cho 2 vợ chồng",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "nha_trang",
+    "days": 4,
+    "people": 2,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 4,
+    "people": 2,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.49
+  },
+  {
+   "set": "cũ",
+   "q": "tính coi đi sapa 2 ngày hết nhiu tiền",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "sa_pa",
+    "days": 2
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "sa_pa",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 5.52
+  },
+  {
+   "set": "cũ",
+   "q": "Budget for 4 days Ho Chi Minh City for 3 people?",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "ho_chi_minh",
+    "days": 4,
+    "people": 3
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "ho_chi_minh",
+    "days": 4,
+    "people": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.76
+  },
+  {
+   "set": "cũ",
+   "q": "12 triệu đi Phú Quốc 5 ngày 2 người đủ không bạn",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 2,
+    "budget_vnd": 12000000
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 5,
+    "people": 2,
+    "budget_vnd": 12000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.4
+  },
+  {
+   "set": "cũ",
+   "q": "Hà Nội có quán cà phê nào view hồ không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ha_noi"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ha_noi"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.58
+  },
+  {
+   "set": "cũ",
+   "q": "đà lạt tháng 8 mưa ko",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "da_lat",
+    "month": 8
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "da_lat",
+    "month": 8
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.63
+  },
+  {
+   "set": "cũ",
+   "q": "What's the vibe of Hoi An at night?",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "hoi_an"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "hoi_an"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.31
+  },
+  {
+   "set": "cũ",
+   "q": "Hạ Long có gì ngoài đi tàu không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ha_long"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ha_long"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.92
+  },
+  {
+   "set": "cũ",
+   "q": "tháng 11 nên đi đâu ngắm hoa",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 11
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 11
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.41
+  },
+  {
+   "set": "cũ",
+   "q": "Nghỉ hè tháng 6, 3 triệu, đi đâu cho rẻ mà vui",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 6,
+    "budget_vnd": 3000000,
+    "style": "budget"
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 6,
+    "budget_vnd": 3000000,
+    "style": "budget"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.8
+  },
+  {
+   "set": "cũ",
+   "q": "Best beach destination in Vietnam for March?",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 3
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "month": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.93
+  },
+  {
+   "set": "cũ",
+   "q": "muốn đi đâu đó cho khuây khỏa",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "clarify",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 1.07
+  },
+  {
+   "set": "cũ",
+   "q": "Lên lịch trình giúp tôi",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "clarify",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 1.09
+  },
+  {
+   "set": "cũ",
+   "q": "tư vấn đi chơi cho 3 người với",
+   "gold": {
+    "intent": "clarify",
+    "people": 3
+   },
+   "cap": "clarify",
+   "slots": {
+    "people": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.21
+  },
+  {
+   "set": "cũ",
+   "q": "Hà Giang 4 ngày chi phí bao nhiêu",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "days": 4,
+    "destination": "ha_giang"
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "ha_giang",
+    "days": 4
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.29
+  },
+  {
+   "set": "cũ",
+   "q": "lịch trình đi Singapore 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "days": 3,
+    "other_place": "Singapore"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "days": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.87
+  },
+  {
+   "set": "cũ",
+   "q": "Tam Đảo có lạnh không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "tam_dao"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "tam_dao"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.27
+  },
+  {
+   "set": "cũ",
+   "q": "Dự báo xổ số hôm nay",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 1.11
+  },
+  {
+   "set": "cũ",
+   "q": "Dịch giúp câu này sang tiếng Anh: tôi yêu bạn",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 1.33
+  },
+  {
+   "set": "cũ",
+   "q": "Đi Đà Lạt tắm biển 2 ngày được không",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.34
+  },
+  {
+   "set": "cũ",
+   "q": "định đi Huế mà thôi chuyển qua Hội An 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "hoi_an",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hoi_an",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.36
+  },
+  {
+   "set": "cũ",
+   "q": "Sài Gòn 3 ngày cho người thích bảo tàng, tháng 4, đi một mình",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ho_chi_minh",
+    "days": 3,
+    "month": 4,
+    "people": 1
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ho_chi_minh",
+    "days": 3,
+    "people": 1,
+    "month": 4
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.32
+  },
+  {
+   "set": "cũ",
+   "q": "phượt nha trang 3 ngày 2tr được hông",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "nha_trang",
+    "days": 3,
+    "budget_vnd": 2000000,
+    "style": "budget"
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "nha_trang",
+    "days": 3,
+    "people": 1,
+    "budget_vnd": 2000000,
+    "style": "backpacker"
+   },
+   "bad": [
+    "people"
+   ],
+   "src": "gemini",
+   "s": 4.47
+  },
+  {
+   "set": "cũ",
+   "q": "Sapa tháng 9 có lúa chín không, nếu có thì đi 3 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "sa_pa",
+    "days": 3,
+    "month": 9
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "sa_pa",
+    "days": 3,
+    "month": 9
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "llm",
+   "s": 6.09
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "từ Sài Gòn đi Măng Đen 4 ngày 2 người tầm trung",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "mang_den",
+    "origin": "ho_chi_minh",
+    "days": 4,
+    "people": 2,
+    "style": "mid"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "mang_den",
+    "origin": "ho_chi_minh",
+    "days": 4,
+    "people": 2,
+    "style": "mid"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.53
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Nhà em ở Vinh, muốn ra Cát Bà 3 ngày, cả nhà 5 người",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "cat_ba",
+    "origin": "vinh_cua_lo",
+    "days": 3,
+    "people": 5
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "cat_ba",
+    "origin": "vinh_cua_lo",
+    "days": 3,
+    "people": 5
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.91
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "hai đứa mình có 7 củ, ba ngày, Cao Bằng ổn hông",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "cao_bang",
+    "days": 3,
+    "people": 2,
+    "budget_vnd": 7000000
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "cao_bang",
+    "days": 3,
+    "people": 2,
+    "budget_vnd": 7000000
+   },
+   "bad": [
+    "intent"
+   ],
+   "src": "gemini",
+   "s": 1.7
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Định đi Mộc Châu nhưng thôi đổi sang Tà Xùa 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ta_xua",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ta_xua",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.03
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Côn Đảo 3 ngày hết nhiêu z",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "con_dao",
+    "days": 3
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "con_dao",
+    "days": 3
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.43
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "10 triệu cho 4 người đi Quy Nhơn 3 ngày có đủ ko",
+   "gold": {
+    "intent": "travel_budget_estimate",
+    "destination": "quy_nhon",
+    "days": 3,
+    "people": 4,
+    "budget_vnd": 10000000
+   },
+   "cap": "travel_budget_estimate",
+   "slots": {
+    "destination": "quy_nhon",
+    "days": 3,
+    "people": 4,
+    "budget_vnd": 10000000
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.21
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Đi Huế rồi vào Đà Nẵng, Hội An tổng 6 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "stops": [
+     "hue",
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 6,
+    "destination": "hue"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "hue",
+    "stops": [
+     "hue",
+     "da_nang",
+     "hoi_an"
+    ],
+    "days": 6
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 6.08
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Mù Cang Chải mùa lúa chín là tháng mấy",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "mu_cang_chai"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "mu_cang_chai"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.28
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Cà Mau có gì chơi",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "ca_mau"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "ca_mau"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.65
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "đất mũi xa không, đi 2 ngày kịp không",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ca_mau",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ca_mau",
+    "days": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.11
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "muốn ngắm hoa tam giác mạch thì đi đâu tháng 10",
+   "gold": {
+    "intent": "recommend_destination",
+    "month": 10
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "destination": "ha_giang",
+    "month": 10
+   },
+   "bad": [
+    "destination"
+   ],
+   "src": "gemini",
+   "s": 1.18
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "chỗ nào gần Hà Nội đi trong ngày mà mát",
+   "gold": {
+    "intent": "recommend_destination",
+    "origin": "ha_noi",
+    "days": 1
+   },
+   "cap": "recommend_destination",
+   "slots": {
+    "origin": "ha_noi",
+    "days": 1
+   },
+   "bad": [],
+   "src": "llm",
+   "s": 6.29
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Tết tây này 3 mẹ con đi Phú Quốc bốn ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "phu_quoc",
+    "days": 4,
+    "people": 3,
+    "month": 1
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "phu_quoc",
+    "days": 4,
+    "people": 3,
+    "month": 1
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 4.4
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "gợi ý giúp mình mỗi tỉnh một chỗ",
+   "gold": {
+    "intent": "recommend_destination"
+   },
+   "cap": "recommend_destination",
+   "slots": {},
+   "bad": [],
+   "src": "llm",
+   "s": 6.32
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "đi bụi Hà Giang một mình 4 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ha_giang",
+    "days": 4,
+    "people": 1,
+    "style": "backpacker"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ha_giang",
+    "days": 4,
+    "people": 1,
+    "style": "backpacker"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.06
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "from Da Nang to Ly Son, 3 days, 2 people, cheap",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ly_son",
+    "origin": "da_nang",
+    "days": 3,
+    "people": 2,
+    "style": "budget"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_nang",
+    "stops": [
+     "da_nang",
+     "ly_son"
+    ],
+    "days": 3,
+    "people": 2,
+    "style": "budget"
+   },
+   "bad": [
+    "destination",
+    "origin"
+   ],
+   "src": "gemini",
+   "s": 1.46
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Kon Tum tháng 12 lạnh không",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "mang_den",
+    "month": 12
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "mang_den",
+    "month": 12
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.99
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "quê Bác có gì tham quan",
+   "gold": {
+    "intent": "destination_info",
+    "destination": "vinh_cua_lo"
+   },
+   "cap": "destination_info",
+   "slots": {
+    "destination": "vinh_cua_lo"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.4
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "thành phố ngàn hoa 3 ngày 2 đêm cho cặp đôi",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "da_lat",
+    "days": 3,
+    "people": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "da_lat",
+    "days": 3,
+    "people": 2
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 1.22
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "t ở Cần Thơ, cuối tuần chạy qua Châu Đốc 2 ngày",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "chau_doc",
+    "origin": "can_tho",
+    "days": 2
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "can_tho",
+    "stops": [
+     "can_tho",
+     "chau_doc"
+    ],
+    "days": 2
+   },
+   "bad": [
+    "destination",
+    "origin"
+   ],
+   "src": "llm",
+   "s": 5.99
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "nghỉ dưỡng sang xịn ở Hồ Tràm 2 ngày 2 vợ chồng",
+   "gold": {
+    "intent": "travel_plan",
+    "destination": "ho_tram",
+    "days": 2,
+    "people": 2,
+    "style": "luxury"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "ho_tram",
+    "days": 2,
+    "people": 2,
+    "style": "luxury"
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 3.05
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "bạn là ai vậy",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 4.89
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "code giúp mình bài python",
+   "gold": {
+    "intent": "out_of_scope"
+   },
+   "cap": "out_of_scope",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 1.22
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "rảnh quá muốn xách ba lô lên và đi",
+   "gold": {
+    "intent": "clarify"
+   },
+   "cap": "clarify",
+   "slots": {},
+   "bad": [],
+   "src": "gemini",
+   "s": 16.59
+  },
+  {
+   "set": "34 tỉnh",
+   "q": "Điện Biên với Lai Châu 5 ngày nhóm 6 người",
+   "gold": {
+    "intent": "travel_plan",
+    "stops": [
+     "dien_bien",
+     "lai_chau"
+    ],
+    "days": 5,
+    "people": 6,
+    "destination": "dien_bien"
+   },
+   "cap": "travel_plan",
+   "slots": {
+    "destination": "dien_bien",
+    "stops": [
+     "dien_bien",
+     "lai_chau"
+    ],
+    "days": 5,
+    "people": 6
+   },
+   "bad": [],
+   "src": "gemini",
+   "s": 2.19
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "travel-writer-v3": {
+    "model": "travel-writer-v3",
+    "n": 36,
+    "pass@1": 0.667,
+    "pass_final": 0.722,
+    "in_budget": 0.722,
+    "latency_median_s": 3.4,
+    "latency_p90_s": 5.3,
+    "fail_reasons_attempt1": {
+      "unknown_name": 6,
+      "lost_money": 2,
+      "missing_day": 1,
+      "weather_claim": 1,
+      "new_money": 2
+    }
+  },
+  "qwen2.5:3b": {
+    "model": "qwen2.5:3b",
+    "n": 36,
+    "pass@1": 0.472,
+    "pass_final": 0.583,
+    "in_budget": 0.583,
+    "latency_median_s": 2.4,
+    "latency_p90_s": 3.7,
+    "fail_reasons_attempt1": {
+      "unknown_name": 7,
+      "new_money": 7,
+      "missing_day": 1,
+      "new_number": 2,
+      "lost_money": 2
+    }
+  },
+  "qwen2.5:7b": {
+    "model": "qwen2.5:7b",
+    "n": 36,
+    "pass@1": 0.611,
+    "pass_final": 0.722,
+    "in_budget": 0.722,
+    "latency_median_s": 5.1,
+    "latency_p90_s": 7.9,
+    "fail_reasons_attempt1": {
+      "new_money": 1,
+      "unknown_name": 10,
+      "new_number": 2,
+      "cjk": 1
+    }
+  },
+  "gemini-3.5-flash-lite": {
+    "model": "gemini-3.5-flash-lite",
+    "n": 36,
+    "pass@1": 0.944,
+    "pass_final": 0.972,
+    "in_budget": 0.889,
+    "latency_median_s": 3.6,
+    "latency_p90_s": 12.5,
+    "fail_reasons_attempt1": {
+      "cjk": 2
+    },
+    "api_errors": 25,
+    "empty_answers": 2
+  },
+  "gemini-3.1-flash-lite": {
+    "model": "gemini-3.1-flash-lite",
+    "n": 36,
+    "pass@1": 0.889,
+    "pass_final": 1.0,
+    "in_budget": 0.972,
+    "latency_median_s": 2.9,
+    "latency_p90_s": 8.4,
+    "fail_reasons_attempt1": {
+      "new_number": 2,
+      "budget_lie": 1,
+      "weather_claim": 1
+    },
+    "api_errors": 0,
+    "empty_answers": 0
+  }
+}

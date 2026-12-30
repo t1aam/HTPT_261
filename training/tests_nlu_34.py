@@ -1,0 +1,30 @@
+# -*- coding: utf-8 -*-
+"""Câu test đọc hiểu cho 34 tỉnh thành (16/12/2026). CHỈ để đánh giá, không đưa vào prompt hay dữ liệu train.
+Viết trước khi viết prompt Gemini. stops: nhiều nơi theo thứ tự; origin: nơi xuất phát."""
+TESTS_34 = [
+    ("từ Sài Gòn đi Măng Đen 4 ngày 2 người tầm trung", {"intent": "travel_plan", "destination": "mang_den", "origin": "ho_chi_minh", "days": 4, "people": 2, "style": "mid"}),
+    ("Nhà em ở Vinh, muốn ra Cát Bà 3 ngày, cả nhà 5 người", {"intent": "travel_plan", "destination": "cat_ba", "origin": "vinh_cua_lo", "days": 3, "people": 5}),
+    ("hai đứa mình có 7 củ, ba ngày, Cao Bằng ổn hông", {"intent": "travel_plan", "destination": "cao_bang", "days": 3, "people": 2, "budget_vnd": 7000000}),
+    ("Định đi Mộc Châu nhưng thôi đổi sang Tà Xùa 2 ngày", {"intent": "travel_plan", "destination": "ta_xua", "days": 2}),
+    ("Côn Đảo 3 ngày hết nhiêu z", {"intent": "travel_budget_estimate", "destination": "con_dao", "days": 3}),
+    ("10 triệu cho 4 người đi Quy Nhơn 3 ngày có đủ ko", {"intent": "travel_budget_estimate", "destination": "quy_nhon", "days": 3, "people": 4, "budget_vnd": 10000000}),
+    ("Đi Huế rồi vào Đà Nẵng, Hội An tổng 6 ngày", {"intent": "travel_plan", "stops": ["hue", "da_nang", "hoi_an"], "days": 6}),
+    ("Mù Cang Chải mùa lúa chín là tháng mấy", {"intent": "destination_info", "destination": "mu_cang_chai"}),
+    ("Cà Mau có gì chơi", {"intent": "destination_info", "destination": "ca_mau"}),
+    ("đất mũi xa không, đi 2 ngày kịp không", {"intent": "travel_plan", "destination": "ca_mau", "days": 2}),
+    ("muốn ngắm hoa tam giác mạch thì đi đâu tháng 10", {"intent": "recommend_destination", "month": 10}),
+    ("chỗ nào gần Hà Nội đi trong ngày mà mát", {"intent": "recommend_destination", "origin": "ha_noi", "days": 1}),
+    ("Tết tây này 3 mẹ con đi Phú Quốc bốn ngày", {"intent": "travel_plan", "destination": "phu_quoc", "days": 4, "people": 3, "month": 1}),
+    ("gợi ý giúp mình mỗi tỉnh một chỗ", {"intent": "recommend_destination"}),
+    ("đi bụi Hà Giang một mình 4 ngày", {"intent": "travel_plan", "destination": "ha_giang", "days": 4, "people": 1, "style": "backpacker"}),
+    ("from Da Nang to Ly Son, 3 days, 2 people, cheap", {"intent": "travel_plan", "destination": "ly_son", "origin": "da_nang", "days": 3, "people": 2, "style": "budget"}),
+    ("Kon Tum tháng 12 lạnh không", {"intent": "destination_info", "destination": "mang_den", "month": 12}),
+    ("quê Bác có gì tham quan", {"intent": "destination_info", "destination": "vinh_cua_lo"}),
+    ("thành phố ngàn hoa 3 ngày 2 đêm cho cặp đôi", {"intent": "travel_plan", "destination": "da_lat", "days": 3, "people": 2}),
+    ("t ở Cần Thơ, cuối tuần chạy qua Châu Đốc 2 ngày", {"intent": "travel_plan", "destination": "chau_doc", "origin": "can_tho", "days": 2}),
+    ("nghỉ dưỡng sang xịn ở Hồ Tràm 2 ngày 2 vợ chồng", {"intent": "travel_plan", "destination": "ho_tram", "days": 2, "people": 2, "style": "luxury"}),
+    ("bạn là ai vậy", {"intent": "out_of_scope"}),
+    ("code giúp mình bài python", {"intent": "out_of_scope"}),
+    ("rảnh quá muốn xách ba lô lên và đi", {"intent": "clarify"}),
+    ("Điện Biên với Lai Châu 5 ngày nhóm 6 người", {"intent": "travel_plan", "stops": ["dien_bien", "lai_chau"], "days": 5, "people": 6}),
+]

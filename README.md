@@ -6,6 +6,8 @@ Agent tư vấn du lịch Việt Nam. Agent nhận câu hỏi tiếng Việt qua
 - **Dữ liệu:** 69 điểm đến ở đủ 34 tỉnh thành, chuyến 1–14 ngày, 5 mức chi tiêu
 - **Model chính:** Gemini 3.1 Flash-Lite. Khi Gemini lỗi hoặc hết lượt, agent chuyển sang Qwen chạy trên máy
 
+> **Nhóm khác muốn gọi agent này:** đọc [AGENT_CONTRACT.md](AGENT_CONTRACT.md) (Agent ID, capability, kết nối, Agent Card, schema) hoặc [`agent_card.json`](agent_card.json). Hỏi thử không cần code: [`examples/hoi_agent.py`](examples/hoi_agent.py).
+
 Ví dụ câu hỏi: `Đi Cao Bằng 3 ngày 2 người 5 triệu từ Hà Nội`, `Tháng 3 nên đi biển ở đâu`, `Hà Giang có món gì ngon`.
 
 ## ⚠️ Đọc trước khi chạy
@@ -21,9 +23,11 @@ Mỗi lần mở cửa sổ PowerShell mới phải đặt lại. `start_agent.c
 ## Chạy thử
 
 ### Cách 1: chỉ hỏi agent đang chạy
-Không cần cài gì ngoài Python 3. Agent chính phải đang bật.
+Không cần cài gì ngoài Python 3. Agent cần hỏi phải đang bật. Script hỏi được cả agent nhóm khác:
 ```powershell
-python examples\hoi_agent.py
+python examples\hoi_agent.py --list                        # agent nào đang ONLINE
+python examples\hoi_agent.py                               # hỏi qua lại nhom_09_travel
+python examples\hoi_agent.py --to team_08_food "Món ngon Huế"
 ```
 
 ### Cách 2: chạy agent trên máy mình
@@ -120,7 +124,21 @@ Chạy `python demo.py` không kèm tên để xem đủ danh sách.
 | Sửa cách tính tiền | `pricing.py` |
 | Thêm chức năng mới | Viết hàm `cap_...` và thêm vào `CAPS` trong `planner.py`, khai báo ở `CAPABILITIES` trong `config.py` |
 
-Nhóm khác muốn gọi agent mình thì xem [API_CONTRACT.md](API_CONTRACT.md).
+Muốn chính agent mình (đang chạy bằng `run`) hỏi agent nhóm khác qua Broker: `python travel_agent.py peer <agent_id> "câu hỏi"`.
+
+Nhóm khác muốn gọi agent mình thì xem [AGENT_CONTRACT.md](AGENT_CONTRACT.md), chi tiết hơn ở [API_CONTRACT.md](API_CONTRACT.md).
+
+## Các thư mục khác
+
+| Thư mục | Nội dung |
+|---|---|
+| `data_build/` | Nguồn dữ liệu 34 tỉnh (file `.txt` viết tay) và script dựng `data/`: `python data_build/build_places.py`, kiểm tra `python data_build/check_all.py` |
+| `rag/`, `rag_docs/` | Tải tài liệu Wikivoyage/Wikipedia và dựng `rag_index/` |
+| `training/` | Code fine-tune Qwen (LoRA SFT + DPO), các bộ câu test và kết quả đánh giá. Bộ dữ liệu train lớn và trọng số model không có trong repo |
+| `Modelfile*` | Tạo model trong Ollama từ file GGUF (cần file model riêng) |
+| Tài liệu | [HUONG_DAN_TRAVEL_AGENT.md](HUONG_DAN_TRAVEL_AGENT.md): toàn bộ quá trình xây agent và các kết quả đo. [DEMO_CHECKLIST.md](DEMO_CHECKLIST.md): kịch bản demo và câu hỏi thường gặp. [THIET_KE_V3.md](THIET_KE_V3.md): thiết kế bản v3 |
+
+**Không chạy `reissue_identity.py`** nếu không chắc: nó xóa rồi tạo lại thẻ `nhom_09_travel` trên Registry và cần join token.
 
 ## Giới hạn hiện tại
 
